@@ -1,5 +1,10 @@
 import { sql } from "#src/lib/db";
-import { activityPage, balanceSheetCite, type LineRow } from "./reports-financials.lines";
+import {
+  activityPage,
+  balanceSheetCite,
+  netAssetsEndCite,
+  type LineRow,
+} from "./reports-financials.lines";
 
 // The financial statements loaded by scripts/reports/ingest.ts, shaped for the get_financials
 // tool. Every total and percentage an answer might need is computed here, so the model only copies.
@@ -23,6 +28,9 @@ export type YearFinancials = {
   };
   netChange: number | null;
   netAssetsEnd: number | null;
+  // Where ending net assets are printed, when it isn't the activities page (older reports print
+  // only the change there; the balance is on the balance sheet).
+  netAssetsEndCite?: string;
   // Changes to net assets outside revenue and expenses, e.g. a property given away
   // ("Conveyed Powderhorn Ranch WMA to TPWD, net effect": -33,538,378 in 2018).
   otherChanges: { label: string; amount: number }[];
@@ -131,6 +139,7 @@ function yearFinancials(fiscalYear: number, lines: LineRow[], first: LineRow): Y
     },
     netChange: val("net_change"),
     netAssetsEnd: val("net_assets_end"),
+    ...netAssetsEndCite(lines, activityPage(lines) ?? first.page, citeOf),
     otherChanges: lines
       .filter((l) => l.kind === "other" && !BALANCE_SHEET_LABEL.test(l.label))
       .map((l) => ({ label: l.label, amount: Number(l.amount) })),

@@ -52,14 +52,17 @@ function metricValue(y: YearFinancials, m: Metric): number | null {
 // Balance-sheet figures are printed on their own page in some reports.
 const BALANCE_SHEET: Metric[] = ["total_assets", "cash_and_investments"];
 
-/** Where a year's values for these metrics are printed: one or both statement pages. */
-function metricsCite(y: YearFinancials, metrics: Metric[]): string {
-  const sheet = y.balanceSheet.cite ?? y.cite;
-  const onSheet = metrics.some((m) => BALANCE_SHEET.includes(m));
-  const onActivities = metrics.some((m) => !BALANCE_SHEET.includes(m));
-  if (!onSheet || sheet === y.cite) return y.cite;
-  return onActivities ? `${y.cite} ${sheet}` : sheet;
-}
+/** The page that prints a year's value for this metric. */
+const metricCite = (y: YearFinancials, m: Metric) =>
+  BALANCE_SHEET.includes(m)
+    ? (y.balanceSheet.cite ?? y.cite)
+    : m === "net_assets"
+      ? (y.netAssetsEndCite ?? y.cite)
+      : y.cite;
+
+/** Where a year's values for these metrics are printed: each page once. */
+const metricsCite = (y: YearFinancials, metrics: Metric[]) =>
+  [...new Set(metrics.map((m) => metricCite(y, m)))].join(" ");
 
 const yearRange = (r: ChartRequest) => {
   const to = r.toYear ?? r.year ?? 2025;

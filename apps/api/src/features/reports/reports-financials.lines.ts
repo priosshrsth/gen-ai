@@ -25,3 +25,13 @@ export function balanceSheetCite(
   );
   return sheet && sheet.page !== activities ? { cite: citeOf(sheet.page) } : {};
 }
+
+/** Ending net assets' own page, when the activities page doesn't print them. */
+export function netAssetsEndCite(
+  lines: LineRow[],
+  activities: number,
+  citeOf: (page: number) => string,
+) {
+  const end = lines.find((l) => l.kind === "net_assets_end");
+  return end && end.page !== activities ? { netAssetsEndCite: citeOf(end.page) } : {};
+}

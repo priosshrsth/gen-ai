@@ -12,12 +12,12 @@ import { join } from "node:path";
 import { extractCites } from "#src/features/reports/local-check.evidence";
 
 import { pdfPages } from "#scripts/reports/pdf-text";
-import { jsonArray, runClaude } from "./claude-cli";
+import { runClaude } from "./claude-cli";
 import { OUT_DIR } from "./paths";
 
 const args = process.argv.slice(2);
 const JOBS = Number(args[args.indexOf("--jobs") + 1] ?? 4) || 4;
-const MAX_PAGE_CHARS = 90_000; // stays under the OS's limit for one command-line argument
+const MAX_PAGE_CHARS = 40_000; // the pages an answer typically cites; keeps each review small
 const OUT = join(OUT_DIR, "pdf-review.jsonl");
 
 export type Review = { id: string; problems: { claim: string; why: string }[]; error?: string };
@@ -29,6 +29,11 @@ purpose the pages don't state, a wrong year, or a statement cited to a page that
 
 Don't list:
 - caveats and limits ("the statements are unaudited", "the reports don't say X", "not a complete total");
+- the required caveat that the statements are condensed and unaudited (true of every statement
+  these reports print, whatever the page says about audited figures being available elsewhere);
+- references to a chart or table "above": the app draws its own chart from these figures;
+- plain-language glosses of a printed label ("Development (fundraising)", "Management and General
+  (administration)");
 - statements about which reports, years or statements exist ("there is no statement for 2012"): they
   come from a database index, not from these pages;
 - totals, averages, differences or percentages computed from figures printed on the cited pages;
@@ -52,6 +57,23 @@ async function pagesText(answer: string): Promise<string> {
   return parts.join("\n\n").slice(0, MAX_PAGE_CHARS);
 }
 
+/**
+ * The reply's JSON array. Not simply the first "[": the reply may quote citations like
+ * "[2014 annual report, p. 8]" before it. The array is "[]" or starts with "[{".
+ */
+export function problemList(reply: string): Review["problems"] {
+  const end = reply.lastIndexOf("]");
+  for (const m of reply.matchAll(/\[\s*(?:\{|\])/g)) {
+    try {
+      const parsed: unknown = JSON.parse(reply.slice(m.index, end + 1));
+      if (Array.isArray(parsed)) return parsed as Review["problems"];
+    } catch {
+      // not this one: try the next candidate
+    }
+  }
+  throw new Error(`no JSON array in: ${reply.slice(0, 200)}`);
+}
+
 async function review(e: Example): Promise<Review> {
   const pages = await pagesText(e.answer);
   if (!pages) return { id: e.id, problems: [] }; // no citations: only caveats or "not covered"
@@ -64,9 +86,9 @@ async function review(e: Example): Promise<Review> {
       "--",
       `${REVIEWER}\n\nQuestion: ${e.question}\n\nAnswer:\n${e.answer}\n\nCited pages (text from the PDFs):\n${pages}`,
     ]);
-    return { id: e.id, problems: jsonArray<{ claim: string; why: string }>(reply) };
+    return { id: e.id, problems: problemList(reply) };
   } catch (error) {
-    return { id: e.id, problems: [], error: String(error).slice(0, 300) };
+    return { id: e.id, problems: [], error: String(error).slice(0, 1200) };
   }
 }
 
@@ -102,9 +124,15 @@ if (import.meta.main) {
   const todo = (await examples()).filter((e) => !done.has(e.id) || done.get(e.id)?.error);
   console.log(`${done.size} reviewed, ${todo.length} to go, ${JOBS} at a time`);
   let n = 0;
+  let stopped = "";
   const worker = async () => {
-    for (let e = todo.shift(); e; e = todo.shift()) {
+    for (let e = todo.shift(); e && !stopped; e = todo.shift()) {
       const r = await review(e);
+      // Out of Claude usage: stop instead of failing every remaining answer; rerun later.
+      if (r.error && /usage limit|rate limit|limit reached|hit your limit/i.test(r.error)) {
+        stopped = r.error.slice(0, 200);
+        continue;
+      }
       await appendFile(OUT, `${JSON.stringify(r)}\n`);
       n++;
       const status = r.error ? `ERROR ${r.error.slice(0, 80)}` : `${r.problems.length} problem(s)`;
@@ -112,4 +140,8 @@ if (import.meta.main) {
     }
   };
   await Promise.all(Array.from({ length: JOBS }, worker));
+  if (stopped) {
+    console.error(`Stopped: Claude usage limit. Run again when it resets.\n${stopped}`);
+    process.exitCode = 2;
+  }
 }

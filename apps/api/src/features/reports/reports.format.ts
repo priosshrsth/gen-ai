@@ -88,7 +88,7 @@ function formatYear(y: YearFinancials, detailed: boolean): string {
     `FY ${y.fiscalYear} ${y.cite} (condensed, unaudited):`,
     `  Revenue: ${usd(y.revenue.total)} (contributions: ${usd(y.revenue.contributions)}${investmentPart(y)})`,
     `  Expenses: ${usd(y.expenses.total)} | Program: ${usd(y.expenses.program)} (${y.expenses.programShare ?? "n/a"}) | Support: ${usd(y.expenses.support)} (${y.expenses.supportShare ?? "n/a"})${supportPart(y)}`,
-    `  Net change: ${usd(y.netChange)} | Ending net assets: ${usd(y.netAssetsEnd)}`,
+    `  Net change: ${usd(y.netChange)} | Ending net assets: ${usd(y.netAssetsEnd)}${y.netAssetsEndCite ? ` ${y.netAssetsEndCite} (a different page; cite it for ending net assets)` : ""}`,
   ];
   const balance = balanceLine(y);
   if (balance) lines.push(balance);

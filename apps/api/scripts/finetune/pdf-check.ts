@@ -14,7 +14,7 @@ import { pagesPrinting, pdfPages } from "#scripts/reports/pdf-text";
 
 // Tool-output lines whose numbers are computed, not printed in a report.
 const COMPUTED_LINE =
-  /^\s*(?:Totals:|Average per year|Years when expenses exceeded|Revenue minus expenses|Net change|YoY|Program spending by|Program share|Expenses:|RESULT|Result|=)/i;
+  /^\s*(?:Totals:|Average per year|Years when expenses exceeded|Revenue minus expenses|YoY|Program spending by|Program share|Expenses:|RESULT|Result|=)/i;
 
 const exact = (text: string) => /\d,\d{3}/.test(text) && !/%|percent|million|billion/i.test(text);
 
