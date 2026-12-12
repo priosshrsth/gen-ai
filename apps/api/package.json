@@ -37,7 +37,8 @@
     "finetune:teach": "bun scripts/finetune/teach.ts",
     "finetune:dataset": "bun scripts/finetune/build-dataset.ts",
     "reports:audit": "bun scripts/reports/audit.ts",
-    "finetune:compare": "bun scripts/finetune/compare.ts"
+    "finetune:compare": "bun scripts/finetune/compare.ts",
+    "finetune:pdf-review": "bun scripts/finetune/pdf-review.ts"
   },
   "dependencies": {
     "@ai-sdk/langchain": "^3.0.179",

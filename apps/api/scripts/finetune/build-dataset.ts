@@ -18,6 +18,7 @@ import { reportTools } from "#src/features/reports/reports.tool";
 import { inputSchema } from "./mcp-server";
 import { OUT_DIR } from "./paths";
 import { pdfProblems } from "./pdf-check";
+import { loadReviews } from "./pdf-review";
 import type { Trace, TraceMessage } from "./teach";
 
 const VAL_SHARE = 0.1;
@@ -71,18 +72,26 @@ if (import.meta.main) {
   // A question may have been retried: the last trace wins.
   const latest = [...new Map(traces.map((t) => [t.id, t])).values()];
 
+  // Claude's reading of each answer against its cited PDF pages (finetune:pdf-review), if run.
+  const reviews = await loadReviews();
   const train: string[] = [];
   const val: string[] = [];
   const rejected: string[] = [];
   const kept: { t: Trace; messages: TraceMessage[] }[] = [];
   for (const t of latest) {
-    const v = await judge(t);
+    const review = reviews.get(t.id);
+    const v: Verdict = review?.problems.length
+      ? {
+          ok: false,
+          reason: `PDF review: ${review.problems.map((p) => `"${p.claim}": ${p.why}`).join(" | ")}`,
+        }
+      : await judge(t);
     if (!v.ok) {
       rejected.push(JSON.stringify({ id: t.id, question: t.question, reason: v.reason }));
       continue;
     }
     kept.push({ t, messages: v.messages });
-    (isVal(t.id) ? val : train).push(JSON.stringify({ messages: v.messages, tools }));
+    (isVal(t.id) ? val : train).push(JSON.stringify({ id: t.id, messages: v.messages, tools }));
   }
 
   const review = kept

@@ -1,0 +1,115 @@
+// Step 4 (after finetune:dataset): Claude reads each kept training answer next to the PDF pages
+// it cites and lists any statement those pages don't support. The automatic checks cover the
+// numbers; this covers the words ("bought with The Nature Conservancy", "paid for a boat ramp").
+//
+//   bun run finetune:pdf-review [--jobs 4]
+//
+// Writes data/tpwf/finetune/pdf-review.jsonl ({id, problems}), resumable: answers already
+// reviewed are skipped. finetune:dataset then drops every answer with a problem.
+import { appendFile } from "node:fs/promises";
+import { join } from "node:path";
+
+import { extractCites } from "#src/features/reports/local-check.evidence";
+
+import { pdfPages } from "#scripts/reports/pdf-text";
+import { jsonArray, runClaude } from "./claude-cli";
+import { OUT_DIR } from "./paths";
+
+const args = process.argv.slice(2);
+const JOBS = Number(args[args.indexOf("--jobs") + 1] ?? 4) || 4;
+const MAX_PAGE_CHARS = 90_000; // stays under the OS's limit for one command-line argument
+const OUT = join(OUT_DIR, "pdf-review.jsonl");
+
+export type Review = { id: string; problems: { claim: string; why: string }[]; error?: string };
+
+const REVIEWER = `You check an answer about the Texas Parks and Wildlife Foundation (TPWF) against the
+pages of its annual reports that the answer cites. List every statement the cited pages do NOT
+support: a wrong fact, a wrong attribution (who did, paid for or received something), a cause or
+purpose the pages don't state, a wrong year, or a statement cited to a page that doesn't contain it.
+
+Don't list:
+- caveats and limits ("the statements are unaudited", "the reports don't say X", "not a complete total");
+- statements about which reports, years or statements exist ("there is no statement for 2012"): they
+  come from a database index, not from these pages;
+- totals, averages, differences or percentages computed from figures printed on the cited pages;
+- harmless wording or rounding ("$19.2 million" for $19,206,000);
+- statements without a citation that only introduce or summarize what is cited elsewhere.
+
+Reply with a JSON array, [] when everything is supported, else
+[{"claim": "<the statement>", "why": "<what the page actually says>"}], and nothing else.`;
+
+type Example = { id: string; question: string; answer: string };
+
+async function pagesText(answer: string): Promise<string> {
+  const parts: string[] = [];
+  for (const cite of new Set(extractCites(answer))) {
+    const m = /(\d{4}) annual report, p\. (\d+)/.exec(cite);
+    if (!m) continue;
+    const pages = await pdfPages(Number(m[1])).catch(() => []);
+    const text = pages[Number(m[2]) - 1];
+    if (text) parts.push(`=== [${m[1]} annual report, p. ${m[2]}] ===\n${text}`);
+  }
+  return parts.join("\n\n").slice(0, MAX_PAGE_CHARS);
+}
+
+async function review(e: Example): Promise<Review> {
+  const pages = await pagesText(e.answer);
+  if (!pages) return { id: e.id, problems: [] }; // no citations: only caveats or "not covered"
+  try {
+    const reply = await runClaude([
+      "--model",
+      "sonnet",
+      "--tools",
+      "",
+      "--",
+      `${REVIEWER}\n\nQuestion: ${e.question}\n\nAnswer:\n${e.answer}\n\nCited pages (text from the PDFs):\n${pages}`,
+    ]);
+    return { id: e.id, problems: jsonArray<{ claim: string; why: string }>(reply) };
+  } catch (error) {
+    return { id: e.id, problems: [], error: String(error).slice(0, 300) };
+  }
+}
+
+async function examples(): Promise<Example[]> {
+  const out: Example[] = [];
+  for (const file of ["train.jsonl", "val.jsonl"]) {
+    for (const line of (await Bun.file(join(OUT_DIR, file)).text()).split("\n")) {
+      if (!line) continue;
+      const { messages, id } = JSON.parse(line) as {
+        id: string;
+        messages: { role: string; content: string }[];
+      };
+      const question = messages.find((m) => m.role === "user")?.content ?? "";
+      out.push({ id, question, answer: messages.at(-1)?.content ?? "" });
+    }
+  }
+  return out;
+}
+
+/** Reviews so far, by answer id (the latest wins). */
+export async function loadReviews(): Promise<Map<string, Review>> {
+  const file = Bun.file(OUT);
+  if (!(await file.exists())) return new Map();
+  const rows = (await file.text())
+    .split("\n")
+    .filter(Boolean)
+    .map((l) => JSON.parse(l) as Review);
+  return new Map(rows.map((r) => [r.id, r]));
+}
+
+if (import.meta.main) {
+  const done = await loadReviews();
+  const todo = (await examples()).filter((e) => !done.has(e.id) || done.get(e.id)?.error);
+  console.log(`${done.size} reviewed, ${todo.length} to go, ${JOBS} at a time`);
+  let n = 0;
+  const worker = async () => {
+    for (let e = todo.shift(); e; e = todo.shift()) {
+      const r = await review(e);
+      await appendFile(OUT, `${JSON.stringify(r)}\n`);
+      n++;
+      const status = r.error ? `ERROR ${r.error.slice(0, 80)}` : `${r.problems.length} problem(s)`;
+      console.log(`[${n}] ${status} | ${e.question.slice(0, 70)}`);
+    }
+  };
+  await Promise.all(Array.from({ length: JOBS }, worker));
+}

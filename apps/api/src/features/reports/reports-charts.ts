@@ -49,6 +49,18 @@ function metricValue(y: YearFinancials, m: Metric): number | null {
   }
 }
 
+// Balance-sheet figures are printed on their own page in some reports.
+const BALANCE_SHEET: Metric[] = ["total_assets", "cash_and_investments"];
+
+/** Where a year's values for these metrics are printed: one or both statement pages. */
+function metricsCite(y: YearFinancials, metrics: Metric[]): string {
+  const sheet = y.balanceSheet.cite ?? y.cite;
+  const onSheet = metrics.some((m) => BALANCE_SHEET.includes(m));
+  const onActivities = metrics.some((m) => !BALANCE_SHEET.includes(m));
+  if (!onSheet || sheet === y.cite) return y.cite;
+  return onActivities ? `${y.cite} ${sheet}` : sheet;
+}
+
 const yearRange = (r: ChartRequest) => {
   const to = r.toYear ?? r.year ?? 2025;
   // No range asked for: every year with a statement (FY 2013 is the first).
@@ -73,7 +85,7 @@ async function trend(r: ChartRequest): Promise<Chart> {
         const v = metricValue(y, m);
         return v === null ? "not printed" : usd(v);
       }),
-      cite: y.cite,
+      cite: metricsCite(y, metrics),
     })),
     caveat: `${UNAUDITED}${missingNote(missingYears)}`,
   };
@@ -235,7 +247,7 @@ export function toOpenUI(c: Chart): string {
     ...(c.noteHeader
       ? [`Col(${str(c.noteHeader)}, [${c.table.map((r) => str(r.note ?? "")).join(", ")}])`]
       : []),
-    `Col("Source", [${c.table.map((r) => str(r.cite.replace(/^\[|\]$/g, ""))).join(", ")}])`,
+    `Col("Source", [${c.table.map((r) => str(r.cite.replace(/\]\s*\[/g, "; ").replace(/^\[|\]$/g, ""))).join(", ")}])`,
   ];
   return [
     `root = Stack([card])`,
