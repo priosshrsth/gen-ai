@@ -1,0 +1,1456 @@
+{
+  "reportYear": 2025,
+  "statement": {
+    "title": "Condensed Statement of Activities and Changes in Net Assets (For the Year Ended December 31, 2025); Condensed Statement of Financial Position (For the Years Ended December 31, 2025 & 2024)",
+    "page": 11,
+    "unaudited": false,
+    "columns": [
+      {
+        "fiscalYear": 2025,
+        "lines": [
+          {
+            "kind": "contribution_item",
+            "label": "Individuals",
+            "amount": 3867243,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Foundations",
+            "amount": 7884601,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Corporations",
+            "amount": 3892310,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Government & Other Organizations",
+            "amount": 2719674,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Bequest",
+            "amount": 250000,
+            "program": null
+          },
+          {
+            "kind": "contributions_total",
+            "label": "Total Contributions",
+            "amount": 18613828,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Investment Income",
+            "amount": 8654812,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Other Income",
+            "amount": 430761,
+            "program": null
+          },
+          {
+            "kind": "revenue_total",
+            "label": "TOTAL REVENUES AND ADDITIONS TO NET ASSETS",
+            "amount": 27699401,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Conservation",
+            "amount": 15206717,
+            "program": "land_habitat"
+          },
+          {
+            "kind": "program_item",
+            "label": "Stewards",
+            "amount": 740772,
+            "program": "outdoor_education"
+          },
+          {
+            "kind": "program_item",
+            "label": "Gear Up",
+            "amount": 2459523,
+            "program": "game_wardens"
+          },
+          {
+            "kind": "program_item",
+            "label": "Outreach & Education",
+            "amount": 798793,
+            "program": "outdoor_education"
+          },
+          {
+            "kind": "program_total",
+            "label": "Total Program",
+            "amount": 19205805,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Development",
+            "amount": 89006,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Management & General",
+            "amount": 875793,
+            "program": null
+          },
+          {
+            "kind": "support_total",
+            "label": "Total Support Services",
+            "amount": 964799,
+            "program": null
+          },
+          {
+            "kind": "expense_total",
+            "label": "TOTAL EXPENSES AND DEDUCTIONS TO NET ASSETS",
+            "amount": 20170604,
+            "program": null
+          },
+          {
+            "kind": "net_assets_beginning",
+            "label": "BEGINNING NET ASSETS",
+            "amount": 80200133,
+            "program": null
+          },
+          {
+            "kind": "net_change",
+            "label": "NET SURPLUS/(DEFICIT)",
+            "amount": 7528797,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "ENDING NET ASSETS",
+            "amount": 87728930,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Cash & Investments",
+            "amount": 79906988,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, Net",
+            "amount": 602413,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, Net",
+            "amount": 7530761,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 8408258,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 1396661,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "TOTAL ASSETS",
+            "amount": 97845081,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable & Other Liabilities",
+            "amount": 1707893,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (liability)",
+            "amount": 8408258,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "Total Liabilities",
+            "amount": 10116151,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Without Donor Restrictions",
+            "amount": 30282573,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "With Donor Restrictions",
+            "amount": 57446357,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "TOTAL NET ASSETS",
+            "amount": 87728930,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "TOTAL LIABILITIES AND NET ASSETS",
+            "amount": 97845081,
+            "program": null
+          }
+        ]
+      },
+      {
+        "fiscalYear": 2024,
+        "lines": [
+          {
+            "kind": "other",
+            "label": "Cash & Investments",
+            "amount": 74047232,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, Net",
+            "amount": 1090292,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, Net",
+            "amount": 7055915,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 7481462,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 1529380,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "TOTAL ASSETS",
+            "amount": 91204281,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable & Other Liabilities",
+            "amount": 3522686,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (liability)",
+            "amount": 7481462,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "Total Liabilities",
+            "amount": 11004148,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Without Donor Restrictions",
+            "amount": 30472995,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "With Donor Restrictions",
+            "amount": 49727138,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "TOTAL NET ASSETS",
+            "amount": 80200133,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "TOTAL LIABILITIES AND NET ASSETS",
+            "amount": 91204281,
+            "program": null
+          }
+        ]
+      }
+    ]
+  },
+  "figures": [
+    {
+      "value": 15000000,
+      "unit": "USD",
+      "kind": "invested",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2025,
+      "periodTo": 2025,
+      "description": "In 2025, TPWF invested over $15 million to fortify and extend Texas' conservation footprint.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "land_habitat",
+        "wildlife",
+        "fisheries_water",
+        "state_parks",
+        "game_wardens",
+        "outdoor_education"
+      ],
+      "page": 2,
+      "quote": "All told, in 2025, TPWF invested over $15 million to fortify and extend Texas’ conservation footprint.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF's own 2025 investment"
+    },
+    {
+      "value": 50,
+      "unit": "gallons",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "A healthy adult Gulf oyster can filter up to 50 gallons of water a day, the reason TPWF supports protecting Texas oyster reefs.",
+      "project": "S. Reed Morian Oyster Buyback Program",
+      "places": [],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 3,
+      "quote": "A healthy adult oyster can filter up to 50 gallons of water a day while helping stabilize shorelines and improve water quality.",
+      "funds": "not_money",
+      "fundsNote": "gallons of water"
+    },
+    {
+      "value": 30000,
+      "unit": "USD",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2025,
+      "periodTo": 2025,
+      "description": "Through the S. Reed Morian Oyster Buyback Program, TPWF and TPWD offered Texas commercial oyster license holders a flat rate of $30,000 per license, combining private and public funds.",
+      "project": "S. Reed Morian Oyster Buyback Program",
+      "places": [],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 3,
+      "quote": "Through the S. Reed Morian Oyster Buyback Program, launched in 2025, TPWF and TPWD leveraged the power of private dollars with public funds to provide commercial oyster license holders with a compelling flat-rate offer of $30,000 per license.",
+      "funds": "combined",
+      "fundsNote": "per-license offer from private dollars (TPWF) and public funds (TPWD)"
+    },
+    {
+      "value": 545,
+      "unit": "licenses",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2025,
+      "periodTo": 2025,
+      "description": "There were 545 commercial oyster licenses in existence in Texas in 2025, when the S. Reed Morian Oyster Buyback Program began.",
+      "project": "S. Reed Morian Oyster Buyback Program",
+      "places": [],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 3,
+      "quote": "Of the 545 commercial oyster licenses in existence in 2025, TPWD was able to permanently retire 112 licenses in the inaugural round of buybacks, with an additional 46 oyster licenses retired in 2026.",
+      "funds": "not_money",
+      "fundsNote": "license count"
+    },
+    {
+      "value": 112,
+      "unit": "licenses",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2025,
+      "periodTo": 2025,
+      "description": "TPWD permanently retired 112 Texas commercial oyster licenses in the inaugural 2025 round of the TPWF-supported S. Reed Morian Oyster Buyback Program.",
+      "project": "S. Reed Morian Oyster Buyback Program",
+      "places": [],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 3,
+      "quote": "Of the 545 commercial oyster licenses in existence in 2025, TPWD was able to permanently retire 112 licenses in the inaugural round of buybacks, with an additional 46 oyster licenses retired in 2026.",
+      "funds": "not_money",
+      "fundsNote": "license count"
+    },
+    {
+      "value": 46,
+      "unit": "licenses",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2026,
+      "periodTo": 2026,
+      "description": "An additional 46 Texas commercial oyster licenses were retired in 2026 through the S. Reed Morian Oyster Buyback Program.",
+      "project": "S. Reed Morian Oyster Buyback Program",
+      "places": [],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 3,
+      "quote": "Of the 545 commercial oyster licenses in existence in 2025, TPWD was able to permanently retire 112 licenses in the inaugural round of buybacks, with an additional 46 oyster licenses retired in 2026.",
+      "funds": "not_money",
+      "fundsNote": "license count"
+    },
+    {
+      "value": 30,
+      "unit": "percent",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 2025,
+      "periodTo": 2026,
+      "description": "Since 2025, nearly 30 percent of all Texas commercial oyster licenses have been removed from the fishery through the S. Reed Morian Oyster Buyback Program, more than all previous TPWD buyback rounds combined.",
+      "project": "S. Reed Morian Oyster Buyback Program",
+      "places": [],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 3,
+      "quote": "Since 2025, nearly 30 percent of all oyster licenses have been removed from the fishery in Texas.",
+      "funds": "not_money",
+      "fundsNote": "percent of licenses"
+    },
+    {
+      "value": 5000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Palo Pinto Mountains State Park, built with TPWF support, covers nearly 5,000 acres of rolling hills, trails and Tucker Lake about 75 miles west of Dallas-Fort Worth.",
+      "project": "Palo Pinto Mountains State Park",
+      "places": [
+        "Palo Pinto Mountains State Park",
+        "Tucker Lake",
+        "Dallas-Fort Worth"
+      ],
+      "regions": [
+        "prairies_lakes"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 4,
+      "quote": "Located just 75 miles west of Dallas-Fort Worth, nearly 5,000 acres of rolling hills, trails, and the serene Tucker Lake create a must-experience outdoor destination in one of the fastest-growing regions in the country.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 10000000,
+      "unit": "USD",
+      "kind": "goal",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": 2019,
+      "periodTo": null,
+      "description": "TPWF launched a campaign in 2019 to raise $10 million to help bring Palo Pinto Mountains State Park to life.",
+      "project": "Palo Pinto Mountains State Park",
+      "places": [
+        "Palo Pinto Mountains State Park"
+      ],
+      "regions": [
+        "prairies_lakes"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 4,
+      "quote": "TPWF launched a campaign in 2019 to raise $10 million to help bring the park to life.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF campaign goal, donors' gifts to TPWF"
+    },
+    {
+      "value": 16,
+      "unit": "miles",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Palo Pinto Mountains State Park, whose visitor facilities TPWF built, includes 16 miles of trails.",
+      "project": "Palo Pinto Mountains State Park",
+      "places": [
+        "Palo Pinto Mountains State Park"
+      ],
+      "regions": [
+        "prairies_lakes"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 4,
+      "quote": "In addition to 16 miles of trails, the park includes a visitor center and stunning outdoor pavilion and overlook, an expansive picnic area and playscape, fishing pier, boat ramp, and a range of camping options, from drive-in to backcountry sites.",
+      "funds": "not_money",
+      "fundsNote": "miles of trails"
+    },
+    {
+      "value": 15000,
+      "unit": "visitors",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2026,
+      "periodTo": 2026,
+      "description": "Palo Pinto Mountains State Park welcomed more than 15,000 visitors in its first month after opening on March 1, 2026.",
+      "project": "Palo Pinto Mountains State Park",
+      "places": [
+        "Palo Pinto Mountains State Park"
+      ],
+      "regions": [
+        "prairies_lakes"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 4,
+      "quote": "The park officially opened to the public on March 1, 2026, and it welcomed more than 15,000 visitors for day use and overnight camping in just its first month, a resounding win for the millions of annual parkgoers in search of wild new places to explore and enjoy in Texas.",
+      "funds": "not_money",
+      "fundsNote": "visitors"
+    },
+    {
+      "value": 3073,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2025,
+      "periodTo": 2025,
+      "description": "In 2025, the 3,073-acre Enchanted Rock Ranch in Llano County was purchased, with TPWF's Land Conservation Manager leading negotiations, more than doubling Enchanted Rock State Natural Area.",
+      "project": "Enchanted Rock Ranch acquisition",
+      "places": [
+        "Enchanted Rock Ranch",
+        "Enchanted Rock State Natural Area",
+        "Llano County"
+      ],
+      "regions": [
+        "hill_country"
+      ],
+      "programs": [
+        "state_parks",
+        "land_habitat"
+      ],
+      "page": 5,
+      "quote": "There’s now more land to love surrounding Texas’ most enchanted rock, thanks to the 2025 purchase of the 3,073-acre Enchanted Rock Ranch.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 1000000000,
+      "unit": "USD",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "The newly added Enchanted Rock Ranch land is being developed through the $1 billion Centennial Parks Conservation Fund.",
+      "project": "Centennial Parks Conservation Fund",
+      "places": [
+        "Enchanted Rock Ranch",
+        "Enchanted Rock State Natural Area"
+      ],
+      "regions": [
+        "hill_country"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 5,
+      "quote": "The newly added land is actively being developed through the $1 billion Centennial Parks Conservation Fund.",
+      "funds": "others",
+      "fundsNote": "Centennial Parks Conservation Fund, not TPWF money"
+    },
+    {
+      "value": 250000,
+      "unit": "visitors",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Enchanted Rock's pink granite dome draws more than a quarter of a million visitors each year.",
+      "project": "Enchanted Rock Ranch acquisition",
+      "places": [
+        "Enchanted Rock State Natural Area"
+      ],
+      "regions": [
+        "hill_country"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 5,
+      "quote": "In addition to greatly expanding Enchanted Rock’s footprint, the new acreage offers its own unique rock formation, and visitors can also soak up an entirely new viewshed of the iconic pink granite dome that captivates more than a quarter of a million visitors each year.",
+      "funds": "not_money",
+      "fundsNote": "visitors"
+    },
+    {
+      "value": 30,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2025,
+      "periodTo": 2025,
+      "description": "TPWF purchased 30 acres adjacent to Honey Creek State Natural Area in Comal County.",
+      "project": "Honey Creek State Natural Area expansion",
+      "places": [
+        "Honey Creek State Natural Area",
+        "Comal County"
+      ],
+      "regions": [
+        "hill_country"
+      ],
+      "programs": [
+        "land_habitat",
+        "state_parks"
+      ],
+      "page": 5,
+      "quote": "TPWF strengthened the long-term protection of one of Texas’ most ecologically significant landscapes by purchasing 30 acres adjacent to Honey Creek State Natural Area in Comal County.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 1250,
+      "unit": "feet",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2025,
+      "periodTo": 2025,
+      "description": "The 30 acres TPWF bought next to Honey Creek State Natural Area include 1,250 feet of Honey Creek on both banks.",
+      "project": "Honey Creek State Natural Area expansion",
+      "places": [
+        "Honey Creek",
+        "Honey Creek State Natural Area",
+        "Comal County"
+      ],
+      "regions": [
+        "hill_country"
+      ],
+      "programs": [
+        "land_habitat",
+        "fisheries_water"
+      ],
+      "page": 5,
+      "quote": "The property includes 1,250 feet of Honey Creek on both banks, adding valuable riparian habitat and helping safeguard water quality within this fragile watershed.",
+      "funds": "not_money",
+      "fundsNote": "feet of creek"
+    },
+    {
+      "value": 4700,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "With TPWF's Honey Creek purchase, the protected Honey Creek SNA and Guadalupe River State Park landscape now covers roughly 4,700 acres.",
+      "project": "Honey Creek State Natural Area expansion",
+      "places": [
+        "Honey Creek State Natural Area",
+        "Guadalupe River State Park",
+        "Comal County"
+      ],
+      "regions": [
+        "hill_country"
+      ],
+      "programs": [
+        "land_habitat",
+        "state_parks"
+      ],
+      "page": 5,
+      "quote": "Together with Guadalupe River State Park, the protected landscape now encompasses roughly 4,700 acres.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 6900,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "The new Trinity River Wildlife Management Area in Anderson County, made possible by TPWF-secured matching funds, spans roughly 6,900 acres.",
+      "project": "Trinity River WMA",
+      "places": [
+        "Trinity River WMA",
+        "Trinity River",
+        "Anderson County"
+      ],
+      "regions": [
+        "pineywoods"
+      ],
+      "programs": [
+        "land_habitat",
+        "wildlife"
+      ],
+      "page": 5,
+      "quote": "Spanning roughly 6,900 acres along the Trinity River in Anderson County, the WMA protects important bottomland forests, wetlands, and prairies, and adds more than 11 miles of Trinity River frontage to a growing conservation corridor.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 11,
+      "unit": "miles",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Trinity River WMA adds more than 11 miles of Trinity River frontage to a conservation corridor in Anderson County.",
+      "project": "Trinity River WMA",
+      "places": [
+        "Trinity River WMA",
+        "Trinity River",
+        "Anderson County"
+      ],
+      "regions": [
+        "pineywoods"
+      ],
+      "programs": [
+        "land_habitat",
+        "fisheries_water"
+      ],
+      "page": 5,
+      "quote": "Spanning roughly 6,900 acres along the Trinity River in Anderson County, the WMA protects important bottomland forests, wetlands, and prairies, and adds more than 11 miles of Trinity River frontage to a growing conservation corridor.",
+      "funds": "not_money",
+      "fundsNote": "miles of river frontage"
+    },
+    {
+      "value": 38000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "The Middle Trinity River Ecosystem Project, which includes Trinity River, Gus Engeling, Richland Creek, Big Lake Bottom and Keechi Creek WMAs, spans more than 38,000 acres.",
+      "project": "Middle Trinity River Ecosystem Project",
+      "places": [
+        "Trinity River WMA",
+        "Gus Engeling WMA",
+        "Richland Creek WMA",
+        "Big Lake Bottom WMA",
+        "Keechi Creek WMA"
+      ],
+      "regions": [
+        "pineywoods",
+        "prairies_lakes"
+      ],
+      "programs": [
+        "land_habitat",
+        "wildlife"
+      ],
+      "page": 5,
+      "quote": "Trinity River WMA is the latest expansion to the Middle Trinity River Ecosystem Project, a patchwork of protected properties that includes Gus Engeling, Richland Creek, Big Lake Bottom, and Keechi Creek WMAs and spans more than 38,000 acres.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 1000000,
+      "unit": "visitors",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 1996,
+      "periodTo": null,
+      "description": "The Edwin L. Cox, Jr., Texas Freshwater Fisheries Center in Athens, renovated by TPWF with a legacy gift from Bill Hill's estate, has greeted more than a million visitors since opening in 1996.",
+      "project": "Texas Freshwater Fisheries Center renovation",
+      "places": [
+        "Edwin L. Cox, Jr., Texas Freshwater Fisheries Center",
+        "Athens"
+      ],
+      "regions": [
+        "prairies_lakes"
+      ],
+      "programs": [
+        "fisheries_water",
+        "outdoor_education"
+      ],
+      "page": 7,
+      "quote": "The landmark gift helped TPWF carry out an extensive multi-million-dollar renovation of the visitor center and hatchery, which has greeted more than a million visitors since its opening in 1996.",
+      "funds": "not_money",
+      "fundsNote": "visitors"
+    },
+    {
+      "value": 6000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2025,
+      "periodTo": 2026,
+      "description": "In its first year, TPWF's Shorebird Habitat Management and Restoration Fund, launched in fall 2025 with Knobloch Family Foundation support, restored nearly 6,000 acres of shorebird habitat on Texas public lands.",
+      "project": "Shorebird Habitat Management and Restoration Fund",
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "wildlife",
+        "land_habitat"
+      ],
+      "page": 8,
+      "quote": "In just its first year, the fund has restored nearly 6,000 acres of habitat while improving hundreds more through strategic water management infrastructure.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 10000000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWF raised more than $10 million for visitor amenities at Palo Pinto Mountains State Park, Texas' newest state park.",
+      "project": "Palo Pinto Mountains State Park",
+      "places": [
+        "Palo Pinto Mountains State Park"
+      ],
+      "regions": [
+        "prairies_lakes"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 9,
+      "quote": "Bringing Texas’ newest state park to life by raising $10+ million for visitor amenities.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF raised from donors for Palo Pinto amenities"
+    },
+    {
+      "value": 6900,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWF helped protect 6,900 acres of bottomland forests and riparian habitat by supporting the new Trinity River Wildlife Management Area.",
+      "project": "Trinity River WMA",
+      "places": [
+        "Trinity River WMA"
+      ],
+      "regions": [
+        "pineywoods"
+      ],
+      "programs": [
+        "land_habitat",
+        "wildlife"
+      ],
+      "page": 9,
+      "quote": "Protecting 6,900 acres of important bottomland forests and riparian habitat by supporting a new WMA.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 12000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWF is conserving more than 12,000 acres of pristine barrier habitat on Matagorda Peninsula.",
+      "project": "Matagorda Peninsula",
+      "places": [
+        "Matagorda Peninsula"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat"
+      ],
+      "page": 9,
+      "quote": "Conserving 12,000+ acres of pristine barrier habitat.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 17351,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWF is acquiring 17,351 acres for Powderhorn Wildlife Management Area and State Park, Texas' single most important coastal land initiative to date.",
+      "project": "Powderhorn Wildlife Management Area and State Park",
+      "places": [
+        "Powderhorn Wildlife Management Area",
+        "Powderhorn State Park"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat",
+        "state_parks"
+      ],
+      "page": 9,
+      "quote": "Acquiring 17,351 acres, Texas’ single most important coastal land initiative to date.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 280000000,
+      "unit": "USD",
+      "kind": "invested",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 1991,
+      "periodTo": 2025,
+      "description": "TPWF has invested more than $280 million in Texas conservation since 1991.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "land_habitat",
+        "wildlife",
+        "fisheries_water",
+        "state_parks",
+        "game_wardens",
+        "outdoor_education"
+      ],
+      "page": 10,
+      "quote": "$280M+ INVESTED SINCE 1991",
+      "funds": "tpwf",
+      "fundsNote": "TPWF cumulative investment since 1991"
+    },
+    {
+      "value": 250000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWF's work has permanently protected more than 250,000 acres in Texas.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "land_habitat"
+      ],
+      "page": 10,
+      "quote": "250,000+ acres permanently protected",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 130000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWF's work has restored 130,000 acres of native grassland habitat in Texas.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "land_habitat",
+        "wildlife"
+      ],
+      "page": 10,
+      "quote": "130,000 acres of native grassland habitat restored",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 12000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWF has protected more than 12,000 acres of pristine barrier habitat on Matagorda Peninsula.",
+      "project": "Matagorda Peninsula",
+      "places": [
+        "Matagorda Peninsula"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat"
+      ],
+      "page": 10,
+      "quote": "12,000+ acres of pristine barrier habitat on Matagorda Peninsula protected",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 90,
+      "unit": "cents",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "90 cents of every dollar donated to TPWF has a direct impact.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 10,
+      "quote": "90 cents of every dollar donated has a direct impact",
+      "funds": "not_money",
+      "fundsNote": "share of donations, a ratio not an amount"
+    },
+    {
+      "value": 50000000,
+      "unit": "USD",
+      "kind": "invested",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWF has invested more than $50 million to expand and improve Texas State Parks.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 10,
+      "quote": "$50M+ invested to expand and improve Texas State Parks",
+      "funds": "tpwf",
+      "fundsNote": "TPWF cumulative investment in state parks"
+    },
+    {
+      "value": 15000000,
+      "unit": "USD",
+      "kind": "invested",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWF has invested more than $15 million in hatcheries and cutting-edge research facilities in Texas.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 10,
+      "quote": "$15M+ invested in hatcheries and cutting-edge research facilities",
+      "funds": "tpwf",
+      "fundsNote": "TPWF cumulative investment in hatcheries and research"
+    },
+    {
+      "value": 8000000,
+      "unit": "USD",
+      "kind": "spent",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 2017,
+      "periodTo": null,
+      "description": "More than $8 million worth of life-saving equipment has been delivered to Texas Game Wardens through TPWF's S. Reed Morian Gear Up for Game Wardens program (launched 2017).",
+      "project": "S. Reed Morian Gear Up for Game Wardens",
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "game_wardens"
+      ],
+      "page": 10,
+      "quote": "$8M+ worth of life-saving equipment delivered through the S. Reed Morian Gear Up for Game Wardens program",
+      "funds": "tpwf",
+      "fundsNote": "equipment delivered via TPWF's Gear Up program"
+    },
+    {
+      "value": 95,
+      "unit": "percent",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2025,
+      "periodTo": 2025,
+      "description": "Programs made up 95% of TPWF's 2025 expenses.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 11,
+      "quote": "Program 95%",
+      "funds": "not_money",
+      "fundsNote": "percent share of TPWF expenses"
+    },
+    {
+      "value": 1,
+      "unit": "percent",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2025,
+      "periodTo": 2025,
+      "description": "Development (fundraising) made up less than 1% of TPWF's 2025 expenses.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 11,
+      "quote": "Development <1%",
+      "funds": "not_money",
+      "fundsNote": "percent share of TPWF expenses"
+    },
+    {
+      "value": 4,
+      "unit": "percent",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2025,
+      "periodTo": 2025,
+      "description": "Management and general costs made up 4% of TPWF's 2025 expenses.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 11,
+      "quote": "Management & General 4%",
+      "funds": "not_money",
+      "fundsNote": "percent share of TPWF expenses"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "summary": "Cover of TPWF's 2025 Annual Report.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 2,
+      "summary": "Letter from Chairman Michael S. Greene and Executive Director Anne Brown: TPWF invested over $15 million in Texas conservation in 2025, its 35th year.",
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "land_habitat",
+        "wildlife",
+        "fisheries_water",
+        "state_parks",
+        "game_wardens",
+        "outdoor_education"
+      ],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 3,
+      "summary": "The S. Reed Morian Oyster Buyback Program launched in 2025, retiring 112 oyster licenses in its first round, and a tribute to S. Reed Morian, after whom the Gear Up for Game Wardens program is also named.",
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "fisheries_water",
+        "game_wardens"
+      ],
+      "places": [],
+      "projects": [
+        "S. Reed Morian Oyster Buyback Program",
+        "S. Reed Morian Gear Up for Game Wardens"
+      ]
+    },
+    {
+      "page": 4,
+      "summary": "Palo Pinto Mountains State Park, funded through TPWF's $10 million campaign, opened March 1, 2026, and a tribute to Commissioner Philip Montgomery.",
+      "regions": [
+        "prairies_lakes"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "places": [
+        "Palo Pinto Mountains State Park",
+        "Tucker Lake",
+        "Dallas-Fort Worth"
+      ],
+      "projects": [
+        "Palo Pinto Mountains State Park"
+      ]
+    },
+    {
+      "page": 5,
+      "summary": "Land acquisitions: the 3,073-acre Enchanted Rock Ranch, 30 acres at Honey Creek SNA, and the roughly 6,900-acre Trinity River WMA in East Texas.",
+      "regions": [
+        "hill_country",
+        "pineywoods"
+      ],
+      "programs": [
+        "land_habitat",
+        "state_parks",
+        "wildlife"
+      ],
+      "places": [
+        "Enchanted Rock State Natural Area",
+        "Llano County",
+        "Honey Creek State Natural Area",
+        "Comal County",
+        "Guadalupe River State Park",
+        "Trinity River WMA",
+        "Anderson County",
+        "Gus Engeling WMA"
+      ],
+      "projects": [
+        "Enchanted Rock Ranch acquisition",
+        "Honey Creek State Natural Area expansion",
+        "Trinity River WMA",
+        "Middle Trinity River Ecosystem Project"
+      ]
+    },
+    {
+      "page": 6,
+      "summary": "Conservation partners TPWF incubates as fiduciary: Gulf Trust, Friends of Sabine Reefs, Devils River Conservancy and Friends of the Pecos River.",
+      "regions": [
+        "gulf_coast",
+        "big_bend_country"
+      ],
+      "programs": [
+        "fisheries_water",
+        "land_habitat"
+      ],
+      "places": [
+        "Sabine Pass",
+        "Devils River",
+        "Pecos River"
+      ],
+      "projects": [
+        "Gulf Trust",
+        "Friends of Sabine Reefs",
+        "Devils River Conservancy",
+        "Friends of the Pecos River"
+      ]
+    },
+    {
+      "page": 7,
+      "summary": "Bill Hill's legacy gift funded the renovation of the Texas Freshwater Fisheries Center in Athens, plus the John Graves Legacy Society members list.",
+      "regions": [
+        "prairies_lakes"
+      ],
+      "programs": [
+        "fisheries_water",
+        "outdoor_education"
+      ],
+      "places": [
+        "Edwin L. Cox, Jr., Texas Freshwater Fisheries Center",
+        "Athens"
+      ],
+      "projects": [
+        "Texas Freshwater Fisheries Center renovation",
+        "John Graves Legacy Society"
+      ]
+    },
+    {
+      "page": 8,
+      "summary": "The Shorebird Habitat Management and Restoration Fund, launched in fall 2025, restored nearly 6,000 acres of habitat in its first year.",
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "wildlife",
+        "land_habitat"
+      ],
+      "places": [],
+      "projects": [
+        "Shorebird Habitat Management and Restoration Fund"
+      ]
+    },
+    {
+      "page": 9,
+      "summary": "'Our Impact' map of TPWF's 2025 initiatives across Texas ecoregions, plus a list of all programs supported.",
+      "regions": [
+        "big_bend_country",
+        "gulf_coast",
+        "hill_country",
+        "panhandle_plains",
+        "pineywoods",
+        "prairies_lakes",
+        "south_texas_plains"
+      ],
+      "programs": [
+        "land_habitat",
+        "wildlife",
+        "fisheries_water",
+        "state_parks",
+        "game_wardens",
+        "outdoor_education"
+      ],
+      "places": [
+        "Big Bend Ranch State Park",
+        "Franklin Mountains State Park",
+        "Palo Pinto Mountains State Park",
+        "Trinity River WMA",
+        "Matagorda Peninsula",
+        "Powderhorn WMA",
+        "Enchanted Rock State Natural Area",
+        "Honey Creek State Natural Area"
+      ],
+      "projects": [
+        "S. Reed Morian Oyster Buyback Program",
+        "Palo Pinto Mountains State Park",
+        "Powderhorn Wildlife Management Area and State Park",
+        "Pollinators & Prairies",
+        "West Texas Black Bear Research & Outreach Program",
+        "Texas Desert Bighorn Sheep Coalition"
+      ]
+    },
+    {
+      "page": 10,
+      "summary": "'By the Numbers': $280M+ invested since 1991, 250,000+ acres protected, $50M+ for state parks, $8M+ in game warden equipment.",
+      "regions": [
+        "statewide",
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat",
+        "state_parks",
+        "fisheries_water",
+        "game_wardens",
+        "outdoor_education"
+      ],
+      "places": [
+        "Matagorda Peninsula"
+      ],
+      "projects": [
+        "S. Reed Morian Gear Up for Game Wardens"
+      ]
+    },
+    {
+      "page": 11,
+      "summary": "Condensed financial statements: 2025 revenues of $27,699,401, expenses of $20,170,604, and ending net assets of $87,728,930.",
+      "regions": [],
+      "programs": [
+        "operations"
+      ],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 12,
+      "summary": "Donor list of individuals and foundations who gave in 2025.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 13,
+      "summary": "Donor list continued: individuals, foundations, organizations and corporations, plus report credits.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 14,
+      "summary": "Board of trustees and staff leadership, and a note on the cover theme: the Pollinators & Prairies program and the Wild Thumb app.",
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "wildlife",
+        "outdoor_education"
+      ],
+      "places": [],
+      "projects": [
+        "Pollinators & Prairies",
+        "Wild Thumb app"
+      ]
+    },
+    {
+      "page": 15,
+      "summary": "Back cover with TPWF contact information and a request to remember TPWF in estate plans.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    }
+  ]
+}

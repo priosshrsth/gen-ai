@@ -1,0 +1,1085 @@
+{
+  "reportYear": 2012,
+  "statement": null,
+  "figures": [
+    {
+      "value": 1408443,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Texas Parks and Wildlife Department oversees 1,408,443 acres, an area nearly twice the size of Rhode Island.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "land_habitat",
+        "state_parks"
+      ],
+      "page": 2,
+      "quote": "Texas Parks and Wildlife Department oversees an amazing 1,408,443 acres – an area nearly twice the size of Rhode Island.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 96,
+      "unit": "parks",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD manages 96 State Parks and Historic Sites in 98 counties.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 2,
+      "quote": "TPWD manages 96 State Parks and Historic Sites in 98 counties as well as 49 Wildlife Management Areas that provide nearly 1.1 million acres of hunting land for public use.",
+      "funds": "not_money",
+      "fundsNote": "count of parks"
+    },
+    {
+      "value": 98,
+      "unit": "counties",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD's 96 State Parks and Historic Sites are located in 98 Texas counties.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 2,
+      "quote": "TPWD manages 96 State Parks and Historic Sites in 98 counties as well as 49 Wildlife Management Areas that provide nearly 1.1 million acres of hunting land for public use.",
+      "funds": "not_money",
+      "fundsNote": "count of counties"
+    },
+    {
+      "value": 49,
+      "unit": "wildlife management areas",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD manages 49 Wildlife Management Areas in Texas.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "land_habitat",
+        "wildlife"
+      ],
+      "page": 2,
+      "quote": "TPWD manages 96 State Parks and Historic Sites in 98 counties as well as 49 Wildlife Management Areas that provide nearly 1.1 million acres of hunting land for public use.",
+      "funds": "not_money",
+      "fundsNote": "count of WMAs"
+    },
+    {
+      "value": 1100000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD's 49 Wildlife Management Areas provide nearly 1.1 million acres of hunting land for public use.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "land_habitat",
+        "outdoor_education"
+      ],
+      "page": 2,
+      "quote": "TPWD manages 96 State Parks and Historic Sites in 98 counties as well as 49 Wildlife Management Areas that provide nearly 1.1 million acres of hunting land for public use.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 4000000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2012,
+      "periodTo": 2012,
+      "description": "Texas Parks and Wildlife Foundation raised over $4 million to support conservation in Texas in 2012.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 3,
+      "quote": "The numbers are impressive: the Foundation raised over $4 million dollars to support conservation in Texas – a feat made possible by the exceptional commitment of our supporters, the Foundation’s dedicated Board of Trustees, and the record-breaking success of the Conservation Hall of Fame Dinner – which this year honored the conservation efforts of T. Boone Pickens and raised more than $1 million for conservation.",
+      "funds": "tpwf",
+      "fundsNote": "Raised by TPWF in 2012"
+    },
+    {
+      "value": 1000000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2012,
+      "periodTo": 2012,
+      "description": "TPWF's record-breaking 2012 Conservation Hall of Fame Dinner, honoring T. Boone Pickens, raised more than $1 million for conservation.",
+      "project": "Conservation Hall of Fame Dinner",
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 3,
+      "quote": "The numbers are impressive: the Foundation raised over $4 million dollars to support conservation in Texas – a feat made possible by the exceptional commitment of our supporters, the Foundation’s dedicated Board of Trustees, and the record-breaking success of the Conservation Hall of Fame Dinner – which this year honored the conservation efforts of T. Boone Pickens and raised more than $1 million for conservation.",
+      "funds": "tpwf",
+      "fundsNote": "Raised by TPWF's Hall of Fame Dinner"
+    },
+    {
+      "value": 3700,
+      "unit": "streams",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD assists in the stewardship of Texas' 3,700 named streams.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 3,
+      "quote": "TPWD also assists in the stewardship of Texas’ 3,700 named streams, 15 major rivers, countless lakes and ponds, and 3,300 miles of tidal shoreline along the Gulf Coast.",
+      "funds": "not_money",
+      "fundsNote": "count of streams"
+    },
+    {
+      "value": 15,
+      "unit": "rivers",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD assists in the stewardship of Texas' 15 major rivers.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 3,
+      "quote": "TPWD also assists in the stewardship of Texas’ 3,700 named streams, 15 major rivers, countless lakes and ponds, and 3,300 miles of tidal shoreline along the Gulf Coast.",
+      "funds": "not_money",
+      "fundsNote": "count of rivers"
+    },
+    {
+      "value": 3300,
+      "unit": "miles",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD assists in the stewardship of 3,300 miles of tidal shoreline along the Texas Gulf Coast.",
+      "project": null,
+      "places": [
+        "Gulf Coast"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 3,
+      "quote": "TPWD also assists in the stewardship of Texas’ 3,700 named streams, 15 major rivers, countless lakes and ponds, and 3,300 miles of tidal shoreline along the Gulf Coast.",
+      "funds": "not_money",
+      "fundsNote": "miles of shoreline"
+    },
+    {
+      "value": 90000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "The Sabine Lake estuary on the Texas-Louisiana border covers 90,000 acres and likely holds the largest un-fished oyster reef in the U.S.",
+      "project": "Sabine Lake Oyster Reef Restoration",
+      "places": [
+        "Sabine Lake"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 4,
+      "quote": "Situated on the border between Louisiana and Texas, the oyster reef system in this 90,000-acre estuary is likely the largest un-fished oyster reef in the U.S.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 26,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD plans to restore 26 acres of oyster habitat in Sabine Lake through the Sabine Lake Oyster Reef Restoration project, a TPWF 2012-13 key priority.",
+      "project": "Sabine Lake Oyster Reef Restoration",
+      "places": [
+        "Sabine Lake"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 4,
+      "quote": "With Louisiana taking steps to open their side to commercial oyster fishing, TPWD plans to restore 26 acres of oyster habitat.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 8,
+      "unit": "fisheries",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD operates 8 state fish hatcheries (fisheries).",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 4,
+      "quote": "TPWD operates 8 state fisheries that annually stock approximately 41 million fish into Texas waters.",
+      "funds": "not_money",
+      "fundsNote": "count of hatcheries"
+    },
+    {
+      "value": 41000000,
+      "unit": "fish",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD's 8 state fisheries annually stock approximately 41 million fish into Texas waters.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 4,
+      "quote": "TPWD operates 8 state fisheries that annually stock approximately 41 million fish into Texas waters.",
+      "funds": "not_money",
+      "fundsNote": "fish count"
+    },
+    {
+      "value": 27500000,
+      "unit": "fish",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD Coastal Fisheries stocked 27.5 million fish into Texas coastal bays.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 4,
+      "quote": "Coastal fisheries stocked 27.5 million fish into coastal bays, including 16.2 million saltwater red drum, 9.4 million spotted seatrout and 1.79 million freshwater red drum and 3,823 flounder.",
+      "funds": "not_money",
+      "fundsNote": "fish count"
+    },
+    {
+      "value": 16200000,
+      "unit": "fish",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD Coastal Fisheries stocked 16.2 million saltwater red drum into Texas coastal bays.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 4,
+      "quote": "Coastal fisheries stocked 27.5 million fish into coastal bays, including 16.2 million saltwater red drum, 9.4 million spotted seatrout and 1.79 million freshwater red drum and 3,823 flounder.",
+      "funds": "not_money",
+      "fundsNote": "fish count"
+    },
+    {
+      "value": 9400000,
+      "unit": "fish",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD Coastal Fisheries stocked 9.4 million spotted seatrout into Texas coastal bays.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 4,
+      "quote": "Coastal fisheries stocked 27.5 million fish into coastal bays, including 16.2 million saltwater red drum, 9.4 million spotted seatrout and 1.79 million freshwater red drum and 3,823 flounder.",
+      "funds": "not_money",
+      "fundsNote": "fish count"
+    },
+    {
+      "value": 1790000,
+      "unit": "fish",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD Coastal Fisheries stocked 1.79 million freshwater red drum.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 4,
+      "quote": "Coastal fisheries stocked 27.5 million fish into coastal bays, including 16.2 million saltwater red drum, 9.4 million spotted seatrout and 1.79 million freshwater red drum and 3,823 flounder.",
+      "funds": "not_money",
+      "fundsNote": "fish count"
+    },
+    {
+      "value": 3823,
+      "unit": "fish",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD Coastal Fisheries stocked 3,823 flounder into Texas coastal bays.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 4,
+      "quote": "Coastal fisheries stocked 27.5 million fish into coastal bays, including 16.2 million saltwater red drum, 9.4 million spotted seatrout and 1.79 million freshwater red drum and 3,823 flounder.",
+      "funds": "not_money",
+      "fundsNote": "fish count"
+    },
+    {
+      "value": 13400000,
+      "unit": "fish",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD Inland Fisheries stocked 13.4 million fish into Texas inland waters.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 5,
+      "quote": "Inland fisheries stocked 13.4 million fish including 110,440 blue catfish, 338,552 bluegill sunfish, 431,591 channel catfish, 10.55 million largemouth bass, 168,338 Guadalupe bass, 1.3 million hybrid striped bass, 288,939 smallmouth bass, 50,687 striped bass and 105,549 saugeye.",
+      "funds": "not_money",
+      "fundsNote": "fish count"
+    },
+    {
+      "value": 110440,
+      "unit": "fish",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD Inland Fisheries stocked 110,440 blue catfish.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 5,
+      "quote": "Inland fisheries stocked 13.4 million fish including 110,440 blue catfish, 338,552 bluegill sunfish, 431,591 channel catfish, 10.55 million largemouth bass, 168,338 Guadalupe bass, 1.3 million hybrid striped bass, 288,939 smallmouth bass, 50,687 striped bass and 105,549 saugeye.",
+      "funds": "not_money",
+      "fundsNote": "fish count"
+    },
+    {
+      "value": 338552,
+      "unit": "fish",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD Inland Fisheries stocked 338,552 bluegill sunfish.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 5,
+      "quote": "Inland fisheries stocked 13.4 million fish including 110,440 blue catfish, 338,552 bluegill sunfish, 431,591 channel catfish, 10.55 million largemouth bass, 168,338 Guadalupe bass, 1.3 million hybrid striped bass, 288,939 smallmouth bass, 50,687 striped bass and 105,549 saugeye.",
+      "funds": "not_money",
+      "fundsNote": "fish count"
+    },
+    {
+      "value": 431591,
+      "unit": "fish",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD Inland Fisheries stocked 431,591 channel catfish.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 5,
+      "quote": "Inland fisheries stocked 13.4 million fish including 110,440 blue catfish, 338,552 bluegill sunfish, 431,591 channel catfish, 10.55 million largemouth bass, 168,338 Guadalupe bass, 1.3 million hybrid striped bass, 288,939 smallmouth bass, 50,687 striped bass and 105,549 saugeye.",
+      "funds": "not_money",
+      "fundsNote": "fish count"
+    },
+    {
+      "value": 10550000,
+      "unit": "fish",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD Inland Fisheries stocked 10.55 million largemouth bass.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 5,
+      "quote": "Inland fisheries stocked 13.4 million fish including 110,440 blue catfish, 338,552 bluegill sunfish, 431,591 channel catfish, 10.55 million largemouth bass, 168,338 Guadalupe bass, 1.3 million hybrid striped bass, 288,939 smallmouth bass, 50,687 striped bass and 105,549 saugeye.",
+      "funds": "not_money",
+      "fundsNote": "fish count"
+    },
+    {
+      "value": 168338,
+      "unit": "fish",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD Inland Fisheries stocked 168,338 Guadalupe bass.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 5,
+      "quote": "Inland fisheries stocked 13.4 million fish including 110,440 blue catfish, 338,552 bluegill sunfish, 431,591 channel catfish, 10.55 million largemouth bass, 168,338 Guadalupe bass, 1.3 million hybrid striped bass, 288,939 smallmouth bass, 50,687 striped bass and 105,549 saugeye.",
+      "funds": "not_money",
+      "fundsNote": "fish count"
+    },
+    {
+      "value": 1300000,
+      "unit": "fish",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD Inland Fisheries stocked 1.3 million hybrid striped bass.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 5,
+      "quote": "Inland fisheries stocked 13.4 million fish including 110,440 blue catfish, 338,552 bluegill sunfish, 431,591 channel catfish, 10.55 million largemouth bass, 168,338 Guadalupe bass, 1.3 million hybrid striped bass, 288,939 smallmouth bass, 50,687 striped bass and 105,549 saugeye.",
+      "funds": "not_money",
+      "fundsNote": "fish count"
+    },
+    {
+      "value": 288939,
+      "unit": "fish",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD Inland Fisheries stocked 288,939 smallmouth bass.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 5,
+      "quote": "Inland fisheries stocked 13.4 million fish including 110,440 blue catfish, 338,552 bluegill sunfish, 431,591 channel catfish, 10.55 million largemouth bass, 168,338 Guadalupe bass, 1.3 million hybrid striped bass, 288,939 smallmouth bass, 50,687 striped bass and 105,549 saugeye.",
+      "funds": "not_money",
+      "fundsNote": "fish count"
+    },
+    {
+      "value": 50687,
+      "unit": "fish",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD Inland Fisheries stocked 50,687 striped bass.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 5,
+      "quote": "Inland fisheries stocked 13.4 million fish including 110,440 blue catfish, 338,552 bluegill sunfish, 431,591 channel catfish, 10.55 million largemouth bass, 168,338 Guadalupe bass, 1.3 million hybrid striped bass, 288,939 smallmouth bass, 50,687 striped bass and 105,549 saugeye.",
+      "funds": "not_money",
+      "fundsNote": "fish count"
+    },
+    {
+      "value": 105549,
+      "unit": "fish",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD Inland Fisheries stocked 105,549 saugeye.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 5,
+      "quote": "Inland fisheries stocked 13.4 million fish including 110,440 blue catfish, 338,552 bluegill sunfish, 431,591 channel catfish, 10.55 million largemouth bass, 168,338 Guadalupe bass, 1.3 million hybrid striped bass, 288,939 smallmouth bass, 50,687 striped bass and 105,549 saugeye.",
+      "funds": "not_money",
+      "fundsNote": "fish count"
+    },
+    {
+      "value": 96,
+      "unit": "parks",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Texas has 96 State Parks safeguarding 621,492 acres in nearly every region of the state.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 6,
+      "quote": "Today, 96 State Parks safeguard 621,492 acres of astoundingly diverse forests, mountains, marshes, prairies, waterways and coastlines in nearly every region of Texas; numerous outdoor recreational and educational opportunities; and foster an understanding of Texas’ rich history.",
+      "funds": "not_money",
+      "fundsNote": "count of parks"
+    },
+    {
+      "value": 621492,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Texas' 96 State Parks safeguard 621,492 acres of forests, mountains, marshes, prairies, waterways and coastlines.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "state_parks",
+        "land_habitat"
+      ],
+      "page": 6,
+      "quote": "Today, 96 State Parks safeguard 621,492 acres of astoundingly diverse forests, mountains, marshes, prairies, waterways and coastlines in nearly every region of Texas; numerous outdoor recreational and educational opportunities; and foster an understanding of Texas’ rich history.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 215000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Big Bend Ranch State Park (215,000 acres) is among the valuable acquisitions through which TPWD more than doubled its acreage over 30 years.",
+      "project": null,
+      "places": [
+        "Big Bend Ranch State Park"
+      ],
+      "regions": [
+        "big_bend_country"
+      ],
+      "programs": [
+        "state_parks",
+        "land_habitat"
+      ],
+      "page": 6,
+      "quote": "In 30 years, Texas Parks and Wildlife Department has more than doubled its acreage to enhance outdoor recreational access and opportunities and preserve important wildlife habitat in the state, with valuable acquisitions like Big Bend Ranch State Park (215,000 acres), Palo Pinto Mountains State Park (3,300 acres) and an addition to the Devils River State Natural Area (17,639 acres).",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 3300,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Palo Pinto Mountains State Park (3,300 acres) is among TPWD's valuable land acquisitions of the past 30 years.",
+      "project": null,
+      "places": [
+        "Palo Pinto Mountains State Park"
+      ],
+      "regions": [
+        "prairies_lakes"
+      ],
+      "programs": [
+        "state_parks",
+        "land_habitat"
+      ],
+      "page": 6,
+      "quote": "In 30 years, Texas Parks and Wildlife Department has more than doubled its acreage to enhance outdoor recreational access and opportunities and preserve important wildlife habitat in the state, with valuable acquisitions like Big Bend Ranch State Park (215,000 acres), Palo Pinto Mountains State Park (3,300 acres) and an addition to the Devils River State Natural Area (17,639 acres).",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 17639,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD acquired a 17,639-acre addition to the Devils River State Natural Area.",
+      "project": null,
+      "places": [
+        "Devils River State Natural Area"
+      ],
+      "regions": [
+        "hill_country"
+      ],
+      "programs": [
+        "state_parks",
+        "land_habitat"
+      ],
+      "page": 6,
+      "quote": "In 30 years, Texas Parks and Wildlife Department has more than doubled its acreage to enhance outdoor recreational access and opportunities and preserve important wildlife habitat in the state, with valuable acquisitions like Big Bend Ranch State Park (215,000 acres), Palo Pinto Mountains State Park (3,300 acres) and an addition to the Devils River State Natural Area (17,639 acres).",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 3000000,
+      "unit": "USD",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2008,
+      "periodTo": 2008,
+      "description": "A 2008 report found that Texas State Parks generated an average of $3 million in retail sales per county.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 7,
+      "quote": "In fact, a 2008 report found that Texas State Parks generated an average of $3 million in retail sales and $1.5 million in resident income per county.",
+      "funds": "others",
+      "fundsNote": "Economic activity from state parks per a 2008 report, not TPWF money"
+    },
+    {
+      "value": 1500000,
+      "unit": "USD",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2008,
+      "periodTo": 2008,
+      "description": "A 2008 report found that Texas State Parks generated an average of $1.5 million in resident income per county.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 7,
+      "quote": "In fact, a 2008 report found that Texas State Parks generated an average of $3 million in retail sales and $1.5 million in resident income per county.",
+      "funds": "others",
+      "fundsNote": "Resident income from state parks per a 2008 report, not TPWF money"
+    },
+    {
+      "value": 697,
+      "unit": "officers",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD maintains a force of 697 commissioned peace officers serving as game wardens and state park officers.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "game_wardens"
+      ],
+      "page": 7,
+      "quote": "TPWD maintains a force of 697 commissioned peace officers that serve as game wardens and state park officers.",
+      "funds": "not_money",
+      "fundsNote": "count of officers"
+    },
+    {
+      "value": 10800000,
+      "unit": "miles",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD game wardens and state park officers patrolled over 10.8 million miles by vehicle last year.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "game_wardens"
+      ],
+      "page": 7,
+      "quote": "Last year they patrolled over 10.8 million miles by vehicle and 160,654 hours by boat and helped save hundreds of lives.",
+      "funds": "not_money",
+      "fundsNote": "miles patrolled"
+    },
+    {
+      "value": 160654,
+      "unit": "hours",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWD game wardens and state park officers patrolled 160,654 hours by boat last year.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "game_wardens"
+      ],
+      "page": 7,
+      "quote": "Last year they patrolled over 10.8 million miles by vehicle and 160,654 hours by boat and helped save hundreds of lives.",
+      "funds": "not_money",
+      "fundsNote": "hours patrolled"
+    },
+    {
+      "value": 4485,
+      "unit": "donors",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2012,
+      "periodTo": 2012,
+      "description": "In 2012, 4,485 individuals, corporations, foundations and organizations donated to Texas Parks and Wildlife Foundation.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 8,
+      "quote": "In 2012, 4,485 individuals, corporations, foundations, and organizations generously donated over $4 million to support the mission of Texas Parks and Wildlife Foundation and ensure the protection and preservation of Texas’ natural treasures for current and future generations.",
+      "funds": "not_money",
+      "fundsNote": "count of donors"
+    },
+    {
+      "value": 4000000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2012,
+      "periodTo": 2012,
+      "description": "In 2012, donors gave over $4 million to Texas Parks and Wildlife Foundation.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 8,
+      "quote": "In 2012, 4,485 individuals, corporations, foundations, and organizations generously donated over $4 million to support the mission of Texas Parks and Wildlife Foundation and ensure the protection and preservation of Texas’ natural treasures for current and future generations.",
+      "funds": "tpwf",
+      "fundsNote": "Donors' gifts to TPWF"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "summary": "Cover of the Texas Parks and Wildlife Foundation 2012 Year End Report.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 2,
+      "summary": "Overview of lands TPWD oversees: 1,408,443 acres, 96 State Parks and Historic Sites and 49 Wildlife Management Areas, pictured with Lyndon B. Johnson State Park.",
+      "regions": [
+        "statewide",
+        "hill_country"
+      ],
+      "programs": [
+        "state_parks",
+        "land_habitat"
+      ],
+      "places": [
+        "Lyndon B. Johnson State Park"
+      ],
+      "projects": []
+    },
+    {
+      "page": 3,
+      "summary": "Letter from the TPWF and TPWD executive directors reporting over $4 million raised in 2012, including more than $1 million from the Conservation Hall of Fame Dinner honoring T. Boone Pickens, and introducing key projects.",
+      "regions": [
+        "statewide",
+        "gulf_coast"
+      ],
+      "programs": [
+        "operations",
+        "wildlife",
+        "fisheries_water",
+        "state_parks"
+      ],
+      "places": [
+        "Sabine Lake",
+        "Gulf Coast"
+      ],
+      "projects": [
+        "Conservation Hall of Fame Dinner",
+        "Kemp’s Ridley Sea Turtle Conservation Project",
+        "Sabine Lake Oyster Reef Restoration",
+        "Habitat Management for Northern Bobwhite and Grassland Birds"
+      ]
+    },
+    {
+      "page": 4,
+      "summary": "2012-13 key priorities: Kemp's ridley sea turtle recovery and Sabine Lake oyster reef restoration, plus hatchery and coastal fish stocking statistics.",
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "wildlife",
+        "fisheries_water"
+      ],
+      "places": [
+        "Corpus Christi",
+        "Gulf of Mexico",
+        "Sabine Lake"
+      ],
+      "projects": [
+        "Kemp’s Ridley Sea Turtle Conservation Project",
+        "Sabine Lake Oyster Reef Restoration"
+      ]
+    },
+    {
+      "page": 5,
+      "summary": "Key priorities continued: river conservation partnerships, grassland bird and bobwhite habitat monitoring, and Trans-Pecos pronghorn restoration, plus inland fish stocking statistics.",
+      "regions": [
+        "statewide",
+        "big_bend_country"
+      ],
+      "programs": [
+        "fisheries_water",
+        "wildlife",
+        "land_habitat"
+      ],
+      "places": [
+        "Trans-Pecos"
+      ],
+      "projects": [
+        "Conserving Texas Rivers",
+        "Monitoring Habitat Management for Northern Bobwhite and Grassland Birds",
+        "Pronghorn Restoration in the Trans-Pecos"
+      ]
+    },
+    {
+      "page": 6,
+      "summary": "Texas State Parks overview: 96 parks covering 621,492 acres, their economic benefits, and major acquisitions like Big Bend Ranch, Palo Pinto Mountains and Devils River, pictured with Garner State Park.",
+      "regions": [
+        "statewide",
+        "big_bend_country",
+        "prairies_lakes",
+        "hill_country"
+      ],
+      "programs": [
+        "state_parks",
+        "land_habitat"
+      ],
+      "places": [
+        "Big Bend Ranch State Park",
+        "Palo Pinto Mountains State Park",
+        "Devils River State Natural Area",
+        "Garner State Park"
+      ],
+      "projects": []
+    },
+    {
+      "page": 7,
+      "summary": "State parks' economic impact and funding gaps from budget shortfalls and drought, outreach programs, and TPWD's 697 game wardens and park officers, pictured with Big Bend Ranch State Park and Hill Country State Natural Area.",
+      "regions": [
+        "statewide",
+        "big_bend_country",
+        "hill_country"
+      ],
+      "programs": [
+        "state_parks",
+        "outdoor_education",
+        "game_wardens"
+      ],
+      "places": [
+        "Big Bend Ranch State Park",
+        "Hill Country State Natural Area"
+      ],
+      "projects": [
+        "Texas Outdoor Family",
+        "Outdoor Activity of the Month"
+      ]
+    },
+    {
+      "page": 8,
+      "summary": "Thanks to 4,485 donors who gave over $4 million in 2012, and the list of the TPWF Board of Trustees, pictured with Black Gap Wildlife Management Area.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 9,
+      "summary": "Quote from 2012 Conservation Hall of Fame honoree T. Boone Pickens and list of 2012 donors by giving level.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 10,
+      "summary": "Back cover with the Foundation's mission (founded 1991) and contact information.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    }
+  ]
+}

@@ -1,0 +1,1043 @@
+{
+  "reportYear": 2017,
+  "statement": {
+    "title": "Condensed Statement of Activities & Changes in Net Assets (p.19) and Condensed Statement of Financial Position (p.18)",
+    "page": 19,
+    "unaudited": true,
+    "columns": [
+      {
+        "fiscalYear": 2017,
+        "lines": [
+          {
+            "kind": "contribution_item",
+            "label": "Unrestricted",
+            "amount": 1699350,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Restricted",
+            "amount": 10375200,
+            "program": null
+          },
+          {
+            "kind": "contributions_total",
+            "label": "Total Contributions",
+            "amount": 12074551,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Special Event (net of DBC)",
+            "amount": 245915,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Investment Income",
+            "amount": 3522284,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Other Income",
+            "amount": 768849,
+            "program": null
+          },
+          {
+            "kind": "revenue_total",
+            "label": "TOTAL REVENUES & ADDITIONS TO NET ASSETS",
+            "amount": 16611600,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Grants",
+            "amount": 5320676,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Direct Project Cost and Scholarships",
+            "amount": 4595677,
+            "program": null
+          },
+          {
+            "kind": "program_total",
+            "label": "Total Program",
+            "amount": 9916353,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Development",
+            "amount": 135153,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Management and General",
+            "amount": 186270,
+            "program": null
+          },
+          {
+            "kind": "support_total",
+            "label": "Total Support Services",
+            "amount": 321423,
+            "program": null
+          },
+          {
+            "kind": "expense_total",
+            "label": "TOTAL EXPENSES & DEDUCTIONS TO NET ASSETS",
+            "amount": 10237776,
+            "program": null
+          },
+          {
+            "kind": "net_change",
+            "label": "INCREASE IN NET ASSETS",
+            "amount": 6373824,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 34555388,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 6265773,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 45440958,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 385994,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 155228,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "TOTAL ASSETS",
+            "amount": 86803341,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 1587915,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (liability)",
+            "amount": 385994,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "Total Liabilities",
+            "amount": 1973908,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Unrestricted (net assets)",
+            "amount": 53153743,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Temporarily Restricted (net assets)",
+            "amount": 26780656,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Permanently Restricted (net assets)",
+            "amount": 4895033,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "TOTAL NET ASSETS",
+            "amount": 84829432,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "TOTAL LIABILITIES AND NET ASSETS",
+            "amount": 86803341,
+            "program": null
+          }
+        ]
+      },
+      {
+        "fiscalYear": 2016,
+        "lines": [
+          {
+            "kind": "contribution_item",
+            "label": "Unrestricted",
+            "amount": 1460076,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Restricted",
+            "amount": 15154908,
+            "program": null
+          },
+          {
+            "kind": "contributions_total",
+            "label": "Total Contributions",
+            "amount": 16614984,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Special Event (net of DBC)",
+            "amount": 226953,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Investment Income",
+            "amount": 1619161,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Other Income",
+            "amount": 438415,
+            "program": null
+          },
+          {
+            "kind": "revenue_total",
+            "label": "TOTAL REVENUES & ADDITIONS TO NET ASSETS",
+            "amount": 18899513,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Grants",
+            "amount": 1808317,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Direct Project Cost and Scholarships",
+            "amount": 4159972,
+            "program": null
+          },
+          {
+            "kind": "program_total",
+            "label": "Total Program",
+            "amount": 5968289,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Development",
+            "amount": 97991,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Management and General",
+            "amount": 167991,
+            "program": null
+          },
+          {
+            "kind": "support_total",
+            "label": "Total Support Services",
+            "amount": 265982,
+            "program": null
+          },
+          {
+            "kind": "expense_total",
+            "label": "TOTAL EXPENSES & DEDUCTIONS TO NET ASSETS",
+            "amount": 6234271,
+            "program": null
+          },
+          {
+            "kind": "net_change",
+            "label": "INCREASE IN NET ASSETS",
+            "amount": 12665242,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 25682558,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 9768956,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 43025635,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 488571,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 77448,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "TOTAL ASSETS",
+            "amount": 79043168,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 98989,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (liability)",
+            "amount": 488571,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "Total Liabilities",
+            "amount": 587560,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Unrestricted (net assets)",
+            "amount": 49297689,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Temporarily Restricted (net assets)",
+            "amount": 24407919,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Permanently Restricted (net assets)",
+            "amount": 4750000,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "TOTAL NET ASSETS",
+            "amount": 78455608,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "TOTAL LIABILITIES AND NET ASSETS",
+            "amount": 79043168,
+            "program": null
+          }
+        ]
+      }
+    ]
+  },
+  "figures": [
+    {
+      "value": 170000000,
+      "unit": "USD",
+      "kind": "invested",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 1991,
+      "periodTo": 2017,
+      "description": "Since its founding in 1991, TPWF has invested more than $170 million in conservation projects across every corner of Texas.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "land_habitat",
+        "wildlife",
+        "fisheries_water",
+        "state_parks",
+        "game_wardens",
+        "outdoor_education"
+      ],
+      "page": 3,
+      "quote": "Thanks to the support of generous donors, we've invested more than $170 million in transformational conservation projects that have touched every corner of Texas.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF investment funded by its donors since 1991"
+    },
+    {
+      "value": 268500,
+      "unit": "square miles",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Texas Game Wardens patrol all 268,500 square miles of Texas.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "game_wardens"
+      ],
+      "page": 7,
+      "quote": "Game wardens have a job as big as Texas, patrolling all of Texas' 268,500 square miles, including over 10 million miles by vehicle and 160,000 hours by boat each year.",
+      "funds": "not_money",
+      "fundsNote": "square miles"
+    },
+    {
+      "value": 10000000,
+      "unit": "miles",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Texas Game Wardens patrol over 10 million miles by vehicle each year.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "game_wardens"
+      ],
+      "page": 7,
+      "quote": "Game wardens have a job as big as Texas, patrolling all of Texas' 268,500 square miles, including over 10 million miles by vehicle and 160,000 hours by boat each year.",
+      "funds": "not_money",
+      "fundsNote": "miles patrolled"
+    },
+    {
+      "value": 160000,
+      "unit": "hours",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Texas Game Wardens patrol 160,000 hours by boat each year.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "game_wardens"
+      ],
+      "page": 7,
+      "quote": "Game wardens have a job as big as Texas, patrolling all of Texas' 268,500 square miles, including over 10 million miles by vehicle and 160,000 hours by boat each year.",
+      "funds": "not_money",
+      "fundsNote": "hours"
+    },
+    {
+      "value": 10000,
+      "unit": "people",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2017,
+      "periodTo": 2017,
+      "description": "During Hurricane Harvey, training and equipment provided by TPWF helped Texas Game Wardens rescue over 10,000 Texans.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "game_wardens"
+      ],
+      "page": 7,
+      "quote": "During Hurricane Harvey, training and equipment TPWF provided helped game wardens rescue over 10,000 Texans.",
+      "funds": "not_money",
+      "fundsNote": "people rescued"
+    },
+    {
+      "value": 2,
+      "unit": "reefs",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2017,
+      "periodTo": 2017,
+      "description": "In 2017, two new nearshore artificial reefs were placed in the Gulf of Mexico six miles off Port O'Connor as part of TPWF's Keeping it Wild campaign, funded by CCA's Building Conservation Trust, CCA Texas and Shell Oil Company and leveraged with Texas Artificial Reef program dollars.",
+      "project": "Keeping it Wild: The Campaign for Texas",
+      "places": [
+        "Gulf of Mexico",
+        "Port O'Connor"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 9,
+      "quote": "In 2017, two new artificial reefs were placed in the Gulf of Mexico, just six miles off the coast of Port O'Connor.",
+      "funds": "not_money",
+      "fundsNote": "count of reefs"
+    },
+    {
+      "value": 6,
+      "unit": "miles",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2017,
+      "periodTo": 2017,
+      "description": "The two new artificial reefs placed in 2017 are six miles off the coast of Port O'Connor in the Gulf of Mexico.",
+      "project": "Keeping it Wild: The Campaign for Texas",
+      "places": [
+        "Gulf of Mexico",
+        "Port O'Connor"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 9,
+      "quote": "In 2017, two new artificial reefs were placed in the Gulf of Mexico, just six miles off the coast of Port O'Connor.",
+      "funds": "not_money",
+      "fundsNote": "distance in miles"
+    },
+    {
+      "value": 800000000,
+      "unit": "USD",
+      "kind": "other",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": 2031,
+      "description": "Nearly $800 million in Deepwater Horizon oil spill settlement funds will be available for Texas restoration projects through 2031.",
+      "project": "Deepwater Horizon settlement",
+      "places": [
+        "Gulf of Mexico"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat",
+        "fisheries_water"
+      ],
+      "page": 10,
+      "quote": "Nearly $800 million in Deepwater Horizon settlement funds will be available for Texas projects through 2031.",
+      "funds": "others",
+      "fundsNote": "Deepwater Horizon settlement funds, not TPWF money"
+    },
+    {
+      "value": 2,
+      "unit": "loans",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2017,
+      "periodTo": 2017,
+      "description": "In 2017 TPWF's new Gulf Coast Conservation Loan Fund made two zero-interest loans for Deepwater Horizon land conservation projects: a barrier island near Houston for TPWD's Follets Island Coastal Preserve and coastal habitat next to the Perry R. Bass Marine Fisheries Research Center on Matagorda Bay.",
+      "project": "Gulf Coast Conservation Loan Fund",
+      "places": [
+        "Follets Island Coastal Preserve",
+        "Houston",
+        "Perry R. Bass Marine Fisheries Research Center",
+        "Matagorda Bay"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat"
+      ],
+      "page": 10,
+      "quote": "The Gulf Coast Conservation Loan Fund provided two loans in 2017 for Deepwater Horizon land conservation projects.",
+      "funds": "not_money",
+      "fundsNote": "count of loans"
+    },
+    {
+      "value": 25000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": 2017,
+      "description": "By the end of 2017, more than 25,000 acres of Texas coastal habitat had been permanently conserved through TPWF's collaborative coastal conservation efforts, building on the 2014 Powderhorn Ranch acquisition.",
+      "project": "Gulf Coast Conservation Loan Fund",
+      "places": [
+        "Powderhorn Ranch"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat"
+      ],
+      "page": 10,
+      "quote": "By the end of 2017, more than 25,000 acres had been permanently conserved through these collaborative efforts.",
+      "funds": "not_money",
+      "fundsNote": "acres conserved"
+    },
+    {
+      "value": 800,
+      "unit": "members",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2017,
+      "periodTo": 2017,
+      "description": "TPWF's young professionals program Stewards of the Wild had more than 800 members statewide by late 2017, with chapters in Austin, Fort Worth, Houston, Midland, San Antonio, Dallas and a new Tyler chapter.",
+      "project": "Stewards of the Wild",
+      "places": [
+        "Austin",
+        "Fort Worth",
+        "Houston",
+        "Midland",
+        "San Antonio",
+        "Dallas",
+        "Tyler"
+      ],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "outdoor_education"
+      ],
+      "page": 15,
+      "quote": "A Tyler chapter was formed in late 2017, and there are now more than 800 members statewide.",
+      "funds": "not_money",
+      "fundsNote": "members"
+    },
+    {
+      "value": 100000000,
+      "unit": "USD",
+      "kind": "goal",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": 2018,
+      "description": "Keeping it Wild: The Campaign for Texas is a $100 million campaign, wrapping up in 2018, and the largest fundraising effort ever undertaken by TPWF.",
+      "project": "Keeping it Wild: The Campaign for Texas",
+      "places": [
+        "Powderhorn Ranch",
+        "West Texas",
+        "Hill Country",
+        "Game Warden Training Center"
+      ],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "land_habitat",
+        "wildlife",
+        "fisheries_water",
+        "game_wardens"
+      ],
+      "page": 17,
+      "quote": "The $100 million campaign will wrap up in 2018 and is the largest fundraising effort ever undertaken by TPWF.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF's own fundraising campaign goal"
+    },
+    {
+      "value": 97,
+      "unit": "percent",
+      "kind": "spent",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2017,
+      "periodTo": 2017,
+      "description": "97% of TPWF's 2017 expenses went to programs.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 19,
+      "quote": "2017 EXPENSES 97% Program",
+      "funds": "not_money",
+      "fundsNote": "percent share of TPWF expenses, not an amount"
+    },
+    {
+      "value": 1,
+      "unit": "percent",
+      "kind": "spent",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2017,
+      "periodTo": 2017,
+      "description": "1% of TPWF's 2017 expenses went to development (fundraising).",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 19,
+      "quote": "1% Development",
+      "funds": "not_money",
+      "fundsNote": "percent share of TPWF expenses, not an amount"
+    },
+    {
+      "value": 2,
+      "unit": "percent",
+      "kind": "spent",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2017,
+      "periodTo": 2017,
+      "description": "2% of TPWF's 2017 expenses went to management and general.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 19,
+      "quote": "2% Management & General",
+      "funds": "not_money",
+      "fundsNote": "percent share of TPWF expenses, not an amount"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "summary": "Cover of the TPWF 2017 Annual Report.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 2,
+      "summary": "Blank or photo-only page.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 3,
+      "summary": "Introduction to the 'Faces of Conservation' theme: TPWF's mission since 1991 and more than $170 million invested in conservation across Texas.",
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "land_habitat",
+        "wildlife",
+        "fisheries_water",
+        "state_parks",
+        "game_wardens",
+        "outdoor_education"
+      ],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 4,
+      "summary": "Photo-only page.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 5,
+      "summary": "Letter from Chairman Kelly R. Thompson (2011-2017) on partnerships and the next generation of conservation leaders.",
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 6,
+      "summary": "Profile of TPWD Law Enforcement Director Grahame Jones and TPWF philanthropy director Susan Houston, who work together to support Texas Game Wardens.",
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "game_wardens"
+      ],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 7,
+      "summary": "'Lead': TPWF support for game wardens, including the Game Warden Training Center in Hamilton County, the K-9 Unit, Hurricane Harvey rescues and the new Gear Up for Game Wardens campaign.",
+      "regions": [
+        "prairies_lakes",
+        "statewide"
+      ],
+      "programs": [
+        "game_wardens"
+      ],
+      "places": [
+        "Texas Game Warden Training Center",
+        "Hamilton County"
+      ],
+      "projects": [
+        "Keeping it Wild: The Campaign for Texas",
+        "Gear Up for Game Wardens",
+        "Texas Game Warden K-9 Unit"
+      ]
+    },
+    {
+      "page": 8,
+      "summary": "'Conserve': profile of TPWF's Julie Shaddox and CCA Building Conservation Trust's Sean Stone, who partner on marine habitat and grassland projects.",
+      "regions": [
+        "gulf_coast",
+        "statewide"
+      ],
+      "programs": [
+        "fisheries_water",
+        "land_habitat"
+      ],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 9,
+      "summary": "Two new artificial reefs placed off Port O'Connor in 2017, and TPWF's role in the Grassland Restoration Incentive Program, funded by NFWF.",
+      "regions": [
+        "gulf_coast",
+        "statewide"
+      ],
+      "programs": [
+        "fisheries_water",
+        "land_habitat",
+        "wildlife"
+      ],
+      "places": [
+        "Gulf of Mexico",
+        "Port O'Connor"
+      ],
+      "projects": [
+        "Keeping it Wild: The Campaign for Texas",
+        "Texas Artificial Reef program",
+        "Grassland Restoration Incentive Program"
+      ]
+    },
+    {
+      "page": 10,
+      "summary": "'Steward': the new Gulf Coast Conservation Loan Fund, its two 2017 loans (Follets Island and Matagorda Bay), an NRCS Conservation Innovation Grant, and more than 25,000 acres of coast conserved.",
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat"
+      ],
+      "places": [
+        "Powderhorn Ranch",
+        "Follets Island Coastal Preserve",
+        "Houston",
+        "Perry R. Bass Marine Fisheries Research Center",
+        "Matagorda Bay",
+        "Gulf of Mexico"
+      ],
+      "projects": [
+        "Gulf Coast Conservation Loan Fund",
+        "Deepwater Horizon settlement",
+        "Conservation Innovation Grant"
+      ]
+    },
+    {
+      "page": 11,
+      "summary": "Photo of two people fly fishing in a coastal marsh.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 12,
+      "summary": "Photo of a coastal marsh at sunset.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 13,
+      "summary": "Photo of a coastal marsh at sunset (continued).",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 14,
+      "summary": "'Engage' section title page.",
+      "regions": [],
+      "programs": [
+        "outdoor_education"
+      ],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 15,
+      "summary": "Stewards of the Wild young professionals program: Phil Lamb's story, chapter growth to more than 800 members, and Hurricane Harvey service work.",
+      "regions": [
+        "statewide",
+        "hill_country",
+        "prairies_lakes",
+        "gulf_coast",
+        "big_bend_country",
+        "pineywoods"
+      ],
+      "programs": [
+        "outdoor_education"
+      ],
+      "places": [
+        "Dallas",
+        "Austin",
+        "Fort Worth",
+        "Houston",
+        "Midland",
+        "San Antonio",
+        "Tyler",
+        "Rockport"
+      ],
+      "projects": [
+        "Stewards of the Wild"
+      ]
+    },
+    {
+      "page": 16,
+      "summary": "'Partnering for the Future': the partnership between TPWD Executive Director Carter Smith and TPWF Executive Director Anne Brown.",
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 17,
+      "summary": "Keeping it Wild: The Campaign for Texas, a $100 million campaign ending in 2018 that funds Powderhorn Ranch, pronghorn restoration, Guadalupe bass and the Game Warden Training Center.",
+      "regions": [
+        "statewide",
+        "gulf_coast",
+        "big_bend_country",
+        "hill_country",
+        "prairies_lakes"
+      ],
+      "programs": [
+        "land_habitat",
+        "wildlife",
+        "fisheries_water",
+        "game_wardens"
+      ],
+      "places": [
+        "Powderhorn Ranch",
+        "West Texas",
+        "Hill Country",
+        "Game Warden Training Center"
+      ],
+      "projects": [
+        "Keeping it Wild: The Campaign for Texas"
+      ]
+    },
+    {
+      "page": 18,
+      "summary": "Unaudited condensed Statement of Financial Position as of December 31, 2017 and 2016.",
+      "regions": [],
+      "programs": [
+        "operations"
+      ],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 19,
+      "summary": "Unaudited condensed Statement of Activities and Changes in Net Assets for 2017 and 2016, with a 2017 expense breakdown (97% program).",
+      "regions": [],
+      "programs": [
+        "operations"
+      ],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 20,
+      "summary": "Donor thank-you list for 2017 (A–F).",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 21,
+      "summary": "Donor thank-you list for 2017 (F–N).",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 22,
+      "summary": "Donor thank-you list for 2017 (N–Z), plus John Graves Legacy Society and realized bequest notes.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 23,
+      "summary": "TPWF Board of Trustees as of December 31, 2017.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 24,
+      "summary": "Back cover with an estate planning appeal and TPWF contact information.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    }
+  ]
+}

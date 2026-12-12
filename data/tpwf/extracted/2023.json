@@ -1,0 +1,934 @@
+{
+  "reportYear": 2023,
+  "statement": {
+    "title": "Condensed Statement of Financial Position; Condensed Statement of Activities and Changes in Net Assets",
+    "page": 11,
+    "unaudited": true,
+    "columns": [
+      {
+        "fiscalYear": 2023,
+        "lines": [
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 77240477,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 853196,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 7251795,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 6533745,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 176684,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "Total Assets",
+            "amount": 92055897,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 568364,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (liability)",
+            "amount": 6533745,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "Total Liabilities",
+            "amount": 7102109,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Without Donor Restrictions",
+            "amount": 29647382,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "With Donor Restrictions",
+            "amount": 55306406,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "Total Net Assets",
+            "amount": 84953788,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Total Liabilities and Net Assets",
+            "amount": 92055897,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Individuals",
+            "amount": 6878441,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Foundations",
+            "amount": 5633082,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Corporations",
+            "amount": 2921881,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Government & Other Organizations",
+            "amount": 343533,
+            "program": null
+          },
+          {
+            "kind": "contributions_total",
+            "label": "Total Contributions",
+            "amount": 15776937,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Investment Income",
+            "amount": 6664037,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Other Income",
+            "amount": 834961,
+            "program": null
+          },
+          {
+            "kind": "revenue_total",
+            "label": "Total Revenues and Additions to Net Assets",
+            "amount": 23275935,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Conserve",
+            "amount": 2551578,
+            "program": "wildlife"
+          },
+          {
+            "kind": "program_item",
+            "label": "Engage",
+            "amount": 3717408,
+            "program": "state_parks"
+          },
+          {
+            "kind": "program_item",
+            "label": "Lead",
+            "amount": 1474347,
+            "program": "game_wardens"
+          },
+          {
+            "kind": "program_item",
+            "label": "Steward",
+            "amount": 1690715,
+            "program": "land_habitat"
+          },
+          {
+            "kind": "program_total",
+            "label": "Total Program",
+            "amount": 9434048,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Development",
+            "amount": 36648,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Management and General",
+            "amount": 548720,
+            "program": null
+          },
+          {
+            "kind": "support_total",
+            "label": "Total Support Services",
+            "amount": 585368,
+            "program": null
+          },
+          {
+            "kind": "expense_total",
+            "label": "Total Expenses and Deductions to Net Assets",
+            "amount": 10019416,
+            "program": null
+          },
+          {
+            "kind": "net_change",
+            "label": "Increase in Net Assets",
+            "amount": 13256519,
+            "program": null
+          }
+        ]
+      },
+      {
+        "fiscalYear": 2022,
+        "lines": [
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 63974212,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 880931,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 8908259,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 5750749,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 129046,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "Total Assets",
+            "amount": 79643197,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 2195179,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (liability)",
+            "amount": 5750749,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "Total Liabilities",
+            "amount": 7945928,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Without Donor Restrictions",
+            "amount": 25339872,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "With Donor Restrictions",
+            "amount": 46357397,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "Total Net Assets",
+            "amount": 71697269,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Total Liabilities and Net Assets",
+            "amount": 79643197,
+            "program": null
+          }
+        ]
+      }
+    ]
+  },
+  "figures": [
+    {
+      "value": 250000000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 1991,
+      "periodTo": 2023,
+      "description": "Since 1991, Texas Parks and Wildlife Foundation has raised and invested more than $250 million for Texas lands, waters, wildlife and outdoor traditions.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": [
+        "land_habitat",
+        "wildlife",
+        "fisheries_water",
+        "state_parks",
+        "game_wardens",
+        "outdoor_education"
+      ],
+      "page": 2,
+      "quote": "Since 1991, Texas Parks and Wildlife Foundation has raised and invested more than $250 million to advance Texas’ proud outdoor traditions and conserve our state’s lands, waters, and wildlife.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF raised and invested since 1991"
+    },
+    {
+      "value": 2000000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2023,
+      "periodTo": 2023,
+      "description": "For the Texas State Parks centennial in 2023, TPWF raised $2 million to fund priority projects at all 88 state parks.",
+      "project": "Texas State Parks Centennial",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["state_parks"],
+      "page": 4,
+      "quote": "As part of the centennial celebration, Texas Parks and Wildlife Foundation (TPWF) raised $2 million to bring priority projects to life at all 88 state parks.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF-raised centennial campaign donations"
+    },
+    {
+      "value": 88,
+      "unit": "parks",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2023,
+      "periodTo": 2023,
+      "description": "TPWF's 2023 centennial campaign brought priority projects to all 88 Texas state parks.",
+      "project": "Texas State Parks Centennial",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["state_parks"],
+      "page": 4,
+      "quote": "As part of the centennial celebration, Texas Parks and Wildlife Foundation (TPWF) raised $2 million to bring priority projects to life at all 88 state parks.",
+      "funds": "not_money",
+      "fundsNote": "Count of state parks"
+    },
+    {
+      "value": 1000000,
+      "unit": "USD",
+      "kind": "matched",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2023,
+      "periodTo": 2023,
+      "description": "Centennial Champions (Fondren Foundation, John M. O'Quinn Foundation, Elkins Foundation, J.W. Couch Foundation and James A. \"Buddy\" Davidson Charitable Foundation) collectively offered a $1 million match for the Texas State Parks centennial campaign.",
+      "project": "Texas State Parks Centennial",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["state_parks"],
+      "page": 4,
+      "quote": "This milestone effort was led by our Centennial Champions – Fondren Foundation, The John M. O’Quinn Foundation, The Elkins Foundation, The J.W. Couch Foundation, and The James A. “Buddy” Davidson Charitable Foundation – who collectively offered a $1 million match.",
+      "funds": "tpwf",
+      "fundsNote": "Foundations' match offered to TPWF's centennial campaign"
+    },
+    {
+      "value": 1000000,
+      "unit": "USD",
+      "kind": "invested",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2023,
+      "periodTo": 2023,
+      "description": "H-E-B, presenting sponsor of 100 Years of Texas State Parks, invested $1 million to mark the state parks centennial.",
+      "project": "100 Years of Texas State Parks",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["state_parks", "outdoor_education"],
+      "page": 5,
+      "quote": "As the presenting sponsor of 100 Years of Texas State Parks, H-E-B invested $1 million to mark the historic milestone.",
+      "funds": "others",
+      "fundsNote": "H-E-B sponsorship; report doesn't say it went through TPWF"
+    },
+    {
+      "value": 449,
+      "unit": "stores",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWF partner H-E-B has grown over 118 years from one store to 449 stores in Texas and Mexico.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": [],
+      "page": 5,
+      "quote": "Over the last 118 years, H-E-B has grown from one store to 449 stores throughout Texas and Mexico.",
+      "funds": "not_money",
+      "fundsNote": "Count of H-E-B stores"
+    },
+    {
+      "value": 8000000,
+      "unit": "customers",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWF partner H-E-B serves eight million customers.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": [],
+      "page": 5,
+      "quote": "Now serving eight million customers, H-E-B is a Texas success story like no other.",
+      "funds": "not_money",
+      "fundsNote": "Count of customers"
+    },
+    {
+      "value": 5,
+      "unit": "films",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2023,
+      "periodTo": 2023,
+      "description": "H-E-B's Our Texas, Our Future docuseries, made with Fin and Fur Films, includes five short films on iconic Texas animals and the history of Texas State Parks.",
+      "project": "Our Texas, Our Future",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["outdoor_education", "state_parks"],
+      "page": 5,
+      "quote": "The stunning docuseries includes five short films featuring iconic Texas animals – black bears, redfish, ocelots, and bats – plus, a breathtaking tribute and history of Texas State Parks.",
+      "funds": "not_money",
+      "fundsNote": "Count of films"
+    },
+    {
+      "value": 30,
+      "unit": "parks",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "During the Golden Age of Texas State Parks, when Corky Kuhlmann joined TPWD in 1980, over 30 parks were added to the system.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["state_parks"],
+      "page": 6,
+      "quote": "During this time, over 30 parks were added, and Corky stakes the rare claim of having worked in all state parks, fish hatcheries, and almost all Wildlife Management Areas in Texas, first as a surveyor and finally as the senior project manager of TPWD’s Land Conservation Program.",
+      "funds": "not_money",
+      "fundsNote": "Count of parks"
+    },
+    {
+      "value": 12,
+      "unit": "deals",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": 2016,
+      "periodTo": 2023,
+      "description": "Since joining TPWF as Land Conservation Manager in 2016, Corky Kuhlmann has completed a dozen more land conservation deals, conserving thousands of acres.",
+      "project": null,
+      "places": ["Burns Ranch"],
+      "regions": ["statewide"],
+      "programs": ["land_habitat"],
+      "page": 6,
+      "quote": "With TPWF, he has completed a dozen more deals, forever conserving thousands of acres, including the 2,178-acre Burns Ranch in 2023.",
+      "funds": "not_money",
+      "fundsNote": "Count of deals"
+    },
+    {
+      "value": 2178,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2023,
+      "periodTo": 2023,
+      "description": "In 2023 TPWF conserved the 2,178-acre Burns Ranch in the Cross Timbers and Plains region, now the Paul and Toni Burns Wildlife Management Area.",
+      "project": "Paul and Toni Burns Wildlife Management Area",
+      "places": ["Burns Ranch", "Paul and Toni Burns Wildlife Management Area", "Cross Timbers"],
+      "regions": ["prairies_lakes"],
+      "programs": ["land_habitat", "wildlife"],
+      "page": 6,
+      "quote": "With TPWF, he has completed a dozen more deals, forever conserving thousands of acres, including the 2,178-acre Burns Ranch in 2023.",
+      "funds": "not_money",
+      "fundsNote": "Acres"
+    },
+    {
+      "value": 863,
+      "unit": "items",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2023,
+      "periodTo": 2023,
+      "description": "In 2023 Gear Up for Game Wardens funded and secured 863 specialty equipment items for Texas Game Wardens.",
+      "project": "Gear Up for Game Wardens",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["game_wardens"],
+      "page": 7,
+      "quote": "In 2023, Gear Up for Game Wardens funded and secured 863 specialty items valued at $1.8 million.",
+      "funds": "not_money",
+      "fundsNote": "Count of equipment items"
+    },
+    {
+      "value": 1800000,
+      "unit": "USD",
+      "kind": "valued",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2023,
+      "periodTo": 2023,
+      "description": "The 863 specialty items Gear Up for Game Wardens funded in 2023 (airboats, K-9 units, thermal drones and more) were valued at $1.8 million.",
+      "project": "Gear Up for Game Wardens",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["game_wardens"],
+      "page": 7,
+      "quote": "In 2023, Gear Up for Game Wardens funded and secured 863 specialty items valued at $1.8 million.",
+      "funds": "tpwf",
+      "fundsNote": "Value of items funded by Gear Up for Game Wardens, a TPWF program; a valuation of goods"
+    },
+    {
+      "value": 800,
+      "unit": "members",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2023,
+      "periodTo": 2023,
+      "description": "TPWF's Stewards of the Wild young conservation leaders program has over 800 active members.",
+      "project": "Stewards of the Wild",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["outdoor_education"],
+      "page": 7,
+      "quote": "With over 800 active members, TPWF is engaging and inspiring rising generations of Texans to join the conservation arena to ensure we keep Texas wild.",
+      "funds": "not_money",
+      "fundsNote": "Count of members"
+    },
+    {
+      "value": 200000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 1991,
+      "periodTo": 2023,
+      "description": "Since 1991, TPWF and partners have permanently protected more than 200,000 acres of habitat across Texas, from the Trans-Pecos to the Hill Country, Piney Woods and Gulf Coast.",
+      "project": null,
+      "places": ["Trans-Pecos", "Hill Country", "Piney Woods", "Gulf Coast"],
+      "regions": ["big_bend_country", "hill_country", "pineywoods", "gulf_coast"],
+      "programs": ["land_habitat"],
+      "page": 10,
+      "quote": "Since 1991, TPWF and partners have permanently protected more than 200,000 acres of vital habitat, including almost 11,000 acres in 2023, forever conserving valuable territories for migratory birds and native wildlife from the Trans-Pecos region to the Hill Country, Piney Woods, and Gulf Coast.",
+      "funds": "not_money",
+      "fundsNote": "Acres"
+    },
+    {
+      "value": 11000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2023,
+      "periodTo": 2023,
+      "description": "TPWF and partners permanently protected almost 11,000 acres of habitat in 2023.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["land_habitat"],
+      "page": 10,
+      "quote": "Since 1991, TPWF and partners have permanently protected more than 200,000 acres of vital habitat, including almost 11,000 acres in 2023, forever conserving valuable territories for migratory birds and native wildlife from the Trans-Pecos region to the Hill Country, Piney Woods, and Gulf Coast.",
+      "funds": "not_money",
+      "fundsNote": "Acres"
+    },
+    {
+      "value": 88,
+      "unit": "parks",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2023,
+      "periodTo": 2023,
+      "description": "During the Texas State Parks centennial, TPWF successfully funded park projects at all 88 state parks.",
+      "project": "Texas State Parks Centennial",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["state_parks"],
+      "page": 10,
+      "quote": "During the centennial anniversary of Texas State Parks, TPWF encouraged all Texans to give back to the parks they love, successfully funding park projects at all 88 parks.",
+      "funds": "not_money",
+      "fundsNote": "Count of parks"
+    },
+    {
+      "value": 10000000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWF raised $10 million and broke ground on visitor facilities at Palo Pinto Mountains State Park, the newest North Texas state park in over 25 years.",
+      "project": "Palo Pinto Mountains State Park",
+      "places": ["Palo Pinto Mountains State Park"],
+      "regions": ["prairies_lakes"],
+      "programs": ["state_parks"],
+      "page": 10,
+      "quote": "TPWF also raised $10 million and recently broke ground on the construction of visitor facilities at Palo Pinto Mountains State Park, the newest state park in North Texas in over 25 years.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF says it raised this for Palo Pinto Mountains State Park"
+    },
+    {
+      "value": 4600000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 2017,
+      "periodTo": 2023,
+      "description": "Since 2017, TPWF has raised and invested more than $4.6 million in specialty equipment for Texas Game Wardens.",
+      "project": "Gear Up for Game Wardens",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["game_wardens"],
+      "page": 10,
+      "quote": "Since 2017, TPWF has raised and invested more than $4.6 million in the specialty equipment our 550 Texas Game Wardens need to effectively protect the lands, waters, wildlife, and people of Texas.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF raised and invested in game warden equipment"
+    },
+    {
+      "value": 550,
+      "unit": "game wardens",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Texas has 550 Texas Game Wardens whose specialty equipment TPWF helps fund.",
+      "project": "Gear Up for Game Wardens",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["game_wardens"],
+      "page": 10,
+      "quote": "Since 2017, TPWF has raised and invested more than $4.6 million in the specialty equipment our 550 Texas Game Wardens need to effectively protect the lands, waters, wildlife, and people of Texas.",
+      "funds": "not_money",
+      "fundsNote": "Count of game wardens"
+    },
+    {
+      "value": 93,
+      "unit": "percent",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2023,
+      "periodTo": 2023,
+      "description": "Program spending made up 93% of TPWF's 2023 expenses.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["operations"],
+      "page": 11,
+      "quote": "2023 Expenses Program 93%",
+      "funds": "not_money",
+      "fundsNote": "Percentage share of TPWF expenses"
+    },
+    {
+      "value": 2,
+      "unit": "percent",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2023,
+      "periodTo": 2023,
+      "description": "Development (fundraising) made up 2% of TPWF's 2023 expenses.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["operations"],
+      "page": 11,
+      "quote": "Development 2%",
+      "funds": "not_money",
+      "fundsNote": "Percentage share of TPWF expenses"
+    },
+    {
+      "value": 5,
+      "unit": "percent",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2023,
+      "periodTo": 2023,
+      "description": "Management and general costs made up 5% of TPWF's 2023 expenses.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["operations"],
+      "page": 11,
+      "quote": "Management and General 5%",
+      "funds": "not_money",
+      "fundsNote": "Percentage share of TPWF expenses"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "summary": "Cover of the TPWF 2023 Annual Report, 'Who needs wild things and wild places?'",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 2,
+      "summary": "Introduction: since 1991 TPWF has raised and invested more than $250 million for Texas lands, waters and wildlife, with photos from parks and programs across the state.",
+      "regions": [
+        "statewide",
+        "hill_country",
+        "panhandle_plains",
+        "prairies_lakes",
+        "pineywoods",
+        "big_bend_country"
+      ],
+      "programs": [
+        "land_habitat",
+        "wildlife",
+        "fisheries_water",
+        "state_parks",
+        "game_wardens",
+        "outdoor_education"
+      ],
+      "places": [
+        "Inks Lake State Park",
+        "Caprock Canyons State Park",
+        "Palo Duro Canyon State Park",
+        "Eisenhower State Park",
+        "Caddo Lake State Park",
+        "Balmorhea State Park"
+      ],
+      "projects": [
+        "Stewards of the Wild",
+        "Texas Outdoor Family",
+        "Toyota ShareLunker",
+        "Gear Up for Game Wardens"
+      ]
+    },
+    {
+      "page": 3,
+      "summary": "Letter from Chairman Michael S. Greene and Executive Director Anne Brown thanking supporters and introducing the year's stories.",
+      "regions": ["statewide"],
+      "programs": ["operations"],
+      "places": [
+        "Chihuahuan Desert",
+        "Enchanted Rock",
+        "Palo Pinto Mountains State Park",
+        "Big Bend Ranch State Park"
+      ],
+      "projects": []
+    },
+    {
+      "page": 4,
+      "summary": "Engage: volunteers Dawn and Randy Bissell at Mustang Island State Park and the 2023 centennial campaign that raised $2 million for projects at all 88 state parks with a $1 million match.",
+      "regions": ["gulf_coast", "south_texas_plains", "statewide"],
+      "programs": ["state_parks", "outdoor_education"],
+      "places": [
+        "Mustang Island State Park",
+        "Goose Island State Park",
+        "Lake Corpus Christi State Park",
+        "Coastal Bend"
+      ],
+      "projects": ["Texas State Parks Centennial"]
+    },
+    {
+      "page": 5,
+      "summary": "Conserve: H-E-B invested $1 million as presenting sponsor of 100 Years of Texas State Parks and supports coastal, black bear and Palo Pinto projects through Field & Future.",
+      "regions": ["statewide", "gulf_coast", "big_bend_country", "prairies_lakes", "hill_country"],
+      "programs": ["state_parks", "wildlife", "land_habitat", "outdoor_education"],
+      "places": [
+        "Matagorda Peninsula",
+        "West Texas",
+        "Palo Pinto Mountains State Park",
+        "Big Bend",
+        "Guadalupe River State Park",
+        "Colorado Bend State Park"
+      ],
+      "projects": [
+        "100 Years of Texas State Parks",
+        "Field & Future by H-E-B",
+        "Our Texas, Our Future"
+      ]
+    },
+    {
+      "page": 6,
+      "summary": "Steward: land conservation manager Corky Kuhlmann's career, including Old Baldy at Garner State Park, Fortress Cliff at Palo Duro Canyon and the 2,178-acre Burns Ranch conserved in 2023.",
+      "regions": ["hill_country", "panhandle_plains", "prairies_lakes"],
+      "programs": ["land_habitat", "state_parks", "wildlife"],
+      "places": [
+        "Garner State Park",
+        "Old Baldy",
+        "Palo Duro Canyon State Park",
+        "Fortress Cliff",
+        "Burns Ranch",
+        "Paul and Toni Burns Wildlife Management Area",
+        "Cross Timbers"
+      ],
+      "projects": ["Paul and Toni Burns Wildlife Management Area"]
+    },
+    {
+      "page": 7,
+      "summary": "Lead: trustee Margaret Martin and Gear Up for Game Wardens (863 items valued at $1.8 million in 2023), and board member Brad Wharton from Stewards of the Wild (800+ members).",
+      "regions": ["south_texas_plains", "prairies_lakes", "gulf_coast", "statewide"],
+      "programs": ["game_wardens", "outdoor_education"],
+      "places": ["Laredo", "Fort Worth", "Belton Lake", "Texas Gulf Coast"],
+      "projects": ["Gear Up for Game Wardens", "Stewards of the Wild"]
+    },
+    {
+      "page": 8,
+      "summary": "Photo spread and thank-you message about why everyone needs wild things and wild places.",
+      "regions": ["big_bend_country"],
+      "programs": [],
+      "places": ["Nine Point Mesa Ranch"],
+      "projects": []
+    },
+    {
+      "page": 9,
+      "summary": "Our Impact: list of the projects and programs TPWF supported in 2023.",
+      "regions": ["statewide"],
+      "programs": [
+        "land_habitat",
+        "wildlife",
+        "fisheries_water",
+        "state_parks",
+        "game_wardens",
+        "outdoor_education"
+      ],
+      "places": [
+        "Bentsen-Rio Grande Valley State Park",
+        "Brazos Bend State Park",
+        "Follets Island",
+        "Honey Creek State Natural Area",
+        "Palo Pinto Mountains State Park",
+        "Parrie Haynes Ranch",
+        "Pecos River",
+        "Powderhorn Wildlife Management Area",
+        "Richland Creek Wildlife Management Area",
+        "Roger R. Fawcett Wildlife Management Area",
+        "Sea Center Texas",
+        "Sea Rim State Park",
+        "Sheldon Lake State Park"
+      ],
+      "projects": [
+        "100 Years of Texas State Parks",
+        "Gear Up for Game Wardens",
+        "Game Warden Training Center",
+        "Oyster Reef Restoration",
+        "Toyota ShareLunker Program",
+        "Stewards of the Wild",
+        "Texas Outdoor Family",
+        "West Texas Black Bear Research and Outreach Program",
+        "Neighborhood Fishin' Program",
+        "Big Time Texas Hunts"
+      ]
+    },
+    {
+      "page": 10,
+      "summary": "Impact highlights: 200,000+ acres protected since 1991 (almost 11,000 in 2023), wildlife restoration, projects at all 88 parks, $10 million for Palo Pinto Mountains State Park, and $4.6 million+ for game warden equipment since 2017.",
+      "regions": [
+        "statewide",
+        "big_bend_country",
+        "hill_country",
+        "pineywoods",
+        "gulf_coast",
+        "prairies_lakes"
+      ],
+      "programs": ["land_habitat", "wildlife", "fisheries_water", "state_parks", "game_wardens"],
+      "places": [
+        "Trans-Pecos",
+        "Hill Country",
+        "Piney Woods",
+        "Gulf Coast",
+        "West Texas",
+        "Palo Pinto Mountains State Park"
+      ],
+      "projects": [
+        "Texas State Parks Centennial",
+        "Palo Pinto Mountains State Park",
+        "Gear Up for Game Wardens"
+      ]
+    },
+    {
+      "page": 11,
+      "summary": "Unaudited condensed financial statements: 2023 and 2022 financial position and 2023 activities ($23.3 million revenue, $10.0 million expenses, 93% program).",
+      "regions": ["statewide"],
+      "programs": ["operations"],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 12,
+      "summary": "Donor list of individuals and foundations who supported TPWF in 2023.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 13,
+      "summary": "Continued donor list of individuals, foundations, organizations and corporations, plus photo and writing credits.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 14,
+      "summary": "TPWF Board of Trustees, honorary and ex officio trustees, and staff leadership as of December 31, 2023.",
+      "regions": [],
+      "programs": [],
+      "places": ["Devil's Sinkhole State Natural Area"],
+      "projects": []
+    },
+    {
+      "page": 15,
+      "summary": "Back cover asking readers to remember TPWF in their estate plans.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    }
+  ]
+}

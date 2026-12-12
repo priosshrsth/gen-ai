@@ -1,0 +1,992 @@
+{
+  "reportYear": 2018,
+  "statement": {
+    "title": "Condensed Statement of Activities and Changes in Net Assets; Condensed Statement of Financial Position",
+    "page": 17,
+    "unaudited": true,
+    "columns": [
+      {
+        "fiscalYear": 2018,
+        "lines": [
+          {
+            "kind": "contribution_item",
+            "label": "Unrestricted",
+            "amount": 7044270,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Restricted",
+            "amount": 9771225,
+            "program": null
+          },
+          {
+            "kind": "contributions_total",
+            "label": "Total Contributions",
+            "amount": 16815495,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Special Event (net of DBC)",
+            "amount": 359327,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Investment Income (Loss)",
+            "amount": -2134588,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Other Income",
+            "amount": 520365,
+            "program": null
+          },
+          {
+            "kind": "revenue_total",
+            "label": "Total Revenues and Additions to Net Assets",
+            "amount": 15560599,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Grants",
+            "amount": 1676029,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Direct Project Cost and Scholarships",
+            "amount": 5727241,
+            "program": null
+          },
+          {
+            "kind": "program_total",
+            "label": "Total Program",
+            "amount": 7403270,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Development",
+            "amount": 85777,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Management and General",
+            "amount": 157658,
+            "program": null
+          },
+          {
+            "kind": "support_total",
+            "label": "Total Support Services",
+            "amount": 243435,
+            "program": null
+          },
+          {
+            "kind": "expense_total",
+            "label": "Total Expenses and Deductions to Net Assets",
+            "amount": 7646705,
+            "program": null
+          },
+          {
+            "kind": "net_change",
+            "label": "Net Increase in Net Assets",
+            "amount": 7913894,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Conveyed Powderhorn Ranch WMA to TPWD, net effect",
+            "amount": -33538378,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 44684733,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 3697184,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 11708301,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 360854,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 119894,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "Total Assets",
+            "amount": 60570966,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 1043431,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (liability)",
+            "amount": 360854,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "Total Liabilities",
+            "amount": 1404285,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net Assets: Unrestricted",
+            "amount": 24833059,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net Assets: Temporarily Restricted",
+            "amount": 25079488,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net Assets: Permanently Restricted",
+            "amount": 9254134,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "Total Net Assets",
+            "amount": 59166681,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Total Liabilities And Net Assets",
+            "amount": 60570966,
+            "program": null
+          }
+        ]
+      },
+      {
+        "fiscalYear": 2017,
+        "lines": [
+          {
+            "kind": "contribution_item",
+            "label": "Unrestricted",
+            "amount": 3103364,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Restricted",
+            "amount": 8986245,
+            "program": null
+          },
+          {
+            "kind": "contributions_total",
+            "label": "Total Contributions",
+            "amount": 12089609,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Special Event (net of DBC)",
+            "amount": 235415,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Investment Income (Loss)",
+            "amount": 3522282,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Other Income",
+            "amount": 754407,
+            "program": null
+          },
+          {
+            "kind": "revenue_total",
+            "label": "Total Revenues and Additions to Net Assets",
+            "amount": 16601713,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Grants",
+            "amount": 5320676,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Direct Project Cost and Scholarships",
+            "amount": 4624071,
+            "program": null
+          },
+          {
+            "kind": "program_total",
+            "label": "Total Program",
+            "amount": 9944747,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Development",
+            "amount": 135150,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Management and General",
+            "amount": 186259,
+            "program": null
+          },
+          {
+            "kind": "support_total",
+            "label": "Total Support Services",
+            "amount": 321409,
+            "program": null
+          },
+          {
+            "kind": "expense_total",
+            "label": "Total Expenses and Deductions to Net Assets",
+            "amount": 10266156,
+            "program": null
+          },
+          {
+            "kind": "net_change",
+            "label": "Net Increase in Net Assets",
+            "amount": 6335557,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 34577888,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 6265136,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 45431073,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 385994,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 155224,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "Total Assets",
+            "amount": 86815315,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 1638156,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (liability)",
+            "amount": 385994,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "Total Liabilities",
+            "amount": 2024150,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net Assets: Unrestricted",
+            "amount": 54570590,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net Assets: Temporarily Restricted",
+            "amount": 25325542,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net Assets: Permanently Restricted",
+            "amount": 4895033,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "Total Net Assets",
+            "amount": 84791165,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Total Liabilities And Net Assets",
+            "amount": 86815315,
+            "program": null
+          }
+        ]
+      }
+    ]
+  },
+  "figures": [
+    {
+      "value": 190000000,
+      "unit": "USD",
+      "kind": "invested",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Thanks to donors, TPWF has invested more than $190 million in conservation projects across Texas over more than a quarter century.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": [
+        "land_habitat",
+        "wildlife",
+        "fisheries_water",
+        "state_parks",
+        "game_wardens",
+        "outdoor_education"
+      ],
+      "page": 3,
+      "quote": "Thanks to the support of generous donors, more than $190 million has been invested in conservation projects across Texas.",
+      "funds": "tpwf",
+      "fundsNote": "Donor money TPWF invested in conservation projects over 25+ years"
+    },
+    {
+      "value": 250000,
+      "unit": "USD",
+      "kind": "matched",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "YETI and the Sid W. Richardson Foundation gave over $250,000 to match FEMA funding to repair the Fulton Fishing Pier near Rockport after Hurricane Harvey, in a partnership coordinated by TPWF.",
+      "project": "Fulton Fishing Pier repair",
+      "places": ["Fulton Fishing Pier", "Rockport", "Coastal Bend"],
+      "regions": ["gulf_coast"],
+      "programs": ["fisheries_water"],
+      "page": 6,
+      "quote": "YETI and the Sid W. Richardson Foundation stepped up with over $250,000 needed to match FEMA funding.",
+      "funds": "others",
+      "fundsNote": "YETI and Sid W. Richardson Foundation gifts matching FEMA; partnership coordinated by TPWF, not stated as passing through TPWF"
+    },
+    {
+      "value": 7,
+      "unit": "sites",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2017,
+      "periodTo": 2017,
+      "description": "Hurricane Harvey affected seven of the ten sites managed by the TPWD Coastal Fisheries Division.",
+      "project": "Hurricane Harvey coastal fisheries recovery",
+      "places": ["Rockport"],
+      "regions": ["gulf_coast"],
+      "programs": ["fisheries_water"],
+      "page": 6,
+      "quote": "Seven out of ten sites managed by the division were affected.",
+      "funds": "not_money",
+      "fundsNote": "Count of damaged sites"
+    },
+    {
+      "value": 500000,
+      "unit": "USD",
+      "kind": "pledged",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Texas Parks and Wildlife Commission Chairman Emeritus Lee Bass offered $500,000 to jump-start fundraising to repair Hurricane Harvey damage to TPWD Coastal Fisheries facilities.",
+      "project": "Hurricane Harvey coastal fisheries recovery",
+      "places": ["Rockport"],
+      "regions": ["gulf_coast"],
+      "programs": ["fisheries_water"],
+      "page": 6,
+      "quote": "Texas Parks and Wildlife Commission Chairman Emeritus Lee Bass offered $500,000 to jump-start a short-term fundraising effort.",
+      "funds": "tpwf",
+      "fundsNote": "Lee Bass's offer to jump-start a fundraising effort; a donor gift to the TPWF-led effort"
+    },
+    {
+      "value": 1500000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Within a few months, $1.5 million was raised to restore TPWD Coastal Fisheries research vessels and fish hatcheries damaged by Hurricane Harvey, with major gifts from CCA and the Rebuild Texas Fund.",
+      "project": "Hurricane Harvey coastal fisheries recovery",
+      "places": ["Rockport"],
+      "regions": ["gulf_coast"],
+      "programs": ["fisheries_water"],
+      "page": 6,
+      "quote": "Within a few short months $1.5 million had been raised, with major contributions from the Coastal Conservation Association and the Rebuild Texas Fund, a philanthropic collaborative led by the Michael and Susan Dell Foundation.",
+      "funds": "tpwf",
+      "fundsNote": "Donations raised in the fundraising effort (CCA, Rebuild Texas Fund, others); a donor-funded TPWF effort"
+    },
+    {
+      "value": 22,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2018,
+      "periodTo": null,
+      "description": "For every quail conservation license plate bought (launched April 2018), $22 goes to TPWF for quail conservation in Texas.",
+      "project": "Quail conservation license plate",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["wildlife"],
+      "page": 8,
+      "quote": "For every license plate purchased, $22 will go to TPWF for quail conservation efforts in Texas, including habitat conservation and education.",
+      "funds": "tpwf",
+      "fundsNote": "Per-plate amount going to TPWF for quail conservation"
+    },
+    {
+      "value": 225,
+      "unit": "landowners",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 1996,
+      "periodTo": null,
+      "description": "Since 1996 the Lone Star Land Steward Awards, supported by TPWF, have honored more than 225 landowners for stewardship.",
+      "project": "Lone Star Land Steward Awards",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["land_habitat"],
+      "page": 10,
+      "quote": "Since 1996, the program has honored more than 225 landowners who have conserved nearly 5 million acres of our home ground.",
+      "funds": "not_money",
+      "fundsNote": "Number of landowners honored"
+    },
+    {
+      "value": 5000000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 1996,
+      "periodTo": null,
+      "description": "Landowners honored by the Lone Star Land Steward Awards since 1996 have conserved nearly 5 million acres in Texas.",
+      "project": "Lone Star Land Steward Awards",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["land_habitat"],
+      "page": 10,
+      "quote": "Since 1996, the program has honored more than 225 landowners who have conserved nearly 5 million acres of our home ground.",
+      "funds": "not_money",
+      "fundsNote": "Acres conserved by landowners"
+    },
+    {
+      "value": 5000000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWF has secured more than $5 million through a Texas Wildlife Management Area endowment to conserve public lands, waters and wildlife.",
+      "project": "Texas Wildlife Management Area endowment",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["land_habitat", "wildlife"],
+      "page": 10,
+      "quote": "Through a Texas Wildlife Management Area endowment, TPWF has secured more than $5 million to conserve the lands, waters, and wildlife that are the birthright of all Texans.",
+      "funds": "tpwf",
+      "fundsNote": "Money TPWF secured through the WMA endowment"
+    },
+    {
+      "value": 1000000,
+      "unit": "USD",
+      "kind": "matched",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2018,
+      "periodTo": 2018,
+      "description": "Apache Corporation issued a $1 million challenge grant to repair Balmorhea State Park's pool after its wall collapsed in early 2018.",
+      "project": "Balmorhea State Park pool repair",
+      "places": ["Balmorhea State Park"],
+      "regions": ["big_bend_country"],
+      "programs": ["state_parks"],
+      "page": 13,
+      "quote": "Apache Corporation issued a $1 million challenge grant, and people from all corners of the state responded.",
+      "funds": "others",
+      "fundsNote": "Apache Corporation's challenge grant; the report doesn't say it went through TPWF, though TPWF fielded the calls"
+    },
+    {
+      "value": 1000000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2018,
+      "periodTo": 2018,
+      "description": "Donors responding to Apache's challenge raised more than $1 million for Balmorhea State Park's pool repair.",
+      "project": "Balmorhea State Park pool repair",
+      "places": ["Balmorhea State Park"],
+      "regions": ["big_bend_country"],
+      "programs": ["state_parks"],
+      "page": 13,
+      "quote": "The outpouring of support netted more than $1 million.",
+      "funds": "tpwf",
+      "fundsNote": "Donor support raised in response to the challenge; TPWF received the calls and gifts"
+    },
+    {
+      "value": 1000000,
+      "unit": "USD",
+      "kind": "pledged",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Apache Corporation pledged another $1 million to establish an endowment for Balmorhea State Park in perpetuity.",
+      "project": "Balmorhea State Park endowment",
+      "places": ["Balmorhea State Park"],
+      "regions": ["big_bend_country"],
+      "programs": ["state_parks"],
+      "page": 13,
+      "quote": "In addition, Apache pledged another $1 million contribution to establish an endowment to benefit Balmorhea State Park in perpetuity.",
+      "funds": "others",
+      "fundsNote": "Apache's pledge for a Balmorhea endowment; the report doesn't say TPWF holds it"
+    },
+    {
+      "value": 275000,
+      "unit": "USD",
+      "kind": "granted",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Phillips 66 provided $275,000 for enhancements at five Texas state parks, including grassland restoration at Choke Canyon and the Brazos Bend nature center update.",
+      "project": "Phillips 66 state park enhancements",
+      "places": ["Choke Canyon State Park", "Brazos Bend State Park"],
+      "regions": ["south_texas_plains", "gulf_coast"],
+      "programs": ["state_parks"],
+      "page": 13,
+      "quote": "The company recently provided $275,000 for enhancements at five state parks across Texas.",
+      "funds": "others",
+      "fundsNote": "Phillips 66 funding for park enhancements; the report doesn't say it went through TPWF"
+    },
+    {
+      "value": 5,
+      "unit": "parks",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Phillips 66 funding supported enhancements at five state parks across Texas.",
+      "project": "Phillips 66 state park enhancements",
+      "places": ["Choke Canyon State Park", "Brazos Bend State Park"],
+      "regions": ["south_texas_plains", "gulf_coast"],
+      "programs": ["state_parks"],
+      "page": 13,
+      "quote": "The company recently provided $275,000 for enhancements at five state parks across Texas.",
+      "funds": "not_money",
+      "fundsNote": "Count of state parks"
+    },
+    {
+      "value": 10000,
+      "unit": "volunteer hours",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 2015,
+      "periodTo": null,
+      "description": "Since 2015, volunteers have contributed over 10,000 hours to state park projects through the competitive grants program sponsored by the Meta Alice Keith Bratten Foundation.",
+      "project": "Meta Alice Keith Bratten Foundation state park grants",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["state_parks"],
+      "page": 13,
+      "quote": "In addition to the monetary award, volunteers have contributed over 10,000 volunteer hours to over 45 projects since 2015, ranging from the never-ending work of battling invasive species to enhancing the trails that allow visitors to get away from it all.",
+      "funds": "not_money",
+      "fundsNote": "Volunteer hours"
+    },
+    {
+      "value": 45,
+      "unit": "projects",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 2015,
+      "periodTo": null,
+      "description": "Since 2015, the Meta Alice Keith Bratten Foundation state park grants program has supported over 45 volunteer projects.",
+      "project": "Meta Alice Keith Bratten Foundation state park grants",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["state_parks"],
+      "page": 13,
+      "quote": "In addition to the monetary award, volunteers have contributed over 10,000 volunteer hours to over 45 projects since 2015, ranging from the never-ending work of battling invasive species to enhancing the trails that allow visitors to get away from it all.",
+      "funds": "not_money",
+      "fundsNote": "Count of projects"
+    },
+    {
+      "value": 15098,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2018,
+      "periodTo": 2018,
+      "description": "In October 2018 TPWF transferred 15,098 acres at Powderhorn Ranch to Texas Parks and Wildlife Department.",
+      "project": "Powderhorn Ranch",
+      "places": ["Powderhorn Ranch", "Calhoun County"],
+      "regions": ["gulf_coast"],
+      "programs": ["land_habitat"],
+      "page": 16,
+      "quote": "The significant change in net assets between 2017 and 2018 reflects the October 2018 transfer of 15,098 acres at Powderhorn Ranch to Texas Parks and Wildlife Department.",
+      "funds": "not_money",
+      "fundsNote": "Acres transferred"
+    },
+    {
+      "value": 33538378,
+      "unit": "USD",
+      "kind": "valued",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2018,
+      "periodTo": 2018,
+      "description": "The net value of the Powderhorn Ranch property TPWF conveyed to TPWD in October 2018 was $33,538,378.",
+      "project": "Powderhorn Ranch",
+      "places": ["Powderhorn Ranch", "Calhoun County"],
+      "regions": ["gulf_coast"],
+      "programs": ["land_habitat"],
+      "page": 16,
+      "quote": "The net value of the property conveyed was $33,538,378.",
+      "funds": "tpwf",
+      "fundsNote": "Net value of TPWF-owned property conveyed to TPWD; an asset value, not new funds raised"
+    },
+    {
+      "value": 97,
+      "unit": "percent",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2018,
+      "periodTo": 2018,
+      "description": "Program spending made up 97% of TPWF's 2018 expenses.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["operations"],
+      "page": 17,
+      "quote": "Program 97%",
+      "funds": "not_money",
+      "fundsNote": "Percentage share of TPWF expenses"
+    },
+    {
+      "value": 1,
+      "unit": "percent",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2018,
+      "periodTo": 2018,
+      "description": "Development (fundraising) made up 1% of TPWF's 2018 expenses.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["operations"],
+      "page": 17,
+      "quote": "Development 1%",
+      "funds": "not_money",
+      "fundsNote": "Percentage share of TPWF expenses"
+    },
+    {
+      "value": 2,
+      "unit": "percent",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2018,
+      "periodTo": 2018,
+      "description": "Management and general costs made up 2% of TPWF's 2018 expenses.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["operations"],
+      "page": 17,
+      "quote": "Management and General 2%",
+      "funds": "not_money",
+      "fundsNote": "Percentage share of TPWF expenses"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "summary": "Cover of the TPWF 2018 Annual Report, themed 'We Will Not Be Tamed'.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 2,
+      "summary": "Cover photo credit (Thomas Flemons at Winkler Ranch, Blanco County) and TPWF's mission statement since 1991.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 3,
+      "summary": "Introduction: TPWF has invested more than $190 million in Texas conservation and launched the 'We Will Not Be Tamed' awareness campaign in 2018.",
+      "regions": ["statewide"],
+      "programs": ["outdoor_education"],
+      "places": [],
+      "projects": ["We Will Not Be Tamed"]
+    },
+    {
+      "page": 4,
+      "summary": "Photo of Ambassador JT Van Zandt at Powderhorn Ranch, Calhoun County.",
+      "regions": ["gulf_coast"],
+      "programs": [],
+      "places": ["Powderhorn Ranch", "Calhoun County"],
+      "projects": ["We Will Not Be Tamed"]
+    },
+    {
+      "page": 5,
+      "summary": "Letter from the executive director and chairman about the 'We Will Not Be Tamed' campaign, presented by Toyota.",
+      "regions": ["statewide"],
+      "programs": ["outdoor_education"],
+      "places": [],
+      "projects": ["We Will Not Be Tamed"]
+    },
+    {
+      "page": 6,
+      "summary": "Restoring coastal treasures after Hurricane Harvey: Fulton Fishing Pier repair and $1.5 million raised to restore TPWD coastal fisheries facilities, vessels and hatcheries.",
+      "regions": ["gulf_coast"],
+      "programs": ["fisheries_water", "land_habitat"],
+      "places": ["Rockport", "Fulton Fishing Pier", "Coastal Bend", "Powderhorn Ranch"],
+      "projects": [
+        "Fulton Fishing Pier repair",
+        "Hurricane Harvey coastal fisheries recovery",
+        "Powderhorn Ranch"
+      ]
+    },
+    {
+      "page": 7,
+      "summary": "Photo of Ambassador Chuck Naiser at Powderhorn Ranch, Calhoun County.",
+      "regions": ["gulf_coast"],
+      "programs": [],
+      "places": ["Powderhorn Ranch", "Calhoun County"],
+      "projects": ["We Will Not Be Tamed"]
+    },
+    {
+      "page": 8,
+      "summary": "Quail conservation: partnerships with research institutes, the Kelly R. Thompson Professorship, a new quail license plate and the Grassland Restoration Incentive Program.",
+      "regions": ["south_texas_plains", "panhandle_plains", "big_bend_country", "statewide"],
+      "programs": ["wildlife", "land_habitat"],
+      "places": [
+        "Caesar Kleberg Wildlife Research Institute",
+        "Rolling Plains Quail Research Ranch",
+        "Abilene",
+        "Borderlands Research Institute",
+        "Alpine"
+      ],
+      "projects": [
+        "Quail conservation license plate",
+        "Kelly R. Thompson Professorship in Quail Research",
+        "Grassland Restoration Incentive Program",
+        "Stewards of the Wild"
+      ]
+    },
+    {
+      "page": 9,
+      "summary": "Photo of Ambassador Adrian Sabom at Schorp-White Ranch, Frio County.",
+      "regions": ["south_texas_plains"],
+      "programs": [],
+      "places": ["Schorp-White Ranch", "Frio County"],
+      "projects": ["We Will Not Be Tamed"]
+    },
+    {
+      "page": 10,
+      "summary": "Private and public land partnerships: Lone Star Land Steward Awards and a Wildlife Management Area endowment of more than $5 million.",
+      "regions": ["statewide", "hill_country", "south_texas_plains"],
+      "programs": ["land_habitat", "wildlife"],
+      "places": ["Winkler Ranch", "Schorp-White Ranch", "Frio County"],
+      "projects": ["Lone Star Land Steward Awards", "Texas Wildlife Management Area endowment"]
+    },
+    {
+      "page": 11,
+      "summary": "Photo of Ambassador Jordan Shipley at Winkler Ranch, Blanco County.",
+      "regions": ["hill_country"],
+      "programs": [],
+      "places": ["Winkler Ranch", "Blanco County"],
+      "projects": ["We Will Not Be Tamed"]
+    },
+    {
+      "page": 12,
+      "summary": "Photo of Ambassador Matt Morris at Franklin Mountains State Park, El Paso County.",
+      "regions": ["big_bend_country"],
+      "programs": [],
+      "places": ["Franklin Mountains State Park", "El Paso County"],
+      "projects": ["We Will Not Be Tamed"]
+    },
+    {
+      "page": 13,
+      "summary": "State parks support: Balmorhea pool repair with Apache's challenge and endowment, Phillips 66 enhancements at five parks, volunteer grants and accessibility equipment.",
+      "regions": [
+        "big_bend_country",
+        "hill_country",
+        "south_texas_plains",
+        "gulf_coast",
+        "statewide"
+      ],
+      "programs": ["state_parks"],
+      "places": [
+        "Franklin Mountains State Park",
+        "El Paso",
+        "Government Canyon State Natural Area",
+        "San Antonio",
+        "Balmorhea State Park",
+        "Choke Canyon State Park",
+        "Brazos Bend State Park",
+        "Winkler Ranch",
+        "Blanco County"
+      ],
+      "projects": [
+        "Balmorhea State Park pool repair",
+        "Balmorhea State Park endowment",
+        "Phillips 66 state park enhancements",
+        "Meta Alice Keith Bratten Foundation state park grants",
+        "Austin Blake Howell Foundation accessibility grant"
+      ]
+    },
+    {
+      "page": 14,
+      "summary": "Ambassador Xochitl Rodriguez and her daughter in the Franklin Mountains, and planned giving as a way to conserve Texas for future generations.",
+      "regions": ["big_bend_country"],
+      "programs": ["operations"],
+      "places": ["El Paso", "Franklin Mountains"],
+      "projects": ["We Will Not Be Tamed"]
+    },
+    {
+      "page": 15,
+      "summary": "Photo of Ambassador Xochitl Rodriguez at Franklin Mountains State Park, El Paso County.",
+      "regions": ["big_bend_country"],
+      "programs": [],
+      "places": ["Franklin Mountains State Park", "El Paso County"],
+      "projects": ["We Will Not Be Tamed"]
+    },
+    {
+      "page": 16,
+      "summary": "Unaudited Condensed Statement of Financial Position for 2018 and 2017, noting the transfer of 15,098 acres at Powderhorn Ranch to TPWD.",
+      "regions": ["gulf_coast"],
+      "programs": ["operations", "land_habitat"],
+      "places": ["Powderhorn Ranch"],
+      "projects": ["Powderhorn Ranch"]
+    },
+    {
+      "page": 17,
+      "summary": "Unaudited Condensed Statement of Activities and Changes in Net Assets for 2018 and 2017, with the 2018 expense breakdown.",
+      "regions": [],
+      "programs": ["operations"],
+      "places": ["Powderhorn Ranch"],
+      "projects": []
+    },
+    {
+      "page": 18,
+      "summary": "Donor thank-you list: individuals and foundations (A–F).",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 19,
+      "summary": "Donor list continued: individuals and foundations (F–R).",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 20,
+      "summary": "Donor list continued: individuals and foundations (R–Z) and organizations.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 21,
+      "summary": "Donor list continued: organizations and corporations, with a John Graves Legacy Society note.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 22,
+      "summary": "Biographies of the nine 'We Will Not Be Tamed' Ambassadors.",
+      "regions": ["statewide"],
+      "programs": ["outdoor_education"],
+      "places": ["San Antonio", "El Paso", "Franklin Mountains"],
+      "projects": ["We Will Not Be Tamed"]
+    },
+    {
+      "page": 23,
+      "summary": "2018 board of trustees, honorary and ex officio trustees, staff leadership and the campaign creative team.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 24,
+      "summary": "Back cover asking readers to include TPWF in their estate plans.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    }
+  ]
+}

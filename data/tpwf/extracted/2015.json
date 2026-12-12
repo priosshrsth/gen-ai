@@ -1,0 +1,791 @@
+{
+  "reportYear": 2015,
+  "statement": {
+    "title": "Condensed Statement of Activities and Changes in Net Assets; Condensed Statement of Financial Position",
+    "page": 17,
+    "unaudited": true,
+    "columns": [
+      {
+        "fiscalYear": 2015,
+        "lines": [
+          {
+            "kind": "contribution_item",
+            "label": "Unrestricted",
+            "amount": 4340174,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Restricted",
+            "amount": 14768134,
+            "program": null
+          },
+          {
+            "kind": "contributions_total",
+            "label": "Total Contributions",
+            "amount": 19108308,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Special Event (net of DBC)",
+            "amount": 376779,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Investment Income",
+            "amount": -255450,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Other Income",
+            "amount": 5593473,
+            "program": null
+          },
+          {
+            "kind": "revenue_total",
+            "label": "TOTAL REVENUES AND ADDITIONS TO NET ASSETS",
+            "amount": 24823110,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Grants",
+            "amount": 4554679,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Direct Project Cost and Scholarships",
+            "amount": 3253777,
+            "program": null
+          },
+          {
+            "kind": "program_total",
+            "label": "TOTAL PROGRAM",
+            "amount": 7808456,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Development",
+            "amount": 115829,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Management and General",
+            "amount": 183788,
+            "program": null
+          },
+          {
+            "kind": "support_total",
+            "label": "TOTAL SUPPORT SERVICES",
+            "amount": 299617,
+            "program": null
+          },
+          {
+            "kind": "expense_total",
+            "label": "TOTAL EXPENSES AND REDUCTIONS TO NET ASSETS",
+            "amount": 8108073,
+            "program": null
+          },
+          {
+            "kind": "net_change",
+            "label": "NET INCREASE IN NET ASSETS",
+            "amount": 16715037,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 19723599,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 12259443,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 33794883,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 470908,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 98944,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "TOTAL ASSETS",
+            "amount": 66347777,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 86503,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (liability)",
+            "amount": 470908,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "TOTAL LIABILITIES",
+            "amount": 557411,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net assets: Unrestricted",
+            "amount": 40428094,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net assets: Temporarily restricted",
+            "amount": 24040034,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net assets: Permanently restricted",
+            "amount": 1322238,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "TOTAL NET ASSETS",
+            "amount": 65790366,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "TOTAL LIABILITIES AND NET ASSETS",
+            "amount": 66347777,
+            "program": null
+          }
+        ]
+      },
+      {
+        "fiscalYear": 2014,
+        "lines": [
+          {
+            "kind": "contribution_item",
+            "label": "Unrestricted",
+            "amount": 1230223,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Restricted",
+            "amount": 33709373,
+            "program": null
+          },
+          {
+            "kind": "contributions_total",
+            "label": "Total Contributions",
+            "amount": 34939596,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Special Event (net of DBC)",
+            "amount": 895439,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Investment Income",
+            "amount": 778691,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Other Income",
+            "amount": 150068,
+            "program": null
+          },
+          {
+            "kind": "revenue_total",
+            "label": "TOTAL REVENUES AND ADDITIONS TO NET ASSETS",
+            "amount": 36763794,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Grants",
+            "amount": 1328587,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Direct Project Cost and Scholarships",
+            "amount": 2096375,
+            "program": null
+          },
+          {
+            "kind": "program_total",
+            "label": "TOTAL PROGRAM",
+            "amount": 3424962,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Development",
+            "amount": 124439,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Management and General",
+            "amount": 167632,
+            "program": null
+          },
+          {
+            "kind": "support_total",
+            "label": "TOTAL SUPPORT SERVICES",
+            "amount": 292071,
+            "program": null
+          },
+          {
+            "kind": "expense_total",
+            "label": "TOTAL EXPENSES AND REDUCTIONS TO NET ASSETS",
+            "amount": 3717033,
+            "program": null
+          },
+          {
+            "kind": "net_change",
+            "label": "NET INCREASE IN NET ASSETS",
+            "amount": 33046761,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 17805956,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 12922912,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 18218425,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 1909693,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 260536,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "TOTAL ASSETS",
+            "amount": 51117522,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 132500,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (liability)",
+            "amount": 1909693,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "TOTAL LIABILITIES",
+            "amount": 2042193,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net assets: Unrestricted",
+            "amount": 23112558,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net assets: Temporarily restricted",
+            "amount": 25062771,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net assets: Permanently restricted",
+            "amount": 900000,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "TOTAL NET ASSETS",
+            "amount": 49075329,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "TOTAL LIABILITIES AND NET ASSETS",
+            "amount": 51117522,
+            "program": null
+          }
+        ]
+      }
+    ]
+  },
+  "figures": [
+    {
+      "value": 45000000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Working with private funders, TPWF raised $45 million to acquire the Dan A. Hughes Unit of Devils River State Natural Area and Powderhorn Ranch.",
+      "project": "Devils River State Natural Area (Dan A. Hughes Unit) and Powderhorn Ranch acquisitions",
+      "places": ["Devils River State Natural Area", "Dan A. Hughes Unit", "Powderhorn Ranch"],
+      "regions": ["big_bend_country", "gulf_coast"],
+      "programs": ["land_habitat", "state_parks"],
+      "page": 2,
+      "quote": "Working with private funders, TPWF raised $45 million to acquire the Dan A. Hughes Unit of Devils River State Natural Area (front and back cover) and Powderhorn Ranch (this page).",
+      "funds": "tpwf",
+      "fundsNote": "TPWF raised from private funders"
+    },
+    {
+      "value": 1000000,
+      "unit": "USD",
+      "kind": "granted",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "The children of the late TPW Commissioner Louis H. Stumberg, Sr. made a $1 million gift to the Texas Game Warden Training Center in his memory.",
+      "project": "Texas Game Warden Training Center",
+      "places": ["Texas Game Warden Training Center"],
+      "regions": ["prairies_lakes"],
+      "programs": ["game_wardens"],
+      "page": 7,
+      "quote": "To honor their father’s memory, his children made a $1 million gift to the Texas Game Warden Training Center.",
+      "funds": "tpwf",
+      "fundsNote": "Donor gift (Stumberg children) to Texas Game Warden Training Center, a TPWF-supported program"
+    },
+    {
+      "value": 7,
+      "unit": "volunteers",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Through a partnership with TPWD's Texas Outdoor Family Master Outdoor Leadership Training, the nonprofit Families in Nature now has seven trained volunteers.",
+      "project": "Texas Outdoor Family / Master Outdoor Leadership Training",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["outdoor_education"],
+      "page": 8,
+      "quote": "Thanks to the partnership, Families in Nature now has seven trained volunteers to expand the organization’s reach.",
+      "funds": "not_money",
+      "fundsNote": "Number of volunteers"
+    },
+    {
+      "value": 12,
+      "unit": "organizations",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "A TPWF-funded Texas Outdoor Family pilot program in Houston trained leaders from more than a dozen organizations so more families can be reached.",
+      "project": "Texas Outdoor Family / Master Outdoor Leadership Training",
+      "places": ["Houston"],
+      "regions": ["gulf_coast"],
+      "programs": ["outdoor_education", "state_parks"],
+      "page": 9,
+      "quote": "A pilot program in Houston has trained leaders from more than a dozen organizations so that more families can be reached.",
+      "funds": "not_money",
+      "fundsNote": "Number of organizations"
+    },
+    {
+      "value": 1000000,
+      "unit": "USD",
+      "kind": "granted",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Mack Dick donated $1 million to build the Mack Dick Group Pavilion at Palo Duro Canyon State Park.",
+      "project": "Mack Dick Group Pavilion",
+      "places": ["Palo Duro Canyon State Park"],
+      "regions": ["panhandle_plains"],
+      "programs": ["state_parks"],
+      "page": 10,
+      "quote": "Dick’s love of the canyon led to a $1 million donation to build the Mack Dick Group Pavilion.",
+      "funds": "tpwf",
+      "fundsNote": "Donor gift (Mack Dick); report doesn't say it went through TPWF, but is presented as a donation in the TPWF report"
+    },
+    {
+      "value": 220,
+      "unit": "fish species",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "There are 220 native fish species found in Texas rivers, according to TPWD fisheries biologist Tim Birdsong of the Conserving Texas Rivers Initiative.",
+      "project": "Conserving Texas Rivers Initiative",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["fisheries_water"],
+      "page": 12,
+      "quote": "There are 220 native fishes found in Texas rivers and 30 percent have conservation needs.",
+      "funds": "not_money",
+      "fundsNote": "Number of fish species"
+    },
+    {
+      "value": 30,
+      "unit": "percent",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "30 percent of the 220 native fish species in Texas rivers have conservation needs.",
+      "project": "Conserving Texas Rivers Initiative",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["fisheries_water"],
+      "page": 12,
+      "quote": "There are 220 native fishes found in Texas rivers and 30 percent have conservation needs.",
+      "funds": "not_money",
+      "fundsNote": "Percentage of fish species"
+    },
+    {
+      "value": 100000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "The Conserving Texas Rivers initiative has improved land management practices on more than 100,000 acres of ranch land benefiting central Texas rivers.",
+      "project": "Conserving Texas Rivers Initiative",
+      "places": [],
+      "regions": ["hill_country"],
+      "programs": ["fisheries_water", "land_habitat"],
+      "page": 13,
+      "quote": "The initiative has successfully restored thousands of acres of habitat and improved land management practices on more than 100,000 acres of ranch land.",
+      "funds": "not_money",
+      "fundsNote": "Acres of ranch land"
+    },
+    {
+      "value": 2000000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "More than $2 million, largely federal funds matched by private donors and foundations, has been raised for the Llano watershed under the Conserving Texas Rivers initiative.",
+      "project": "Conserving Texas Rivers Initiative",
+      "places": ["Llano River watershed"],
+      "regions": ["hill_country"],
+      "programs": ["fisheries_water", "land_habitat"],
+      "page": 13,
+      "quote": "More than $2 million has been raised for the Llano watershed alone, much of it federal funds that have been matched with dollars given by private donors and foundations.",
+      "funds": "combined",
+      "fundsNote": "Largely federal funds matched by private donors and foundations; TPWF share not stated"
+    },
+    {
+      "value": 13389,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2015,
+      "periodTo": 2015,
+      "description": "In 2015, through outright gifts, donor advised funds or planned gifts, TPWF conserved over 13,389 acres of land.",
+      "project": "Leaving a Legacy (land conservation)",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["land_habitat"],
+      "page": 14,
+      "quote": "Last year, through outright gifts, establishment of donor advised funds or planned gifts, Texas Parks and Wildlife Foundation was able to conserve over 13,389 acres and dedicate $18,980,528 to land conservation.",
+      "funds": "not_money",
+      "fundsNote": "Acres conserved"
+    },
+    {
+      "value": 18980528,
+      "unit": "USD",
+      "kind": "spent",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2015,
+      "periodTo": 2015,
+      "description": "In 2015 TPWF dedicated $18,980,528 to land conservation through outright gifts, donor advised funds or planned gifts.",
+      "project": "Leaving a Legacy (land conservation)",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["land_habitat"],
+      "page": 14,
+      "quote": "Last year, through outright gifts, establishment of donor advised funds or planned gifts, Texas Parks and Wildlife Foundation was able to conserve over 13,389 acres and dedicate $18,980,528 to land conservation.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF dedicated to land conservation via gifts and funds"
+    },
+    {
+      "value": 2800,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Philanthropist Robbie Davis's trust deeded her 2,800-acre family ranch in Stephens County to TPWF, which will improve habitat and eventually open it for public hunting.",
+      "project": "Robbie Davis ranch bequest",
+      "places": ["Stephens County"],
+      "regions": ["panhandle_plains"],
+      "programs": ["land_habitat"],
+      "page": 15,
+      "quote": "She grew up on her family’s ranch in Stephens County, and when her parents passed away, the 2,800-acre ranch came to her.",
+      "funds": "not_money",
+      "fundsNote": "Acres of ranch"
+    },
+    {
+      "value": 16000000,
+      "unit": "USD",
+      "kind": "valued",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2015,
+      "periodTo": 2015,
+      "description": "Land acquisition of $16M is recorded as an asset of TPWF on its FY2015 Condensed Statement of Financial Position.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["land_habitat"],
+      "page": 16,
+      "quote": "Land Acquisition of $16M and $17.7M is recorded as an asset of the Foundation on the Condensed Statement of Financial Position for FY2015 and FY2014, respectively.",
+      "funds": "tpwf",
+      "fundsNote": "Land asset on TPWF's balance sheet, FY2015"
+    },
+    {
+      "value": 17700000,
+      "unit": "USD",
+      "kind": "valued",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2014,
+      "periodTo": 2014,
+      "description": "Land acquisition of $17.7M is recorded as an asset of TPWF on its FY2014 Condensed Statement of Financial Position.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["land_habitat"],
+      "page": 16,
+      "quote": "Land Acquisition of $16M and $17.7M is recorded as an asset of the Foundation on the Condensed Statement of Financial Position for FY2015 and FY2014, respectively.",
+      "funds": "tpwf",
+      "fundsNote": "Land asset on TPWF's balance sheet, FY2014"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "summary": "Cover of the TPWF 2015 Annual Report with a thank-you note from Executive Director Anne Brown.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 2,
+      "summary": "TPWF raised $45 million with private funders to acquire the Dan A. Hughes Unit of Devils River State Natural Area and Powderhorn Ranch; mission statement.",
+      "regions": ["big_bend_country", "gulf_coast"],
+      "programs": ["land_habitat", "state_parks"],
+      "places": ["Devils River State Natural Area", "Dan A. Hughes Unit", "Powderhorn Ranch"],
+      "projects": [
+        "Devils River State Natural Area (Dan A. Hughes Unit) and Powderhorn Ranch acquisitions"
+      ]
+    },
+    {
+      "page": 3,
+      "summary": "Introduction celebrating the biologists, rangers, game wardens, philanthropists and volunteers who conserve Texas' natural heritage.",
+      "regions": ["statewide"],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 4,
+      "summary": "Lists the TPWF board of trustees, honorary and ex officio trustees, and staff leadership.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 5,
+      "summary": "Letter from Chairman Kelly R. Thompson and Executive Director Anne Brown on TPWF's commitment to rivers, wildlife, state parks and game wardens.",
+      "regions": ["statewide"],
+      "programs": ["fisheries_water", "wildlife", "state_parks", "game_wardens"],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 6,
+      "summary": "Texas Game Wardens rescued people during the Memorial Day 2015 Blanco River floods in Hays County.",
+      "regions": ["hill_country"],
+      "programs": ["game_wardens"],
+      "places": ["Blanco River", "Hays County"],
+      "projects": []
+    },
+    {
+      "page": 7,
+      "summary": "Profile of the late TPW Commissioner Louis H. Stumberg, Sr., whose children gave $1 million to the Texas Game Warden Training Center.",
+      "regions": ["south_texas_plains", "prairies_lakes"],
+      "programs": ["game_wardens"],
+      "places": ["Dimmit County", "Texas Game Warden Training Center"],
+      "projects": ["Texas Game Warden Training Center"]
+    },
+    {
+      "page": 8,
+      "summary": "Profile of Families in Nature founder Heather Kuhlken, whose group uses TPWF loaner gear and Texas Outdoor Family training to take families camping.",
+      "regions": ["statewide"],
+      "programs": ["outdoor_education"],
+      "places": [],
+      "projects": ["Texas Outdoor Family", "Master Outdoor Leadership Training"]
+    },
+    {
+      "page": 9,
+      "summary": "TPWF-funded Texas Outdoor Family program and Master Outdoor Leadership Training expanding from a Houston pilot to Austin, San Antonio and Dallas/Fort Worth.",
+      "regions": ["gulf_coast", "hill_country", "prairies_lakes"],
+      "programs": ["outdoor_education", "state_parks"],
+      "places": ["Houston", "Austin", "San Antonio", "Dallas/Fort Worth"],
+      "projects": ["Texas Outdoor Family", "Master Outdoor Leadership Training"]
+    },
+    {
+      "page": 10,
+      "summary": "History of partnerships at Palo Duro Canyon State Park, including Mack Dick's $1 million donation for the Mack Dick Group Pavilion.",
+      "regions": ["panhandle_plains"],
+      "programs": ["state_parks"],
+      "places": ["Palo Duro Canyon State Park", "Amarillo", "Cañoncita Ranch"],
+      "projects": ["Mack Dick Group Pavilion"]
+    },
+    {
+      "page": 11,
+      "summary": "Profile of Wanda and Pete Gilvin, whose Cañoncita Ranch became part of Palo Duro Canyon State Park; TPWF raised funds to restore the ranch house for education and research.",
+      "regions": ["panhandle_plains"],
+      "programs": ["state_parks", "outdoor_education"],
+      "places": [
+        "Palo Duro Canyon State Park",
+        "Cañoncita Ranch",
+        "Amarillo",
+        "West Texas A&M University"
+      ],
+      "projects": ["Cañoncita ranch house restoration"]
+    },
+    {
+      "page": 12,
+      "summary": "Profile of TPWD fisheries biologist Tim Birdsong, leader of the Conserving Texas Rivers Initiative, on TPWF matching federal funds.",
+      "regions": ["hill_country", "big_bend_country"],
+      "programs": ["fisheries_water"],
+      "places": ["Blanco River", "Pedernales River", "Devils River"],
+      "projects": ["Conserving Texas Rivers Initiative"]
+    },
+    {
+      "page": 13,
+      "summary": "Conserving Texas Rivers initiative improved management on 100,000+ acres and raised over $2 million for the Llano watershed, benefiting Guadalupe bass.",
+      "regions": ["hill_country"],
+      "programs": ["fisheries_water", "land_habitat"],
+      "places": ["Llano River watershed"],
+      "projects": ["Conserving Texas Rivers Initiative"]
+    },
+    {
+      "page": 14,
+      "summary": "TPWF land legacy work: in 2015 it conserved over 13,389 acres and dedicated $18,980,528 to land conservation.",
+      "regions": ["statewide", "gulf_coast"],
+      "programs": ["land_habitat"],
+      "places": ["Powderhorn Ranch"],
+      "projects": ["Leaving a Legacy (land conservation)"]
+    },
+    {
+      "page": 15,
+      "summary": "Profile of the late Robbie Davis, whose trust deeded her 2,800-acre Stephens County ranch to TPWF for habitat work and future public hunting.",
+      "regions": ["panhandle_plains"],
+      "programs": ["land_habitat"],
+      "places": ["Stephens County", "Lubbock"],
+      "projects": ["Robbie Davis ranch bequest"]
+    },
+    {
+      "page": 16,
+      "summary": "Unaudited Condensed Statement of Financial Position for 2015 and 2014.",
+      "regions": [],
+      "programs": ["operations"],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 17,
+      "summary": "Unaudited Condensed Statement of Activities and Changes in Net Assets for 2015 and 2014.",
+      "regions": [],
+      "programs": ["operations"],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 18,
+      "summary": "Donor list (part 1) thanking supporters from January 1 to December 31, 2015.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 19,
+      "summary": "Donor list (part 2), with notes on intended and realized bequests.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 20,
+      "summary": "Back cover with TPWF contact information and a request to remember the Foundation in estate plans.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    }
+  ]
+}

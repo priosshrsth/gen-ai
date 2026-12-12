@@ -1,0 +1,1044 @@
+{
+  "reportYear": 2022,
+  "statement": {
+    "title": "Condensed Statement of Activities and Changes in Net Assets (p. 21) and Condensed Statement of Financial Position (p. 20)",
+    "page": 21,
+    "unaudited": true,
+    "columns": [
+      {
+        "fiscalYear": 2022,
+        "lines": [
+          {
+            "kind": "contribution_item",
+            "label": "Individuals",
+            "amount": 4298420,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Foundations",
+            "amount": 4953387,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Corporations",
+            "amount": 3284037,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Government & Other Organizations",
+            "amount": 661684,
+            "program": null
+          },
+          {
+            "kind": "contributions_total",
+            "label": "Total Contributions",
+            "amount": 13197529,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Investment Income (Loss)",
+            "amount": -5926112,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Other Income (Loss)",
+            "amount": 302436,
+            "program": null
+          },
+          {
+            "kind": "revenue_total",
+            "label": "Total Revenues and Additions to Net Assets",
+            "amount": 7573852,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Conserve",
+            "amount": 2553139,
+            "program": "wildlife"
+          },
+          {
+            "kind": "program_item",
+            "label": "Engage",
+            "amount": 3385515,
+            "program": "outdoor_education"
+          },
+          {
+            "kind": "program_item",
+            "label": "Lead",
+            "amount": 1155174,
+            "program": "game_wardens"
+          },
+          {
+            "kind": "program_item",
+            "label": "Steward",
+            "amount": 789239,
+            "program": "land_habitat"
+          },
+          {
+            "kind": "program_total",
+            "label": "Total Program",
+            "amount": 7883067,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Development",
+            "amount": 171341,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Management and General",
+            "amount": 641956,
+            "program": null
+          },
+          {
+            "kind": "support_total",
+            "label": "Total Support Services",
+            "amount": 813297,
+            "program": null
+          },
+          {
+            "kind": "expense_total",
+            "label": "Total Expenses and Deductions to Net Assets",
+            "amount": 8696364,
+            "program": null
+          },
+          {
+            "kind": "net_change",
+            "label": "Decrease in Net Assets",
+            "amount": -1122512,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 63955664,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 899480,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 8908259,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 5750749,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 129047,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "Total Assets",
+            "amount": 79643199,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 2195179,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (liability)",
+            "amount": 5750749,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "Total Liabilities",
+            "amount": 7945928,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net Assets Without Donor Restrictions",
+            "amount": 25493253,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net Assets With Donor Restrictions",
+            "amount": 46204018,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "Total Net Assets",
+            "amount": 71697271,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Total Liabilities and Net Assets",
+            "amount": 79643199,
+            "program": null
+          }
+        ]
+      },
+      {
+        "fiscalYear": 2021,
+        "lines": [
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 63666736,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 2371259,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 7588988,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 6081886,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 92659,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "Total Assets",
+            "amount": 79801528,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 899859,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (liability)",
+            "amount": 6081886,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "Total Liabilities",
+            "amount": 6981745,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net Assets Without Donor Restrictions",
+            "amount": 24978497,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net Assets With Donor Restrictions",
+            "amount": 47841286,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "Total Net Assets",
+            "amount": 72819783,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Total Liabilities and Net Assets",
+            "amount": 79801528,
+            "program": null
+          }
+        ]
+      }
+    ]
+  },
+  "figures": [
+    {
+      "value": 235000000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 1991,
+      "periodTo": 2022,
+      "description": "Since 1991, Texas Parks and Wildlife Foundation has raised and invested over $235 million for Texas wildlife, habitat, natural resources and outdoor traditions.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": [],
+      "page": 2,
+      "quote": "Since 1991, Texas Parks and Wildlife Foundation has raised and invested over $235 million to advance Texas’ proud outdoor traditions and conserve our state’s wildlife, habitat and natural resources.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF raised and invested since 1991"
+    },
+    {
+      "value": 10000000,
+      "unit": "miles",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Texas Game Wardens patrol 10 million miles by vehicle every year.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["game_wardens"],
+      "page": 6,
+      "quote": "Every year Texas Game Wardens patrol 10 million miles by vehicle and 160,000 hours by boat to keep careful watch over our state, inspiring endless tales about these heroes of our home ground.",
+      "funds": "not_money",
+      "fundsNote": "miles patrolled"
+    },
+    {
+      "value": 160000,
+      "unit": "hours",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Texas Game Wardens patrol 160,000 hours by boat every year.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["game_wardens"],
+      "page": 6,
+      "quote": "Every year Texas Game Wardens patrol 10 million miles by vehicle and 160,000 hours by boat to keep careful watch over our state, inspiring endless tales about these heroes of our home ground.",
+      "funds": "not_money",
+      "fundsNote": "hours patrolled"
+    },
+    {
+      "value": 6,
+      "unit": "acres",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": 2005,
+      "description": "Game warden training had taken place since 1975 in a converted six-acre Austin warehouse site, which was overcrowded by 2005.",
+      "project": "Texas Game Warden Training Center",
+      "places": ["Austin"],
+      "regions": ["hill_country"],
+      "programs": ["game_wardens"],
+      "page": 6,
+      "quote": "Since 1975, game warden training had taken place in a converted Austin warehouse, but by 2005, the six-acre site had become overcrowded.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 200,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "The Police Activities League (PAL) donated 200 acres of its ranch in rural Hamilton County to TPWD for the new Texas Game Warden Training Center.",
+      "project": "Texas Game Warden Training Center",
+      "places": ["Hamilton County", "Hamilton"],
+      "regions": ["prairies_lakes"],
+      "programs": ["game_wardens"],
+      "page": 6,
+      "quote": "The Police Activities League (PAL) generously donated 200 acres of their ranch in rural Hamilton County to TPWD.",
+      "funds": "not_money",
+      "fundsNote": "acres donated by PAL"
+    },
+    {
+      "value": 2000000,
+      "unit": "USD",
+      "kind": "granted",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2008,
+      "periodTo": 2008,
+      "description": "Former Texas Governor Bill Clements donated $2 million in 2008 to launch the Texas Game Warden Training Center in Hamilton.",
+      "project": "Texas Game Warden Training Center",
+      "places": ["Hamilton County", "Hamilton"],
+      "regions": ["prairies_lakes"],
+      "programs": ["game_wardens"],
+      "page": 6,
+      "quote": "The effort was ignited by a $2 million donation from former Texas Governor Bill Clements, an avid outdoorsman and longtime supporter.",
+      "funds": "tpwf",
+      "fundsNote": "Gift from Gov. Clements, given via TPWF (quote on page says donating to TPWF)"
+    },
+    {
+      "value": 11000000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2008,
+      "periodTo": 2009,
+      "description": "Private foundations, corporate sponsors and individual donors raised the $11 million needed for Phase I of the Texas Game Warden Training Center in Hamilton.",
+      "project": "Texas Game Warden Training Center, Phase I",
+      "places": ["Hamilton County", "Hamilton"],
+      "regions": ["prairies_lakes"],
+      "programs": ["game_wardens"],
+      "page": 6,
+      "quote": "Private foundations, corporate sponsors and generous individual donors followed Clements’ lead to raise the $11 million needed for Phase I.",
+      "funds": "tpwf",
+      "fundsNote": "Donors' money raised for Phase I, via TPWF"
+    },
+    {
+      "value": 411,
+      "unit": "cadets",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": 2009,
+      "periodTo": 2022,
+      "description": "Since the Texas Game Warden Training Center in Hamilton opened in 2009, 411 Game Warden and State Park Police Cadets have graduated.",
+      "project": "Texas Game Warden Training Center",
+      "places": ["Hamilton County", "Hamilton"],
+      "regions": ["prairies_lakes"],
+      "programs": ["game_wardens"],
+      "page": 6,
+      "quote": "Since then, 411 Game Warden and State Park Police Cadets have graduated from the new training center.",
+      "funds": "not_money",
+      "fundsNote": "cadets graduated"
+    },
+    {
+      "value": 3000000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 2017,
+      "periodTo": 2022,
+      "description": "TPWF's Gear Up for Game Wardens program, established in 2017, has raised over $3 million to support Texas Game Wardens.",
+      "project": "Gear Up for Game Wardens",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["game_wardens"],
+      "page": 7,
+      "quote": "Established in 2017, the program has raised over $3 million to support Texas Game Wardens’ core mission.",
+      "funds": "tpwf",
+      "fundsNote": "Raised by TPWF's Gear Up program from donors"
+    },
+    {
+      "value": 18000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2010,
+      "periodTo": 2010,
+      "description": "In 2010 TPWD acquired the 18,000-acre Devils River South Unit, with donor support through TPWF.",
+      "project": "Devils River Expansion",
+      "places": ["Devils River State Natural Area", "Devils River South Unit"],
+      "regions": ["big_bend_country"],
+      "programs": ["land_habitat"],
+      "page": 8,
+      "quote": "Under Carter Smith’s leadership in 2010, TPWD acquired the Devils River South Unit, a stunning 18,000-acre plot of land with 10 untamed miles of river frontage.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 10,
+      "unit": "miles",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2010,
+      "periodTo": 2010,
+      "description": "The Devils River South Unit acquired in 2010 includes 10 miles of river frontage.",
+      "project": "Devils River Expansion",
+      "places": ["Devils River", "Devils River South Unit"],
+      "regions": ["big_bend_country"],
+      "programs": ["land_habitat", "fisheries_water"],
+      "page": 8,
+      "quote": "Under Carter Smith’s leadership in 2010, TPWD acquired the Devils River South Unit, a stunning 18,000-acre plot of land with 10 untamed miles of river frontage.",
+      "funds": "not_money",
+      "fundsNote": "miles of river frontage"
+    },
+    {
+      "value": 19000,
+      "unit": "acres",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "The existing Del Norte Unit of Devils River State Natural Area covers 19,000 acres.",
+      "project": "Devils River Expansion",
+      "places": ["Devils River State Natural Area", "Del Norte Unit"],
+      "regions": ["big_bend_country"],
+      "programs": ["land_habitat"],
+      "page": 8,
+      "quote": "Combined with the existing 19,000-acre Del Norte Unit, the Devils River State Natural Area footprint was instantly doubled to over 37,000 acres, forever protecting this heavenly habitat for the people and wild things of Texas.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 37000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2010,
+      "periodTo": 2010,
+      "description": "The 2010 Devils River South Unit acquisition doubled Devils River State Natural Area to over 37,000 acres.",
+      "project": "Devils River Expansion",
+      "places": ["Devils River State Natural Area"],
+      "regions": ["big_bend_country"],
+      "programs": ["land_habitat"],
+      "page": 8,
+      "quote": "Combined with the existing 19,000-acre Del Norte Unit, the Devils River State Natural Area footprint was instantly doubled to over 37,000 acres, forever protecting this heavenly habitat for the people and wild things of Texas.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 17351,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2014,
+      "periodTo": 2014,
+      "description": "The Keeping it Wild campaign acquired the 17,351-acre Powderhorn Ranch in 2014, the most important coastal land initiative in Texas.",
+      "project": "Keeping it Wild: The Campaign for Texas – Powderhorn Ranch",
+      "places": ["Powderhorn Ranch"],
+      "regions": ["gulf_coast"],
+      "programs": ["land_habitat"],
+      "page": 10,
+      "quote": "17,351 acres representing the single most important coastal land initiative in Texas",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 5500,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Through the Keeping it Wild campaign, 5,500 acres of Cross Timbers habitat at XO Ranch in Palo Pinto County were conserved as a new Wildlife Management Area.",
+      "project": "Keeping it Wild: The Campaign for Texas – XO Ranch",
+      "places": ["XO Ranch", "Palo Pinto County", "Cross Timbers"],
+      "regions": ["prairies_lakes"],
+      "programs": ["land_habitat"],
+      "page": 10,
+      "quote": "5,500 acres of vanishing habitat conserved in the Cross Timbers region",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 66,
+      "unit": "percent",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": 2012,
+      "periodTo": null,
+      "description": "With Keeping it Wild campaign support for pronghorn restoration, West Texas pronghorn populations increased 66% from a 30-year low in 2012.",
+      "project": "Keeping it Wild: The Campaign for Texas – Pronghorn Restoration",
+      "places": ["West Texas"],
+      "regions": ["big_bend_country", "panhandle_plains"],
+      "programs": ["wildlife"],
+      "page": 11,
+      "quote": "West Texas pronghorn populations increased by 66% from a 30-year low in 2012",
+      "funds": "not_money",
+      "fundsNote": "population percentage increase"
+    },
+    {
+      "value": 700,
+      "unit": "concrete pyramids",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "The Keeping It Wild Reef, built with CCA, Building Conservation Trust, TPWD and TPWF, consists of 700 concrete pyramids, the second largest reef site ever permitted in Texas waters.",
+      "project": "Keeping it Wild: The Campaign for Texas – Artificial Reef Project (Keeping It Wild Reef)",
+      "places": ["Texas Gulf waters"],
+      "regions": ["gulf_coast"],
+      "programs": ["fisheries_water"],
+      "page": 11,
+      "quote": "700 concrete pyramids make up the second largest reef site ever permitted in Texas Waters",
+      "funds": "not_money",
+      "fundsNote": "count of reef pyramids"
+    },
+    {
+      "value": 120000000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": 2014,
+      "periodTo": null,
+      "description": "Launched in 2014, TPWF's Keeping it Wild: The Campaign for Texas raised a record-breaking $120 million, more than doubling TPWF's funds raised in its prior 23 years.",
+      "project": "Keeping it Wild: The Campaign for Texas",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["land_habitat", "wildlife", "fisheries_water", "state_parks", "game_wardens"],
+      "page": 11,
+      "quote": "Launched in 2014, the campaign raised a record-breaking $120 million, more than doubling TPWF’s funds raised in the prior 23 years.",
+      "funds": "tpwf",
+      "fundsNote": "Raised by TPWF's Keeping it Wild campaign"
+    },
+    {
+      "value": 5000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Palo Pinto Mountains State Park, the newest state park in Texas, made possible by TPWF matching a legislative appropriation with private funds, sits on almost 5,000 acres 75 miles west of Fort Worth.",
+      "project": "Palo Pinto Mountains State Park",
+      "places": ["Palo Pinto Mountains State Park", "Fort Worth"],
+      "regions": ["prairies_lakes"],
+      "programs": ["state_parks"],
+      "page": 12,
+      "quote": "Located 75 miles west of Fort Worth and sitting on almost 5,000 acres, say hello to the newest state park in Texas",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 427,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2022,
+      "periodTo": 2022,
+      "description": "In 2022 TPWF acquired a 427-acre property along the Trinity River in East Texas, conserving bottomland hardwood habitat.",
+      "project": null,
+      "places": ["Trinity River", "East Texas"],
+      "regions": ["pineywoods"],
+      "programs": ["land_habitat"],
+      "page": 18,
+      "quote": "Acquiring a critical 427-acre property along the Trinity River in East Texas, conserving high-quality bottomland hardwood habitat.",
+      "funds": "not_money",
+      "fundsNote": "acres"
+    },
+    {
+      "value": 12800,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2022,
+      "periodTo": 2022,
+      "description": "In 2022, TPWF and partners permanently protected over 12,800 acres of diverse habitat across Texas.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["land_habitat"],
+      "page": 18,
+      "quote": "All told in 2022, TPWF and partners have permanently protected over 12,800 acres of diverse habitat across the state.",
+      "funds": "not_money",
+      "fundsNote": "acres protected"
+    },
+    {
+      "value": 3000000,
+      "unit": "USD",
+      "kind": "invested",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 2017,
+      "periodTo": 2022,
+      "description": "Since 2017, TPWF has invested more than $3 million in specialty equipment for Texas Game Wardens, from night vision to swift-water rescue boats, through Gear Up for Game Wardens.",
+      "project": "Gear Up for Game Wardens",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["game_wardens"],
+      "page": 19,
+      "quote": "Since 2017, TPWF has invested more than $3 million in specialty equipment, ranging from night vision to swift-water rescue boats, through the Gear Up for Game Wardens program.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF invested in game warden gear"
+    },
+    {
+      "value": 91,
+      "unit": "percent",
+      "kind": "spent",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2022,
+      "periodTo": 2022,
+      "description": "In 2022, 91% of TPWF's expenses went to programs.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": [],
+      "page": 21,
+      "quote": "2022 EXPENSES Program 91%",
+      "funds": "tpwf",
+      "fundsNote": "Share of TPWF's 2022 expenses"
+    },
+    {
+      "value": 7,
+      "unit": "percent",
+      "kind": "spent",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2022,
+      "periodTo": 2022,
+      "description": "In 2022, 7% of TPWF's expenses went to management and general.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["operations"],
+      "page": 21,
+      "quote": "2022 EXPENSES Management and General 7%",
+      "funds": "tpwf",
+      "fundsNote": "Share of TPWF's 2022 expenses"
+    },
+    {
+      "value": 2,
+      "unit": "percent",
+      "kind": "spent",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2022,
+      "periodTo": 2022,
+      "description": "In 2022, 2% of TPWF's expenses went to development (fundraising).",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["operations"],
+      "page": 21,
+      "quote": "2022 EXPENSES Development 2%",
+      "funds": "tpwf",
+      "fundsNote": "Share of TPWF's 2022 expenses"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "summary": "Cover: 'Stories From Around the Campfire', TPWF 2022 Annual Report.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 2,
+      "summary": "TPWF mission and vision, noting more than $235 million raised and invested since 1991.",
+      "regions": ["statewide"],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 3,
+      "summary": "Introduction to the campfire-stories theme, honoring retiring TPWD Executive Director Carter Smith.",
+      "regions": ["statewide"],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 4,
+      "summary": "Photo page with no text.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 5,
+      "summary": "Letter from Chairman Michael S. Greene and Executive Director Anne Brown saying farewell to Carter Smith and thanking donors.",
+      "regions": ["statewide"],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 6,
+      "summary": "Story of the Texas Game Warden Training Center in Hamilton: PAL's 200-acre land gift, Bill Clements' $2 million gift, the $11 million Phase I and 411 graduates.",
+      "regions": ["prairies_lakes"],
+      "programs": ["game_wardens"],
+      "places": ["Hamilton County", "Hamilton", "Austin"],
+      "projects": ["Texas Game Warden Training Center"]
+    },
+    {
+      "page": 7,
+      "summary": "Game warden K-9 team, started in 2013, and the Gear Up for Game Wardens program, which has raised over $3 million since 2017.",
+      "regions": ["statewide"],
+      "programs": ["game_wardens"],
+      "places": [],
+      "projects": ["Gear Up for Game Wardens", "Game Warden K-9 Team"]
+    },
+    {
+      "page": 8,
+      "summary": "The 2010 acquisition of the 18,000-acre Devils River South Unit, which doubled Devils River State Natural Area to over 37,000 acres.",
+      "regions": ["big_bend_country"],
+      "programs": ["land_habitat"],
+      "places": ["Devils River State Natural Area", "Devils River South Unit", "Del Norte Unit"],
+      "projects": ["Devils River Expansion"]
+    },
+    {
+      "page": 9,
+      "summary": "Quotes from Carter Smith and Reed Morian on the donor-backed Devils River acquisition.",
+      "regions": ["big_bend_country"],
+      "programs": ["land_habitat"],
+      "places": ["Devils River State Natural Area"],
+      "projects": ["Devils River Expansion"]
+    },
+    {
+      "page": 10,
+      "summary": "The Keeping it Wild campaign led by Carter Smith and Anne Brown, including Powderhorn Ranch (17,351 acres) and XO Ranch WMA (5,500 acres) in Palo Pinto County.",
+      "regions": ["gulf_coast", "prairies_lakes"],
+      "programs": ["land_habitat"],
+      "places": ["Powderhorn Ranch", "XO Ranch", "Palo Pinto County", "Cross Timbers"],
+      "projects": ["Keeping it Wild: The Campaign for Texas"]
+    },
+    {
+      "page": 11,
+      "summary": "Keeping it Wild projects: West Texas pronghorn restoration (+66%) and the 700-pyramid Keeping It Wild artificial reef; the campaign raised a record $120 million.",
+      "regions": ["big_bend_country", "panhandle_plains", "gulf_coast"],
+      "programs": ["wildlife", "fisheries_water"],
+      "places": ["West Texas"],
+      "projects": [
+        "Keeping it Wild: The Campaign for Texas",
+        "Pronghorn Restoration",
+        "Artificial Reef Project"
+      ]
+    },
+    {
+      "page": 12,
+      "summary": "Keeping it Wild projects in state parks: the Cañoncita Ranch conference center at Palo Duro Canyon State Park and the new Palo Pinto Mountains State Park (almost 5,000 acres).",
+      "regions": ["panhandle_plains", "prairies_lakes"],
+      "programs": ["state_parks"],
+      "places": [
+        "Cañoncita Ranch",
+        "Palo Duro Canyon State Park",
+        "Palo Pinto Mountains State Park",
+        "Fort Worth"
+      ],
+      "projects": [
+        "Keeping it Wild: The Campaign for Texas",
+        "Cañoncita Ranch",
+        "Palo Pinto Mountains State Park"
+      ]
+    },
+    {
+      "page": 13,
+      "summary": "Game Warden Training Center Phase II: new cadet dormitories and renovated leadership quarters, kitchen and dining hall.",
+      "regions": ["prairies_lakes"],
+      "programs": ["game_wardens"],
+      "places": ["Hamilton"],
+      "projects": ["Texas Game Warden Training Center, Phase II"]
+    },
+    {
+      "page": 14,
+      "summary": "Carter Smith's parting words reflecting on his 15 years at TPWD and the projects TPWF made possible.",
+      "regions": ["statewide"],
+      "programs": ["land_habitat", "wildlife", "fisheries_water", "state_parks", "game_wardens"],
+      "places": ["Powderhorn Ranch", "Palo Pinto Mountains", "Cañoncita", "Devils River"],
+      "projects": [
+        "Game Warden Training Center",
+        "Texas Freshwater Fisheries Center",
+        "ShareLunker"
+      ]
+    },
+    {
+      "page": 15,
+      "summary": "End of Carter Smith's parting words (Hurricane Harvey, Bastrop fires, State Park Centennial) and tributes from Dan Friedkin, Lee Bass and Mike Greene.",
+      "regions": ["statewide"],
+      "programs": ["state_parks"],
+      "places": ["Bastrop"],
+      "projects": ["State Park Centennial"]
+    },
+    {
+      "page": 16,
+      "summary": "2022 Impact: list of the parks, WMAs and programs TPWF supported in 2022 (part 1).",
+      "regions": ["statewide"],
+      "programs": [
+        "state_parks",
+        "wildlife",
+        "fisheries_water",
+        "land_habitat",
+        "game_wardens",
+        "outdoor_education"
+      ],
+      "places": [
+        "Bastrop State Park",
+        "Bentsen-Rio Grande Valley State Park",
+        "Big Lake Bottom WMA",
+        "Black Gap WMA",
+        "Brazos Bend State Park",
+        "Enchanted Rock State Natural Area",
+        "Falcon State Park",
+        "Franklin Mountains State Park",
+        "Fulton Fishing Pier",
+        "Goose Island State Park",
+        "Guadalupe River State Park",
+        "Honey Creek State Natural Area",
+        "Lake Corpus Christi State Park",
+        "Mason Mountain WMA",
+        "Mesquite Point Public Boat Ramp",
+        "Mustang Island State Park"
+      ],
+      "projects": [
+        "100 Years of Texas State Parks",
+        "Gear Up for Game Wardens",
+        "Game Warden Training Center",
+        "Great Texas Birding Classic",
+        "Grassland Restoration Incentive Program",
+        "Buffer Lands Incentive Program",
+        "Neighborhood Fishin' Program",
+        "Mentored Hunting and Fishing",
+        "Gulf Coast Land Conservation",
+        "Lone Star Land Steward Awards"
+      ]
+    },
+    {
+      "page": 17,
+      "summary": "2022 Impact: list of the parks, WMAs and programs TPWF supported in 2022 (part 2).",
+      "regions": ["statewide"],
+      "programs": [
+        "state_parks",
+        "wildlife",
+        "fisheries_water",
+        "land_habitat",
+        "game_wardens",
+        "outdoor_education"
+      ],
+      "places": [
+        "Palo Duro Canyon State Park",
+        "Palo Pinto Mountains State Park",
+        "Parrie Haynes Ranch",
+        "Pecos River",
+        "Powderhorn WMA",
+        "Richland Creek WMA",
+        "Roger R. Fawcett WMA",
+        "Sea Center Texas",
+        "Sea Rim State Park",
+        "Sheldon Lake State Park",
+        "Robbie Davis Ranch",
+        "Wanda Young Ranch",
+        "Tyler Nature Center"
+      ],
+      "projects": [
+        "Operation Wild Web",
+        "Oyster Reef Restoration",
+        "Pronghorn Restoration",
+        "Quail Conservation License Plate",
+        "Stewards of the Wild",
+        "Toyota ShareLunker Program",
+        "We Will Not Be Tamed",
+        "West Texas Black Bear Research and Outreach Program"
+      ]
+    },
+    {
+      "page": 18,
+      "summary": "2022 highlights: West Texas black bear research with Borderlands Research Institute, and a 427-acre Trinity River acquisition; over 12,800 acres protected in 2022.",
+      "regions": ["big_bend_country", "pineywoods", "statewide"],
+      "programs": ["wildlife", "land_habitat"],
+      "places": ["Trans-Pecos", "Sul Ross State University", "Trinity River", "East Texas"],
+      "projects": ["West Texas Black Bear Research and Outreach Program"]
+    },
+    {
+      "page": 19,
+      "summary": "2022 highlights: more than $3 million invested in game warden gear through Gear Up since 2017, and the Stewards of the Wild program for Texans aged 21 to 45.",
+      "regions": ["statewide"],
+      "programs": ["game_wardens", "outdoor_education"],
+      "places": [],
+      "projects": ["Gear Up for Game Wardens", "Stewards of the Wild"]
+    },
+    {
+      "page": 20,
+      "summary": "Unaudited Condensed Statement of Financial Position for 2022 and 2021.",
+      "regions": [],
+      "programs": ["operations"],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 21,
+      "summary": "Unaudited Condensed Statement of Activities for 2022 ($13.2M contributions, $8.7M expenses, net assets down $1.12M) and an expense pie chart (91% program).",
+      "regions": [],
+      "programs": ["operations"],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 22,
+      "summary": "Donor thank-you list: individuals and foundations (A–C).",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 23,
+      "summary": "Donor thank-you list: individuals and foundations (C–L).",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 24,
+      "summary": "Donor thank-you list: individuals and foundations (L–Z).",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 25,
+      "summary": "Donor thank-you list: organizations, corporations and Stewards of the Wild chapters.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 26,
+      "summary": "TPWF Board of Trustees, honorary and ex officio trustees, and staff leadership as of December 31, 2022.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 27,
+      "summary": "Photo page with no text.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 28,
+      "summary": "Back cover: invitation to include TPWF in estate plans, plus contact details.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    }
+  ]
+}

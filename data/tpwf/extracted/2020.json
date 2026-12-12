@@ -1,0 +1,917 @@
+{
+  "reportYear": 2020,
+  "statement": {
+    "title": "Condensed Statement of Activities and Changes in Net Assets; Condensed Statement of Financial Position",
+    "page": 11,
+    "unaudited": true,
+    "columns": [
+      {
+        "fiscalYear": 2020,
+        "lines": [
+          {
+            "kind": "contribution_item",
+            "label": "Individuals",
+            "amount": 4922773,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Foundations",
+            "amount": 1544602,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Corporations",
+            "amount": 1509366,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Government & Other Organizations",
+            "amount": 411414,
+            "program": null
+          },
+          {
+            "kind": "contributions_total",
+            "label": "Total Contributions",
+            "amount": 8388155,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Special Event (net of DBC)",
+            "amount": 242859,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Investment Income (Loss)",
+            "amount": 3077578,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Other Income (Loss)",
+            "amount": 269045,
+            "program": null
+          },
+          {
+            "kind": "revenue_total",
+            "label": "Total Revenues and Additions to Net Assets",
+            "amount": 11977637,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Conserve",
+            "amount": 1929246,
+            "program": "land_habitat"
+          },
+          {
+            "kind": "program_item",
+            "label": "Engage",
+            "amount": 1685056,
+            "program": "outdoor_education"
+          },
+          {
+            "kind": "program_item",
+            "label": "Lead",
+            "amount": 1015500,
+            "program": "game_wardens"
+          },
+          {
+            "kind": "program_item",
+            "label": "Steward",
+            "amount": 544018,
+            "program": "state_parks"
+          },
+          {
+            "kind": "program_total",
+            "label": "Total Program",
+            "amount": 5173820,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Development",
+            "amount": 157011,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Management & General",
+            "amount": 560613,
+            "program": null
+          },
+          {
+            "kind": "support_total",
+            "label": "Total Support Services",
+            "amount": 717623,
+            "program": null
+          },
+          {
+            "kind": "expense_total",
+            "label": "Total Expenses and Deductions to Net Assets",
+            "amount": 5891443,
+            "program": null
+          },
+          {
+            "kind": "net_change",
+            "label": "Net Increase in Net Assets",
+            "amount": 6086194,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 58157005,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 1240450,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 10470829,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 320756,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 73932,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "Total Assets",
+            "amount": 70262972,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 1434414,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 320756,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "Total Liabilities",
+            "amount": 1755170,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Without Donor Restrictions",
+            "amount": 27442303,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "With Donor Restrictions",
+            "amount": 41065499,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "Total Net Assets",
+            "amount": 68507802,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Total Liabilities and Net Assets",
+            "amount": 70262972,
+            "program": null
+          }
+        ]
+      },
+      {
+        "fiscalYear": 2019,
+        "lines": [
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 50390652,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 2500840,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 10549584,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 429407,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 164562,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "Total Assets",
+            "amount": 64035045,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 1184033,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 429407,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "Total Liabilities",
+            "amount": 1613440,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Without Donor Restrictions",
+            "amount": 25331022,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "With Donor Restrictions",
+            "amount": 37090583,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "Total Net Assets",
+            "amount": 62421605,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Total Liabilities and Net Assets",
+            "amount": 64035045,
+            "program": null
+          }
+        ]
+      }
+    ]
+  },
+  "figures": [
+    {
+      "value": 9000000,
+      "unit": "USD",
+      "kind": "goal",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWF is leading a $9 million fundraising campaign (goal) to create the new Palo Pinto Mountains State Park west of Fort Worth; over half the funds had been secured as of 2020.",
+      "project": "Palo Pinto Mountains State Park",
+      "places": [
+        "Palo Pinto Mountains State Park",
+        "Palo Pinto",
+        "Fort Worth"
+      ],
+      "regions": [
+        "prairies_lakes"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 4,
+      "quote": "TPWF is leading the 9 million fundraising effort to make the new 4,900-acre state park a reality.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF-led fundraising campaign goal (donor gifts to TPWF); over half secured"
+    },
+    {
+      "value": 4900,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "The new Palo Pinto Mountains State Park, which TPWF is funding, covers 4,900 acres.",
+      "project": "Palo Pinto Mountains State Park",
+      "places": [
+        "Palo Pinto Mountains State Park"
+      ],
+      "regions": [
+        "prairies_lakes"
+      ],
+      "programs": [
+        "state_parks",
+        "land_habitat"
+      ],
+      "page": 4,
+      "quote": "TPWF is leading the 9 million fundraising effort to make the new 4,900-acre state park a reality.",
+      "funds": "not_money",
+      "fundsNote": "Acres of park"
+    },
+    {
+      "value": 1000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2020,
+      "periodTo": 2020,
+      "description": "In 2020 TPWF provided matching funds, with donor support, to acquire nearly 1,000 acres of barrier habitat on Matagorda Peninsula for TPWD's Matagorda Peninsula Coastal Management Area.",
+      "project": "Matagorda Peninsula Coastal Management Area",
+      "places": [
+        "Matagorda Peninsula",
+        "Matagorda Peninsula Coastal Management Area",
+        "Matagorda Bay"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat"
+      ],
+      "page": 5,
+      "quote": "With support from generous donors, TPWF provided the matching funds needed to acquire nearly 1,000 acres of pristine barrier habitat on Matagorda Peninsula.",
+      "funds": "not_money",
+      "fundsNote": "Acres acquired"
+    },
+    {
+      "value": 6500,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 2016,
+      "periodTo": 2020,
+      "description": "Over 6,500 acres in the Matagorda Bay system have been conserved since 2016 through TPWF-connected partnerships.",
+      "project": "Matagorda Bay conservation",
+      "places": [
+        "Matagorda Bay"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat"
+      ],
+      "page": 5,
+      "quote": "All told, over 6,500 acres in the Matagorda Bay system have been conserved since 2016—and along with it, the infinite tiny links that make up the vast chain of Texas’ coastal ecosystem.",
+      "funds": "not_money",
+      "fundsNote": "Acres conserved"
+    },
+    {
+      "value": 20000000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": 2008,
+      "periodTo": 2020,
+      "description": "TPWF raised $20 million from 2008 to its completion in 2020 to build the Game Warden Training Center in Hamilton County.",
+      "project": "Game Warden Training Center",
+      "places": [
+        "Hamilton County"
+      ],
+      "regions": [
+        "prairies_lakes"
+      ],
+      "programs": [
+        "game_wardens"
+      ],
+      "page": 6,
+      "quote": "Since the launch of the first phase of the campus in 2008 through its recent completion, TPWF has brought together numerous game warden supporters and raised 20 million to make the training center a reality.",
+      "funds": "tpwf",
+      "fundsNote": "Money TPWF raised from supporters for the training center"
+    },
+    {
+      "value": 125,
+      "unit": "years",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": 2020,
+      "description": "In 2020 Texas Game Wardens marked 125 years of service.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "game_wardens"
+      ],
+      "page": 6,
+      "quote": "In 2020, Texas Game Wardens marked 125 years of watching over the lands, waters, wildlife, and people of our state.",
+      "funds": "not_money",
+      "fundsNote": "Years of service"
+    },
+    {
+      "value": 300000,
+      "unit": "gallons",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "The Texas Freshwater Fisheries Center in Athens has over 300,000 gallons of indoor and outdoor aquariums.",
+      "project": "Texas Freshwater Fisheries Center",
+      "places": [
+        "Athens",
+        "Texas Freshwater Fisheries Center"
+      ],
+      "regions": [
+        "pineywoods"
+      ],
+      "programs": [
+        "fisheries_water",
+        "outdoor_education"
+      ],
+      "page": 7,
+      "quote": "From fish hatcheries to recreational fishing ponds, over 300,000 gallons of indoor and outdoor aquariums, and exhibits featuring fish, alligators, and other native species, TFFC showcases the diverse inland waterways that connect all living creatures.",
+      "funds": "not_money",
+      "fundsNote": "Gallons of aquarium capacity"
+    },
+    {
+      "value": 3000000,
+      "unit": "fish",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "The Texas Freshwater Fisheries Center hatchery produces 3 to 4 million Florida largemouth bass annually for stocking in Texas lakes.",
+      "project": "Texas Freshwater Fisheries Center",
+      "places": [
+        "Athens",
+        "Texas Freshwater Fisheries Center"
+      ],
+      "regions": [
+        "pineywoods"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 7,
+      "quote": "In addition to producing 3 to 4 million Florida largemouth bass annually for stocking in Texas lakes, the facility is home to the renowned Toyota ShareLunker program.",
+      "funds": "not_money",
+      "fundsNote": "Fish produced"
+    },
+    {
+      "value": 106,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "The Texas Freshwater Fisheries Center, TPWF's first major public-private partnership with TPWD, occupies a 106-acre site in Athens.",
+      "project": "Texas Freshwater Fisheries Center",
+      "places": [
+        "Athens",
+        "Texas Freshwater Fisheries Center"
+      ],
+      "regions": [
+        "pineywoods"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 7,
+      "quote": "The 106-acre site came to life through the generosity of many, including Ed Cox, Jr., who served on the Texas Parks and Wildlife Commission and was chairman of TPWF’s board of trustees.",
+      "funds": "not_money",
+      "fundsNote": "Acres of site"
+    },
+    {
+      "value": 3000000,
+      "unit": "USD",
+      "kind": "goal",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWF is raising $3 million (goal) to update the aquariums and exhibits at the Texas Freshwater Fisheries Center in Athens.",
+      "project": "Texas Freshwater Fisheries Center",
+      "places": [
+        "Athens",
+        "Texas Freshwater Fisheries Center"
+      ],
+      "regions": [
+        "pineywoods"
+      ],
+      "programs": [
+        "fisheries_water",
+        "outdoor_education"
+      ],
+      "page": 7,
+      "quote": "After nearly a quarter-century, TFFC’s aquariums and exhibits are due for an update, and TPWF is raising 3 million for the needed improvements.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF fundraising goal from donors for TFFC updates"
+    },
+    {
+      "value": 7,
+      "unit": "years",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 2013,
+      "periodTo": 2020,
+      "description": "Stewards of the Wild, TPWF's young professionals group, has built connections around the outdoors for more than seven years.",
+      "project": "Stewards of the Wild",
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "outdoor_education"
+      ],
+      "page": 9,
+      "quote": "While 2020 saw many Texans spending time in nature to maintain connections with loved ones, Stewards of the Wild has built connections around a shared passion for the outdoors for more than seven years.",
+      "funds": "not_money",
+      "fundsNote": "Years of program"
+    },
+    {
+      "value": 10,
+      "unit": "chapters",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": 2020,
+      "description": "Stewards of the Wild educates young professionals about conservation and provides mentored hunting and fishing through ten chapters across Texas.",
+      "project": "Stewards of the Wild",
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "outdoor_education"
+      ],
+      "page": 9,
+      "quote": "Today, Stewards of the Wild is a successful program, educating young professionals about conservation and providing mentored hunting and fishing opportunities through ten chapters across the state.",
+      "funds": "not_money",
+      "fundsNote": "Number of chapters"
+    },
+    {
+      "value": 88,
+      "unit": "percent",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2020,
+      "periodTo": 2020,
+      "description": "Programs accounted for 88% of TPWF's 2020 expenses.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 11,
+      "quote": "2020 EXPENSES Program 88%",
+      "funds": "not_money",
+      "fundsNote": "Percentage share of TPWF expenses, not an amount"
+    },
+    {
+      "value": 2,
+      "unit": "percent",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2020,
+      "periodTo": 2020,
+      "description": "Development (fundraising) accounted for 2% of TPWF's 2020 expenses.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 11,
+      "quote": "2020 EXPENSES Development 2%",
+      "funds": "not_money",
+      "fundsNote": "Percentage share of TPWF expenses, not an amount"
+    },
+    {
+      "value": 10,
+      "unit": "percent",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2020,
+      "periodTo": 2020,
+      "description": "Management and general accounted for 10% of TPWF's 2020 expenses.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 11,
+      "quote": "2020 EXPENSES Management and General 10%",
+      "funds": "not_money",
+      "fundsNote": "Percentage share of TPWF expenses, not an amount"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "summary": "Cover of the TPWF 2020 Annual Report.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 2,
+      "summary": "Introduction on the theme of connection and TPWF's mission since 1991, with photos of Powderhorn Ranch and Mason Mountain WMA.",
+      "regions": [
+        "statewide",
+        "gulf_coast",
+        "hill_country"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "places": [
+        "Powderhorn Ranch",
+        "Mason Mountain Wildlife Management Area"
+      ],
+      "projects": []
+    },
+    {
+      "page": 3,
+      "summary": "Letter from Chairman Michael S. Greene and Executive Director Susan Houston about connection in 2020.",
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "places": [
+        "Palo Pinto Mountains State Park",
+        "Matagorda Bay",
+        "Davis Mountains State Park"
+      ],
+      "projects": []
+    },
+    {
+      "page": 4,
+      "summary": "TPWF leads the $9 million campaign to create the 4,900-acre Palo Pinto Mountains State Park west of Fort Worth.",
+      "regions": [
+        "prairies_lakes"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "places": [
+        "Palo Pinto Mountains State Park",
+        "Fort Worth",
+        "Saginaw"
+      ],
+      "projects": [
+        "Palo Pinto Mountains State Park"
+      ]
+    },
+    {
+      "page": 5,
+      "summary": "TPWF provided matching funds to acquire nearly 1,000 acres on Matagorda Peninsula; over 6,500 acres conserved in the Matagorda Bay system since 2016.",
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat"
+      ],
+      "places": [
+        "Matagorda Peninsula",
+        "Matagorda Bay",
+        "Matagorda Peninsula Coastal Management Area"
+      ],
+      "projects": [
+        "Matagorda Peninsula Coastal Management Area"
+      ]
+    },
+    {
+      "page": 6,
+      "summary": "Completion of the Game Warden Training Center in Hamilton County, for which TPWF raised $20 million since 2008.",
+      "regions": [
+        "prairies_lakes"
+      ],
+      "programs": [
+        "game_wardens"
+      ],
+      "places": [
+        "Hamilton County"
+      ],
+      "projects": [
+        "Game Warden Training Center"
+      ]
+    },
+    {
+      "page": 7,
+      "summary": "The Texas Freshwater Fisheries Center in Athens, its bass hatchery and ShareLunker program, and TPWF's $3 million effort to update its aquariums.",
+      "regions": [
+        "pineywoods"
+      ],
+      "programs": [
+        "fisheries_water",
+        "outdoor_education"
+      ],
+      "places": [
+        "Athens",
+        "Texas Freshwater Fisheries Center"
+      ],
+      "projects": [
+        "Texas Freshwater Fisheries Center",
+        "Toyota ShareLunker Program"
+      ]
+    },
+    {
+      "page": 8,
+      "summary": "Full-page photo of Enchanted Rock State Natural Area.",
+      "regions": [
+        "hill_country"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "places": [
+        "Enchanted Rock State Natural Area"
+      ],
+      "projects": []
+    },
+    {
+      "page": 9,
+      "summary": "Stewards of the Wild, TPWF's young professionals group founded in 2013, now with ten chapters statewide.",
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "outdoor_education"
+      ],
+      "places": [
+        "Powderhorn Ranch",
+        "Palo Duro Canyon"
+      ],
+      "projects": [
+        "Stewards of the Wild"
+      ]
+    },
+    {
+      "page": 10,
+      "summary": "Our Impact: list of 2020 projects and places TPWF supported across every region of Texas.",
+      "regions": [
+        "big_bend_country",
+        "gulf_coast",
+        "hill_country",
+        "panhandle_plains",
+        "pineywoods",
+        "prairies_lakes",
+        "south_texas_plains",
+        "statewide"
+      ],
+      "programs": [
+        "land_habitat",
+        "wildlife",
+        "fisheries_water",
+        "state_parks",
+        "game_wardens",
+        "outdoor_education"
+      ],
+      "places": [
+        "Bentsen-Rio Grande Valley State Park",
+        "Big Bend Ranch State Park",
+        "Brazos Bend State Park",
+        "Choke Canyon State Park",
+        "Copper Breaks State Park",
+        "Devil's Sinkhole State Natural Area",
+        "Estero Llano Grande State Park",
+        "Goose Island State Park",
+        "Government Canyon State Natural Area",
+        "Lake Corpus Christi State Park",
+        "Mason Mountain Wildlife Management Area",
+        "Matagorda Peninsula Coastal Management Area",
+        "McKinney Falls State Park",
+        "Monahans Sandhills State Park",
+        "Palo Duro Canyon State Park",
+        "Palo Pinto Mountains State Park",
+        "Powderhorn Ranch",
+        "Roger R. Fawcett Wildlife Management Area",
+        "San Angelo State Park",
+        "Sea Center Texas",
+        "Sea Rim State Park",
+        "Sheldon Lake State Park",
+        "Pecos River",
+        "Fulton Fishing Pier"
+      ],
+      "projects": [
+        "Conservation Internships and Scholarships",
+        "Conserving Texas Rivers",
+        "Desert Bighorn Sheep",
+        "Edwin L. Cox, Jr., Texas Freshwater Fisheries Center",
+        "Fulton Fishing Pier Reconstruction",
+        "Game Warden Training Center",
+        "Gear Up for Game Wardens",
+        "Grassland Restoration Incentive Program",
+        "Great Texas Birding Classic",
+        "Junior Ranger Program",
+        "Lone Star Land Steward Awards",
+        "Mitigation Endowment Management",
+        "Pecos River Watershed Grassland Restoration",
+        "Pronghorn Restoration",
+        "Quail Conservation License Plate",
+        "Stewards of the Wild",
+        "Texas Outdoor Family",
+        "Texas State Parks Centennial",
+        "Toyota Bassmaster Texas Fest",
+        "Toyota ShareLunker Program",
+        "TPWF's Robbie Davis Ranch",
+        "TPWF's Wanda Young Ranch",
+        "We Will Not Be Tamed"
+      ]
+    },
+    {
+      "page": 11,
+      "summary": "Unaudited 2020 condensed financial statements: $11,977,637 revenues, $5,891,443 expenses, net assets of $68,507,802, and 88% of expenses on programs.",
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 12,
+      "summary": "Donor list of individuals and foundations (part 1).",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 13,
+      "summary": "Donor list of individuals, foundations, organizations and corporations (part 2).",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 14,
+      "summary": "Board of trustees, honorary and ex officio trustees, and staff leadership as of December 31, 2020.",
+      "regions": [],
+      "programs": [
+        "operations"
+      ],
+      "places": [
+        "Palo Pinto Mountains State Park"
+      ],
+      "projects": []
+    },
+    {
+      "page": 15,
+      "summary": "Back cover inviting estate-plan gifts, with TPWF contact information.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    }
+  ]
+}

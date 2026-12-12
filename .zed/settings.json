@@ -1,0 +1,51 @@
+// Editor = CLI: the same tools `bun run check` runs.
+//   format → `bun fmt` (stdin mode, reads bunfig.toml [fmt])
+//   lint   → ESLint LSP reading eslint.config.js (the config `bun lint` reads)
+//   types  → TypeScript 7 native LSP (`bun check` checks like TS 7), pinned to the repo's version.
+//            Needs the "TypeScript Language Server" (tsgo) extension: zed-extensions/tsgo.
+{
+  "format_on_save": "on",
+  "formatter": {
+    "external": { "command": "bun", "arguments": ["fmt", "--stdin-filepath", "{buffer_path}"] }
+  },
+  "languages": {
+    "TypeScript": {
+      "language_servers": [
+        "typescript-ls",
+        "eslint",
+        "!biome",
+        "!vtsls",
+        "!typescript-language-server",
+        "..."
+      ],
+      "code_actions_on_format": { "source.fixAll.eslint": true }
+    },
+    "TSX": {
+      "language_servers": [
+        "typescript-ls",
+        "eslint",
+        "!biome",
+        "!vtsls",
+        "!typescript-language-server",
+        "..."
+      ],
+      "code_actions_on_format": { "source.fixAll.eslint": true }
+    },
+    "JavaScript": {
+      "language_servers": [
+        "typescript-ls",
+        "eslint",
+        "!biome",
+        "!vtsls",
+        "!typescript-language-server",
+        "..."
+      ],
+      "code_actions_on_format": { "source.fixAll.eslint": true }
+    }
+  },
+  "lsp": {
+    "typescript-ls": {
+      "settings": { "package_version": "7.0.2" }
+    }
+  }
+}

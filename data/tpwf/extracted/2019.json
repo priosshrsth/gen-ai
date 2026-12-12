@@ -1,0 +1,848 @@
+{
+  "reportYear": 2019,
+  "statement": {
+    "title": "Condensed Statement of Financial Position; Condensed Statement of Activities and Changes in Net Assets",
+    "page": 9,
+    "unaudited": true,
+    "columns": [
+      {
+        "fiscalYear": 2019,
+        "lines": [
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 50373754,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 2486734,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 10549583,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 429407,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 164562,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "Total Assets",
+            "amount": 64004040,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 1168412,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (Liabilities)",
+            "amount": 429407,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "Total Liabilities",
+            "amount": 1597819,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Without Donor Restrictions",
+            "amount": 25549654,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "With Donor Restrictions",
+            "amount": 36856567,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "Total Net Assets",
+            "amount": 62406221,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Total Liabilities And Net Assets",
+            "amount": 64004040,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Individuals",
+            "amount": 1224628,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Foundations",
+            "amount": 911960,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Corporations",
+            "amount": 3520031,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Government & Other Organizations",
+            "amount": 803879,
+            "program": null
+          },
+          {
+            "kind": "contributions_total",
+            "label": "Total Contributions",
+            "amount": 6460498,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Special Event (net of DBC)",
+            "amount": 1400626,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Investment Income (Loss)",
+            "amount": 6175897,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Other Income (Loss)",
+            "amount": 255582,
+            "program": null
+          },
+          {
+            "kind": "revenue_total",
+            "label": "Total Revenues and Additions to Net Assets",
+            "amount": 14292603,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Conserve",
+            "amount": 2559576,
+            "program": "wildlife"
+          },
+          {
+            "kind": "program_item",
+            "label": "Engage",
+            "amount": 4459587,
+            "program": "state_parks"
+          },
+          {
+            "kind": "program_item",
+            "label": "Lead",
+            "amount": 2396394,
+            "program": "game_wardens"
+          },
+          {
+            "kind": "program_item",
+            "label": "Steward",
+            "amount": 756807,
+            "program": "land_habitat"
+          },
+          {
+            "kind": "program_total",
+            "label": "Total Program",
+            "amount": 10172364,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Development",
+            "amount": 124171,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Management and General",
+            "amount": 589332,
+            "program": null
+          },
+          {
+            "kind": "support_total",
+            "label": "Total Support Services",
+            "amount": 713503,
+            "program": null
+          },
+          {
+            "kind": "expense_total",
+            "label": "Total Expenses and Deductions to Net Assets",
+            "amount": 10885867,
+            "program": null
+          },
+          {
+            "kind": "net_change",
+            "label": "Net Increase in Net Assets",
+            "amount": 3406736,
+            "program": null
+          }
+        ]
+      },
+      {
+        "fiscalYear": 2018,
+        "lines": [
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 44685202,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 3698153,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 11482836,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 360854,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 272567,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "Total Assets",
+            "amount": 60499612,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 1139276,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (Liabilities)",
+            "amount": 360854,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "Total Liabilities",
+            "amount": 1500130,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Without Donor Restrictions",
+            "amount": 24691302,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "With Donor Restrictions",
+            "amount": 34308180,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "Total Net Assets",
+            "amount": 58999482,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Total Liabilities And Net Assets",
+            "amount": 60499612,
+            "program": null
+          }
+        ]
+      }
+    ]
+  },
+  "figures": [
+    {
+      "value": 1400000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2017,
+      "periodTo": 2019,
+      "description": "TPWF raised $1.4 million to repair TPWD coastal fisheries research facilities and equipment damaged by Hurricane Harvey in Rockport, Dickinson, Corpus Christi and Palacios.",
+      "project": "Hurricane Harvey coastal fisheries facility repairs",
+      "places": [
+        "Rockport",
+        "Dickinson",
+        "Corpus Christi",
+        "Palacios",
+        "Gulf of Mexico"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "fisheries_water"
+      ],
+      "page": 4,
+      "quote": "Thanks to TPWF’s generous donors and a $1.4 million fundraising effort, Rockport facilities were up and running within months, and repairs to facilities in Dickinson were completed in 2018, with repairs in Corpus Christi and Palacios completed in 2019.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF's fundraising effort from its donors"
+    },
+    {
+      "value": 1000000,
+      "unit": "USD",
+      "kind": "granted",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2019,
+      "periodTo": 2019,
+      "description": "In early 2019 Apache Corporation presented a $1 million check to TPWF for repairs to Balmorhea State Park's historic spring-fed swimming pool.",
+      "project": "Balmorhea State Park pool repair",
+      "places": [
+        "Balmorhea State Park"
+      ],
+      "regions": [
+        "big_bend_country"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 5,
+      "quote": "In early 2019, Apache Corporation presented a $1 million check for pool repairs, culminating a $2 million fundraising effort led by TPWF.",
+      "funds": "tpwf",
+      "fundsNote": "Apache Corporation's gift presented to TPWF for pool repairs"
+    },
+    {
+      "value": 2000000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": 2019,
+      "description": "TPWF led a $2 million fundraising effort to repair the swimming pool at Balmorhea State Park.",
+      "project": "Balmorhea State Park pool repair",
+      "places": [
+        "Balmorhea State Park"
+      ],
+      "regions": [
+        "big_bend_country"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 5,
+      "quote": "In early 2019, Apache Corporation presented a $1 million check for pool repairs, culminating a $2 million fundraising effort led by TPWF.",
+      "funds": "tpwf",
+      "fundsNote": "Fundraising effort led by TPWF (includes Apache's $1M)"
+    },
+    {
+      "value": 1000000,
+      "unit": "USD",
+      "kind": "pledged",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2019,
+      "periodTo": 2019,
+      "description": "Apache Corporation pledged an additional $1 million to establish an endowment benefiting Balmorhea State Park in perpetuity.",
+      "project": "Balmorhea State Park endowment",
+      "places": [
+        "Balmorhea State Park"
+      ],
+      "regions": [
+        "big_bend_country"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 5,
+      "quote": "To ensure the longevity of this special place, Apache pledged an additional $1 million to establish an endowment to benefit the park in perpetuity.",
+      "funds": "tpwf",
+      "fundsNote": "Apache pledge to establish an endowment; pledged, not yet received, via TPWF effort"
+    },
+    {
+      "value": 9000000,
+      "unit": "USD",
+      "kind": "goal",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWF launched a $9 million fundraising effort to open Palo Pinto Mountains State Park, the first new state park in North Texas in 20 years.",
+      "project": "Palo Pinto Mountains State Park",
+      "places": [
+        "Palo Pinto Mountains State Park"
+      ],
+      "regions": [
+        "prairies_lakes"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 5,
+      "quote": "TPWF has launched a $9 million fundraising effort to amplify $12.5 million in state funds to open Palo Pinto Mountains State Park, which will be the first new state park in North Texas in 20 years.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF's fundraising goal (launched, not yet raised)"
+    },
+    {
+      "value": 12500000,
+      "unit": "USD",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "$12.5 million in state funds, to be amplified by TPWF's $9 million fundraising effort, will go toward opening Palo Pinto Mountains State Park.",
+      "project": "Palo Pinto Mountains State Park",
+      "places": [
+        "Palo Pinto Mountains State Park"
+      ],
+      "regions": [
+        "prairies_lakes"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 5,
+      "quote": "TPWF has launched a $9 million fundraising effort to amplify $12.5 million in state funds to open Palo Pinto Mountains State Park, which will be the first new state park in North Texas in 20 years.",
+      "funds": "others",
+      "fundsNote": "State funds, not TPWF money"
+    },
+    {
+      "value": 453,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2019,
+      "periodTo": 2019,
+      "description": "In 2019 TPWF used the Gulf Coast Conservation Loan Fund to complete the 453-acre Sartwelle property acquisition next to the Perry R. Bass Marine Fisheries Research Center in Palacios, with frontage on Matagorda Bay, Turtle Bay and Sartwelle Lake, and turned it over to TPWD.",
+      "project": "Gulf Coast Conservation Loan Fund – Sartwelle property",
+      "places": [
+        "Sartwelle Lake",
+        "Palacios",
+        "Matagorda Bay",
+        "Turtle Bay",
+        "Perry R. Bass Marine Fisheries Research Center"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat"
+      ],
+      "page": 6,
+      "quote": "This remarkable 453-acre acquisition includes frontage on Matagorda Bay, Turtle Bay and Sartwelle Lake and forever conserves sensitive coastal habitats, including prairie, tidal flats, seagrasses and oyster reefs.",
+      "funds": "not_money",
+      "fundsNote": "Acres"
+    },
+    {
+      "value": 4,
+      "unit": "states",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWF is partnering with Gulf conservation groups to pilot its Gulf Coast Conservation Loan Fund model across the four other Gulf states, supported by a USDA Conservation Innovation Grant.",
+      "project": "Gulf Coast Conservation Loan Fund",
+      "places": [
+        "Gulf of Mexico"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat"
+      ],
+      "page": 6,
+      "quote": "TPWF is partnering with The Gulf of Mexico Alliance, The Water Institute of the Gulf and The US Endowment for Forestry and Communities to pilot the concept across the four other Gulf states.",
+      "funds": "not_money",
+      "fundsNote": "Number of states"
+    },
+    {
+      "value": 16000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2018,
+      "periodTo": 2018,
+      "description": "In late 2018 TPWF donated about 16,000 acres, the majority of Powderhorn Ranch on Matagorda Bay, to TPWD as a wildlife management area.",
+      "project": "Powderhorn Ranch",
+      "places": [
+        "Powderhorn Ranch",
+        "Matagorda Bay"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat"
+      ],
+      "page": 6,
+      "quote": "In late 2018, TPWF donated the majority of Powderhorn Ranch, about 16,000 acres, to TPWD as a wildlife management area, and in 2019, the property was integrated into TPWD’s public hunting program.",
+      "funds": "not_money",
+      "fundsNote": "Acres"
+    },
+    {
+      "value": 1300,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": 2022,
+      "description": "TPWF will transfer the remaining roughly 1,300 acres of Powderhorn Ranch to TPWD by 2022 to create Powderhorn Ranch State Park.",
+      "project": "Powderhorn Ranch State Park",
+      "places": [
+        "Powderhorn Ranch",
+        "Matagorda Bay"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "state_parks",
+        "land_habitat"
+      ],
+      "page": 6,
+      "quote": "Powderhorn Ranch State Park will become a reality in the years to come as TPWF will transfer the remainder of the property, about 1,300 acres, to TPWD by 2022.",
+      "funds": "not_money",
+      "fundsNote": "Acres"
+    },
+    {
+      "value": 70000,
+      "unit": "USD",
+      "kind": "goal",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Through Gear Up for Game Wardens, TPWF is raising $70,000 for the K-9 Assistance Fund to buy new K-9s as current K-9 game wardens reach retirement age.",
+      "project": "Gear Up for Game Wardens – K-9 Assistance Fund",
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "game_wardens"
+      ],
+      "page": 7,
+      "quote": "TPWF is raising $70,000 for the K-9 Assistance Fund, which purchases new K-9s as the current K-9 game wardens reach retirement age.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF's fundraising goal for K-9 Assistance Fund (being raised)"
+    },
+    {
+      "value": 12,
+      "unit": "races",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "We Will Not Be Tamed Ambassador Debbie Richardson is a 12-time veteran of the Texas Water Safari.",
+      "project": "We Will Not be Tamed",
+      "places": [
+        "Texas Water Safari"
+      ],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "outdoor_education"
+      ],
+      "page": 8,
+      "quote": "TPWF’s We Will Not be Tamed campaign, first launched in 2018, continues to embolden Texans by sharing stories of remarkable outdoorsmen and women, including people like Debbie Richardson, who is a 12-time veteran of the legendary Texas Water Safari.",
+      "funds": "not_money",
+      "fundsNote": "Number of races"
+    },
+    {
+      "value": 93,
+      "unit": "percent",
+      "kind": "spent",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2019,
+      "periodTo": 2019,
+      "description": "93% of TPWF's 2019 expenses went to programs.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 9,
+      "quote": "2019 EXPENSES Program 93%",
+      "funds": "not_money",
+      "fundsNote": "Percentage share of TPWF expenses, not an amount"
+    },
+    {
+      "value": 2,
+      "unit": "percent",
+      "kind": "spent",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2019,
+      "periodTo": 2019,
+      "description": "2% of TPWF's 2019 expenses went to development (fundraising).",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 9,
+      "quote": "2019 EXPENSES Development 2%",
+      "funds": "not_money",
+      "fundsNote": "Percentage share of TPWF expenses, not an amount"
+    },
+    {
+      "value": 5,
+      "unit": "percent",
+      "kind": "spent",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2019,
+      "periodTo": 2019,
+      "description": "5% of TPWF's 2019 expenses went to management and general.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 9,
+      "quote": "2019 EXPENSES Management and General 5%",
+      "funds": "not_money",
+      "fundsNote": "Percentage share of TPWF expenses, not an amount"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "summary": "Cover of the Texas Parks and Wildlife Foundation 2019 Annual Report.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 2,
+      "summary": "Introduction to the 'ripple effect' theme and TPWF's mission of leveraging public funds with private philanthropy since 1991.",
+      "regions": [
+        "statewide"
+      ],
+      "programs": [],
+      "places": [],
+      "projects": [
+        "We Will Not be Tamed"
+      ]
+    },
+    {
+      "page": 3,
+      "summary": "Letter from the Executive Director and Chairman on how healthy lands sustain waters, from Pecos River grasslands to Powderhorn Ranch oyster beds.",
+      "regions": [
+        "statewide",
+        "big_bend_country",
+        "gulf_coast",
+        "hill_country"
+      ],
+      "programs": [
+        "land_habitat",
+        "fisheries_water",
+        "wildlife"
+      ],
+      "places": [
+        "Pecos River",
+        "Powderhorn Ranch",
+        "Garner State Park"
+      ],
+      "projects": []
+    },
+    {
+      "page": 4,
+      "summary": "Conserve: grassland restoration in the Pecos River watershed and a $1.4 million effort to repair Harvey-damaged coastal fisheries facilities, plus future bighorn sheep and quail work.",
+      "regions": [
+        "big_bend_country",
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat",
+        "wildlife",
+        "fisheries_water"
+      ],
+      "places": [
+        "Pecos River",
+        "Rockport",
+        "Dickinson",
+        "Corpus Christi",
+        "Palacios",
+        "Perry R. Bass Marine Hatchery",
+        "Gulf of Mexico"
+      ],
+      "projects": [
+        "Pecos River grassland restoration",
+        "Hurricane Harvey coastal fisheries facility repairs"
+      ]
+    },
+    {
+      "page": 5,
+      "summary": "Engage: Balmorhea State Park pool repair and endowment funded with Apache, state park accessibility equipment, and the $9 million Palo Pinto Mountains State Park campaign.",
+      "regions": [
+        "big_bend_country",
+        "prairies_lakes",
+        "statewide"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "places": [
+        "Balmorhea State Park",
+        "Palo Pinto Mountains State Park"
+      ],
+      "projects": [
+        "Balmorhea State Park pool repair",
+        "Balmorhea State Park endowment",
+        "State park accessibility",
+        "Palo Pinto Mountains State Park"
+      ]
+    },
+    {
+      "page": 6,
+      "summary": "Steward: the Gulf Coast Conservation Loan Fund's 453-acre Sartwelle acquisition and the Powderhorn Ranch transfer to TPWD.",
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat",
+        "state_parks"
+      ],
+      "places": [
+        "Sartwelle Lake",
+        "Palacios",
+        "Matagorda Bay",
+        "Turtle Bay",
+        "Powderhorn Ranch"
+      ],
+      "projects": [
+        "Gulf Coast Conservation Loan Fund",
+        "Powderhorn Ranch State Park"
+      ]
+    },
+    {
+      "page": 7,
+      "summary": "Lead: game warden James Ramirez's path through a CCA-funded internship, a FlatsWorthy-funded skiff for seagrass patrols, and Gear Up for Game Wardens' K-9 Assistance Fund.",
+      "regions": [
+        "gulf_coast",
+        "statewide"
+      ],
+      "programs": [
+        "game_wardens"
+      ],
+      "places": [
+        "Nueces County",
+        "Texas Game Warden Training Center"
+      ],
+      "projects": [
+        "Game warden internship",
+        "FlatsWorthy skiff",
+        "Gear Up for Game Wardens",
+        "K-9 Assistance Fund"
+      ]
+    },
+    {
+      "page": 8,
+      "summary": "Forever Wild: the We Will Not be Tamed campaign and Stewards of the Wild young professionals engaging Texans in conservation.",
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "outdoor_education"
+      ],
+      "places": [
+        "Texas Water Safari"
+      ],
+      "projects": [
+        "We Will Not be Tamed",
+        "Stewards of the Wild"
+      ]
+    },
+    {
+      "page": 9,
+      "summary": "Unaudited condensed financial statements for 2019 (with 2018 financial position) and the 2019 expense breakdown.",
+      "regions": [],
+      "programs": [
+        "operations"
+      ],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 10,
+      "summary": "Donor list of individuals and foundations that supported TPWF in 2019.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 11,
+      "summary": "Donor list of corporations, more individuals and foundations, and organizations, plus a note on estate gifts.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 12,
+      "summary": "Board of trustees, honorary and ex officio trustees, and staff leadership as of December 31, 2019.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 13,
+      "summary": "Back cover inviting estate-plan gifts, with TPWF contact information.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    }
+  ]
+}

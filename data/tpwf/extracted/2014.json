@@ -1,0 +1,664 @@
+{
+  "reportYear": 2014,
+  "statement": {
+    "title": "Condensed Statement of Activities and Changes in Net Assets; Condensed Statement of Financial Position",
+    "page": 8,
+    "unaudited": true,
+    "columns": [
+      {
+        "fiscalYear": 2014,
+        "lines": [
+          {
+            "kind": "contribution_item",
+            "label": "Unrestricted",
+            "amount": 1230223,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Restricted",
+            "amount": 33709373,
+            "program": null
+          },
+          {
+            "kind": "contributions_total",
+            "label": "Total Contributions",
+            "amount": 34939596,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Special Event (net of DBC)",
+            "amount": 895439,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Investment Income",
+            "amount": 778691,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Other Income",
+            "amount": 150068,
+            "program": null
+          },
+          {
+            "kind": "revenue_total",
+            "label": "TOTAL REVENUES AND ADDITIONS TO NET ASSETS",
+            "amount": 36763794,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Grants",
+            "amount": 1328587,
+            "program": "operations"
+          },
+          {
+            "kind": "program_item",
+            "label": "Direct Project Cost and Scholarships",
+            "amount": 2096375,
+            "program": "operations"
+          },
+          {
+            "kind": "program_total",
+            "label": "TOTAL PROGRAM",
+            "amount": 3424962,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Development",
+            "amount": 124439,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Management and General",
+            "amount": 167632,
+            "program": null
+          },
+          {
+            "kind": "support_total",
+            "label": "TOTAL SUPPORT SERVICES",
+            "amount": 292071,
+            "program": null
+          },
+          {
+            "kind": "expense_total",
+            "label": "TOTAL EXPENSES AND REDUCTIONS TO NET ASSETS",
+            "amount": 3717033,
+            "program": null
+          },
+          {
+            "kind": "net_change",
+            "label": "NET INCREASE (DECREASE) IN NET ASSETS",
+            "amount": 33046761,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 17805956,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 12922912,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 18218425,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 1909693,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 260536,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "TOTAL ASSETS",
+            "amount": 51117522,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 132500,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (liability)",
+            "amount": 1909693,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "TOTAL LIABILITIES",
+            "amount": 2042193,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net assets: Unrestricted",
+            "amount": 23112558,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net assets: Temporarily restricted",
+            "amount": 25062771,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net assets: Permanently restricted",
+            "amount": 900000,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "TOTAL NET ASSETS",
+            "amount": 49075329,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "TOTAL LIABILITIES AND NET ASSETS",
+            "amount": 51117522,
+            "program": null
+          }
+        ]
+      },
+      {
+        "fiscalYear": 2013,
+        "lines": [
+          {
+            "kind": "contribution_item",
+            "label": "Unrestricted",
+            "amount": 504251,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Restricted",
+            "amount": 1109651,
+            "program": null
+          },
+          {
+            "kind": "contributions_total",
+            "label": "Total Contributions",
+            "amount": 1613902,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Investment Income",
+            "amount": 2077524,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Other Income",
+            "amount": 69634,
+            "program": null
+          },
+          {
+            "kind": "revenue_total",
+            "label": "TOTAL REVENUES AND ADDITIONS TO NET ASSETS",
+            "amount": 3761060,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Grants",
+            "amount": 2034041,
+            "program": "operations"
+          },
+          {
+            "kind": "program_item",
+            "label": "Direct Project Cost and Scholarships",
+            "amount": 1437818,
+            "program": "operations"
+          },
+          {
+            "kind": "program_total",
+            "label": "TOTAL PROGRAM",
+            "amount": 3471859,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Development",
+            "amount": 24528,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Management and General",
+            "amount": 239883,
+            "program": null
+          },
+          {
+            "kind": "support_total",
+            "label": "TOTAL SUPPORT SERVICES",
+            "amount": 264411,
+            "program": null
+          },
+          {
+            "kind": "expense_total",
+            "label": "TOTAL EXPENSES AND REDUCTIONS TO NET ASSETS",
+            "amount": 3736270,
+            "program": null
+          },
+          {
+            "kind": "net_change",
+            "label": "NET INCREASE (DECREASE) IN NET ASSETS",
+            "amount": 24790,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 15731078,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 310010,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 9215,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 1920844,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 98115,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "TOTAL ASSETS",
+            "amount": 18069262,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 119850,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (liability)",
+            "amount": 1920844,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "TOTAL LIABILITIES",
+            "amount": 2040694,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net assets: Unrestricted",
+            "amount": 9551933,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net assets: Temporarily restricted",
+            "amount": 5576635,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Net assets: Permanently restricted",
+            "amount": 900000,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "TOTAL NET ASSETS",
+            "amount": 16028568,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "TOTAL LIABILITIES AND NET ASSETS",
+            "amount": 18069262,
+            "program": null
+          }
+        ]
+      }
+    ]
+  },
+  "figures": [
+    {
+      "value": 1000000,
+      "unit": "fish",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": 2014,
+      "description": "More than 1 million native Guadalupe bass have been stocked in Texas rivers, benefiting Central Texas ecosystems.",
+      "project": "Guadalupe bass restoration",
+      "places": ["Central Texas"],
+      "regions": ["hill_country"],
+      "programs": ["fisheries_water"],
+      "page": 4,
+      "quote": "More than 1 million Guadalupe bass have been stocked, benefiting Central Texas ecosystems.",
+      "funds": "not_money",
+      "fundsNote": "Count of fish stocked"
+    },
+    {
+      "value": 19000000,
+      "unit": "USD",
+      "kind": "invested",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2014,
+      "periodTo": 2014,
+      "description": "In 2014, TPWF invested more than $19 million in conservation, state parks, game warden and outdoor projects.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": [],
+      "page": 4,
+      "quote": "In 2014, TPWF invested more than $19 million in support of the following projects:",
+      "funds": "tpwf",
+      "fundsNote": "TPWF invested in projects in 2014"
+    },
+    {
+      "value": 75000,
+      "unit": "trees",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 2011,
+      "periodTo": 2014,
+      "description": "More than 75,000 trees have been planted at Bastrop State Park as it recovers from the 2011 wildfire.",
+      "project": "Bastrop State Park wildfire recovery",
+      "places": ["Bastrop State Park"],
+      "regions": ["prairies_lakes"],
+      "programs": ["state_parks", "land_habitat"],
+      "page": 5,
+      "quote": "Bastrop State Park continues to recover from the devastating 2011 wildfire. More than 75,000 trees have been planted, representing over 10,000 volunteer hours.",
+      "funds": "not_money",
+      "fundsNote": "Count of trees"
+    },
+    {
+      "value": 10000,
+      "unit": "volunteer hours",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 2011,
+      "periodTo": 2014,
+      "description": "Tree planting at Bastrop State Park after the 2011 wildfire represented over 10,000 volunteer hours.",
+      "project": "Bastrop State Park wildfire recovery",
+      "places": ["Bastrop State Park"],
+      "regions": ["prairies_lakes"],
+      "programs": ["state_parks", "land_habitat"],
+      "page": 5,
+      "quote": "More than 75,000 trees have been planted, representing over 10,000 volunteer hours.",
+      "funds": "not_money",
+      "fundsNote": "Volunteer hours"
+    },
+    {
+      "value": 16,
+      "unit": "search and rescue operations",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "The Texas Parks and Wildlife K-9 Team successfully conducted 16 search and rescue operations, reuniting families with loved ones.",
+      "project": "Texas Parks and Wildlife K-9 Team",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["game_wardens"],
+      "page": 5,
+      "quote": "The Texas Parks and Wildlife K-9 Team successfully conducted 16 search and rescue operations.",
+      "funds": "not_money",
+      "fundsNote": "Count of search and rescue operations"
+    },
+    {
+      "value": 1000,
+      "unit": "families",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Nearly 1,000 families camped together at Texas State Parks for the first time through the Texas Outdoor Family program.",
+      "project": "Texas Outdoor Family",
+      "places": ["Texas State Parks"],
+      "regions": ["statewide"],
+      "programs": ["outdoor_education", "state_parks"],
+      "page": 5,
+      "quote": "Nearly 1,000 families enjoyed camping together under the stars at Texas State Parks for the first time, thanks to the Texas Outdoor Family program.",
+      "funds": "not_money",
+      "fundsNote": "Count of families"
+    },
+    {
+      "value": 400,
+      "unit": "pronghorn",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": 2014,
+      "description": "Over 400 pronghorn have been translocated to the Trans-Pecos to restore critically low West Texas populations.",
+      "project": "Pronghorn restoration",
+      "places": ["Trans-Pecos", "West Texas"],
+      "regions": ["big_bend_country"],
+      "programs": ["wildlife"],
+      "page": 6,
+      "quote": "Over 400 pronghorn have been translocated to the Trans-Pecos to boost critically low populations.",
+      "funds": "not_money",
+      "fundsNote": "Count of pronghorn"
+    },
+    {
+      "value": 65000000,
+      "unit": "USD",
+      "kind": "pledged",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 2014,
+      "periodTo": 2014,
+      "description": "Investors have committed over $65 million (55% of goal) to TPWF's Keeping it Wild Campaign, launched in March 2014.",
+      "project": "Keeping it Wild Campaign",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": [],
+      "page": 6,
+      "quote": "Who needs wild things and wild places in Texas? We all do, and that's why generous investors have committed over $65 million (55% of goal) to the Keeping it Wild Campaign, launched in March 2014.",
+      "funds": "tpwf",
+      "fundsNote": "Investor commitments to TPWF's Keeping it Wild Campaign"
+    },
+    {
+      "value": 55,
+      "unit": "percent",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": 2014,
+      "periodTo": 2014,
+      "description": "Commitments of over $65 million represent 55% of the Keeping it Wild Campaign goal.",
+      "project": "Keeping it Wild Campaign",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": [],
+      "page": 6,
+      "quote": "Who needs wild things and wild places in Texas? We all do, and that's why generous investors have committed over $65 million (55% of goal) to the Keeping it Wild Campaign, launched in March 2014.",
+      "funds": "not_money",
+      "fundsNote": "Percentage of campaign goal, not a dollar amount"
+    },
+    {
+      "value": 17351,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "The 17,351-acre Powderhorn Ranch of pristine coastal prairie is conserved forever.",
+      "project": "Powderhorn Ranch",
+      "places": ["Powderhorn Ranch"],
+      "regions": ["gulf_coast"],
+      "programs": ["land_habitat"],
+      "page": 7,
+      "quote": "The 17,351-acre Powderhorn Ranch will be enjoyed by Texans for generations to come.",
+      "funds": "not_money",
+      "fundsNote": "Acres of ranch"
+    },
+    {
+      "value": 17700000,
+      "unit": "USD",
+      "kind": "invested",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2014,
+      "periodTo": 2014,
+      "description": "A land acquisition of $17.7 million in 2014 is recorded as an asset of TPWF on its Condensed Statement of Financial Position.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["land_habitat"],
+      "page": 8,
+      "quote": "Land Acquisition of $17.7M is recorded as an asset of the Foundation on the Condensed Statement of Financial Position.",
+      "funds": "tpwf",
+      "fundsNote": "Land recorded as TPWF asset on its statement of financial position"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "summary": "Cover of the 2014 Annual Report, showing Garner State Park.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 2,
+      "summary": "TPWF's mission since 1991 and its vision of access to wild places for all Texans, with a Big Bend Ranch State Park photo.",
+      "regions": ["statewide"],
+      "programs": [],
+      "places": ["Garner State Park", "Big Bend Ranch State Park"],
+      "projects": []
+    },
+    {
+      "page": 3,
+      "summary": "Lists the Board of Trustees, honorary and ex-officio trustees, and staff leadership.",
+      "regions": [],
+      "programs": ["operations"],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 4,
+      "summary": "TPWF invested more than $19 million in 2014; more than 1 million Guadalupe bass have been stocked in Central Texas rivers.",
+      "regions": ["statewide", "hill_country"],
+      "programs": ["fisheries_water"],
+      "places": ["Central Texas"],
+      "projects": ["Guadalupe bass restoration"]
+    },
+    {
+      "page": 5,
+      "summary": "Highlights: Bastrop State Park wildfire recovery with 75,000+ trees planted, 16 K-9 search and rescue operations, and nearly 1,000 families camping through Texas Outdoor Family.",
+      "regions": ["prairies_lakes", "statewide"],
+      "programs": ["state_parks", "land_habitat", "game_wardens", "outdoor_education"],
+      "places": ["Bastrop State Park", "Texas State Parks"],
+      "projects": [
+        "Bastrop State Park wildfire recovery",
+        "Texas Parks and Wildlife K-9 Team",
+        "Texas Outdoor Family"
+      ]
+    },
+    {
+      "page": 6,
+      "summary": "Over 400 pronghorn translocated to the Trans-Pecos; over $65 million (55% of goal) committed to the Keeping it Wild Campaign.",
+      "regions": ["big_bend_country", "statewide"],
+      "programs": ["wildlife"],
+      "places": ["Trans-Pecos", "West Texas"],
+      "projects": ["Pronghorn restoration", "Keeping it Wild Campaign"]
+    },
+    {
+      "page": 7,
+      "summary": "The 17,351-acre Powderhorn Ranch coastal prairie is conserved forever.",
+      "regions": ["gulf_coast"],
+      "programs": ["land_habitat"],
+      "places": ["Powderhorn Ranch"],
+      "projects": ["Powderhorn Ranch"]
+    },
+    {
+      "page": 8,
+      "summary": "Unaudited condensed statements of financial position and activities for 2014 and 2013.",
+      "regions": [],
+      "programs": ["operations"],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 9,
+      "summary": "Donor thank-you list (A–M).",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 10,
+      "summary": "Donor thank-you list (M–Z) for September 1, 2013 to December 31, 2014.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 11,
+      "summary": "Full-page photo of Powderhorn Ranch.",
+      "regions": ["gulf_coast"],
+      "programs": ["land_habitat"],
+      "places": ["Powderhorn Ranch"],
+      "projects": ["Powderhorn Ranch"]
+    },
+    {
+      "page": 12,
+      "summary": "Back cover with TPWF contact information and an invitation to include TPWF in estate plans.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    }
+  ]
+}

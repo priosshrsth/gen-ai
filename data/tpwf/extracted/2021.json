@@ -1,0 +1,967 @@
+{
+  "reportYear": 2021,
+  "statement": {
+    "title": "Condensed Statement of Financial Position; Condensed Statement of Activities and Changes in Net Assets",
+    "page": 11,
+    "unaudited": true,
+    "columns": [
+      {
+        "fiscalYear": 2021,
+        "lines": [
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 63433566,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 2372299,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 7588988,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 6081885,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 92659,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "Total Assets",
+            "amount": 79569397,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 908260,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (liability)",
+            "amount": 6081885,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "Total Liabilities",
+            "amount": 6990145,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Without Donor Restrictions",
+            "amount": 24765725,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "With Donor Restrictions",
+            "amount": 47813527,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "Total Net Assets",
+            "amount": 72579252,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Total Liabilities And Net Assets",
+            "amount": 79569397,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Individuals",
+            "amount": 1511408,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Foundations",
+            "amount": 4030279,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Corporations",
+            "amount": 1700059,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Government & Other Organizations",
+            "amount": 1043748,
+            "program": null
+          },
+          {
+            "kind": "contributions_total",
+            "label": "Total Contributions",
+            "amount": 8285494,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Investment Income (Loss)",
+            "amount": 4925621,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Other Income (Loss)",
+            "amount": 204216,
+            "program": null
+          },
+          {
+            "kind": "revenue_total",
+            "label": "Total Revenues and Additions to Net Assets",
+            "amount": 13415331,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Conserve",
+            "amount": 1702475,
+            "program": "land_habitat"
+          },
+          {
+            "kind": "program_item",
+            "label": "Engage",
+            "amount": 1810386,
+            "program": "state_parks"
+          },
+          {
+            "kind": "program_item",
+            "label": "Lead",
+            "amount": 986854,
+            "program": "game_wardens"
+          },
+          {
+            "kind": "program_item",
+            "label": "Steward",
+            "amount": 4145563,
+            "program": "land_habitat"
+          },
+          {
+            "kind": "program_total",
+            "label": "Total Program",
+            "amount": 8645278,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Development",
+            "amount": 113194,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Management and General",
+            "amount": 591572,
+            "program": null
+          },
+          {
+            "kind": "support_total",
+            "label": "Total Support Services",
+            "amount": 704766,
+            "program": null
+          },
+          {
+            "kind": "expense_total",
+            "label": "Total Expenses and Deductions to Net Assets",
+            "amount": 9350044,
+            "program": null
+          },
+          {
+            "kind": "net_change",
+            "label": "Net Increase in Net Assets",
+            "amount": 4065287,
+            "program": null
+          }
+        ]
+      },
+      {
+        "fiscalYear": 2020,
+        "lines": [
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 58156979,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 1234061,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 10470830,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 320756,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 83541,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "Total Assets",
+            "amount": 70266167,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 1431446,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (liability)",
+            "amount": 320756,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "Total Liabilities",
+            "amount": 1752202,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Without Donor Restrictions",
+            "amount": 27087721,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "With Donor Restrictions",
+            "amount": 41426244,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "Total Net Assets",
+            "amount": 68513965,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Total Liabilities And Net Assets",
+            "amount": 70266167,
+            "program": null
+          }
+        ]
+      }
+    ]
+  },
+  "figures": [
+    {
+      "value": 30,
+      "unit": "years",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": 1991,
+      "periodTo": 2021,
+      "description": "Texas Parks and Wildlife Foundation marked its 30th year of operation in 2021.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 3,
+      "quote": "n 2021, Texas Parks and Wildlife Foundation marked its 30th year.",
+      "funds": "not_money",
+      "fundsNote": "Years of operation"
+    },
+    {
+      "value": 9000000,
+      "unit": "USD",
+      "kind": "goal",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "TPWF is raising $9 million and managing construction of park facilities to bring the new Palo Pinto Mountains State Park west of Fort Worth to life.",
+      "project": "Palo Pinto Mountains State Park",
+      "places": [
+        "Palo Pinto Mountains State Park",
+        "Fort Worth"
+      ],
+      "regions": [
+        "prairies_lakes"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 4,
+      "quote": "As Texas Parks and Wildlife Foundation works to bring the new park to life, including raising $9 million and managing construction of park facilities, it is a reminder that transformational projects require the steadfast vision of a dedicated community.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF is raising $9M for park facilities (TPWF fundraising goal)"
+    },
+    {
+      "value": 17351,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2014,
+      "periodTo": 2014,
+      "description": "TPWF purchased the 17,351-acre Powderhorn Ranch of coastal prairie and wetlands on Matagorda Bay in 2014, Texas' largest-ever conservation investment.",
+      "project": "Powderhorn Ranch",
+      "places": [
+        "Powderhorn Ranch",
+        "Matagorda Bay"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat"
+      ],
+      "page": 5,
+      "quote": "For decades, conservation groups hoped to acquire the 17,351-acre swath of coastal prairie and wetlands on Matagorda Bay that provides habitat for a remarkable diversity of species.",
+      "funds": "not_money",
+      "fundsNote": "Acres of land"
+    },
+    {
+      "value": 15000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2018,
+      "periodTo": 2018,
+      "description": "TPWF donated about 15,000 acres of Powderhorn Ranch to TPWD in 2018 to create Powderhorn Wildlife Management Area.",
+      "project": "Powderhorn Ranch",
+      "places": [
+        "Powderhorn Ranch",
+        "Powderhorn Wildlife Management Area",
+        "Matagorda Bay"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat"
+      ],
+      "page": 5,
+      "quote": "TPWF donated the majority of the property, about 15,000 acres, to TPWD in 2018 for the creation of Powderhorn Wildlife Management Area (WMA), and the WMA now provides scheduled access for conservation education, research, birding, and public hunting.",
+      "funds": "not_money",
+      "fundsNote": "Acres donated"
+    },
+    {
+      "value": 1360,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2021,
+      "periodTo": 2021,
+      "description": "In late 2021 TPWF donated the final 1,360 acres of Powderhorn Ranch to TPWD for the eventual creation of a state park on Matagorda Bay.",
+      "project": "Powderhorn Ranch",
+      "places": [
+        "Powderhorn Ranch",
+        "Matagorda Bay"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat",
+        "state_parks"
+      ],
+      "page": 5,
+      "quote": "In late 2021, TPWF donated the final 1,360 acres to TPWD for the eventual creation of a state park, fulfilling the promise made to the people of Texas when the effort began in 2014.",
+      "funds": "not_money",
+      "fundsNote": "Acres donated"
+    },
+    {
+      "value": 125,
+      "unit": "years",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Texas Game Wardens have protected Texas' lands, waters, wildlife and people for more than 125 years.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "game_wardens"
+      ],
+      "page": 6,
+      "quote": "Texas Game Wardens have watched over the lands, waters, wildlife, and people of our state for more than 125 years, unyielding in their commitment to protect our natural resources from harm.",
+      "funds": "not_money",
+      "fundsNote": "Years of service"
+    },
+    {
+      "value": 40,
+      "unit": "turtles",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2021,
+      "periodTo": 2021,
+      "description": "During the February 2021 freeze, Game Warden Lerrin Johnson found about 40 cold-stunned sea turtles within ten feet of the boat ramp near Padre Island National Seashore.",
+      "project": "Gear Up for Game Wardens",
+      "places": [
+        "Padre Island National Seashore"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "game_wardens",
+        "wildlife"
+      ],
+      "page": 6,
+      "quote": "“We didn’t get more than ten feet from the boat ramp before we found about 40 stunned turtles,” said Johnson.",
+      "funds": "not_money",
+      "fundsNote": "Number of turtles"
+    },
+    {
+      "value": 12000,
+      "unit": "turtles",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2021,
+      "periodTo": 2021,
+      "description": "During the February 2021 freeze, Texas Game Wardens helped rescue more than 12,000 cold-stunned sea turtles on the Texas coast, aided by Gear Up for Game Wardens equipment.",
+      "project": "Gear Up for Game Wardens",
+      "places": [
+        "Padre Island National Seashore",
+        "Aransas Pass"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "game_wardens",
+        "wildlife"
+      ],
+      "page": 6,
+      "quote": "In all, Texas Game Wardens helped rescue more than 12,000 turtles, alongside a coalition of public agencies, private organizations, and an army of volunteers.",
+      "funds": "not_money",
+      "fundsNote": "Number of turtles"
+    },
+    {
+      "value": 2,
+      "unit": "airboat trailers",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2021,
+      "periodTo": 2021,
+      "description": "Gear Up for Game Wardens provided two specially rigged airboat trailers (plus a utility terrain vehicle) that helped transport stunned sea turtles to rescue facilities during the 2021 freeze.",
+      "project": "Gear Up for Game Wardens",
+      "places": [
+        "Padre Island National Seashore"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "game_wardens",
+        "wildlife"
+      ],
+      "page": 6,
+      "quote": "Specialized equipment provided by Gear Up for Game Wardens played an important role, with two specially rigged airboat trailers and a utility terrain vehicle helping transport thousands of pounds of stunned turtles to rescue facilities.",
+      "funds": "not_money",
+      "fundsNote": "Count of trailers"
+    },
+    {
+      "value": 1,
+      "unit": "utility terrain vehicles",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2021,
+      "periodTo": 2021,
+      "description": "Gear Up for Game Wardens provided a utility terrain vehicle that helped transport stunned sea turtles to rescue facilities during the 2021 freeze.",
+      "project": "Gear Up for Game Wardens",
+      "places": [
+        "Padre Island National Seashore"
+      ],
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "game_wardens",
+        "wildlife"
+      ],
+      "page": 6,
+      "quote": "Specialized equipment provided by Gear Up for Game Wardens played an important role, with two specially rigged airboat trailers and a utility terrain vehicle helping transport thousands of pounds of stunned turtles to rescue facilities.",
+      "funds": "not_money",
+      "fundsNote": "Count of vehicles"
+    },
+    {
+      "value": 95,
+      "unit": "percent",
+      "kind": "other",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Over 95 percent of Texas' land is under private ownership, making landowners vital conservation partners.",
+      "project": "Buffer Lands Incentive Program",
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "land_habitat"
+      ],
+      "page": 7,
+      "quote": "With over 95 percent of Texas’ land under private ownership, landowners are vital partners in the effort to protect wild places for the sake of our wild things.",
+      "funds": "not_money",
+      "fundsNote": "Percent of land"
+    },
+    {
+      "value": 295,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2021,
+      "periodTo": 2021,
+      "description": "In 2021 the 295-acre Flat Tire Ranch, bordering Mason Mountain WMA, was permanently protected by a conservation easement with Texas Land Conservancy, partly funded by TPWF's Buffer Lands Incentive Program.",
+      "project": "Buffer Lands Incentive Program",
+      "places": [
+        "Flat Tire Ranch",
+        "Mason Mountain Wildlife Management Area",
+        "Edwards Plateau"
+      ],
+      "regions": [
+        "hill_country"
+      ],
+      "programs": [
+        "land_habitat"
+      ],
+      "page": 7,
+      "quote": "The 295-acre Flat Tire Ranch in central Texas shares a fence line with Mason Mountain Wildlife Management Area, encompassing granite outcrops amidst the Edwards Plateau.",
+      "funds": "not_money",
+      "fundsNote": "Acres of land"
+    },
+    {
+      "value": 85,
+      "unit": "parks",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "The Texas state park system, which celebrates its centennial in 2023, has over 85 state parks.",
+      "project": "Texas State Parks Centennial",
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "page": 8,
+      "quote": "In 2023, Texas Parks and Wildlife Foundation, Texas Parks and Wildlife Department, and park lovers everywhere will celebrate the centennial of our state park system, with over 85 state parks that showcase the diversity of Texas’ wildness, from forests and prairies to arid mountains, cool rivers, and the windswept coast.",
+      "funds": "not_money",
+      "fundsNote": "Number of parks"
+    },
+    {
+      "value": 92,
+      "unit": "percent",
+      "kind": "spent",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2021,
+      "periodTo": 2021,
+      "description": "92% of TPWF's 2021 expenses went to programs.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 11,
+      "quote": "2021 EXPENSES Program 92%",
+      "funds": "tpwf",
+      "fundsNote": "Share of TPWF's 2021 expenses going to programs"
+    },
+    {
+      "value": 6,
+      "unit": "percent",
+      "kind": "spent",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2021,
+      "periodTo": 2021,
+      "description": "6% of TPWF's 2021 expenses went to management and general.",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 11,
+      "quote": "2021 EXPENSES Management and General 6%",
+      "funds": "tpwf",
+      "fundsNote": "Share of TPWF's 2021 expenses for management and general"
+    },
+    {
+      "value": 2,
+      "unit": "percent",
+      "kind": "spent",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2021,
+      "periodTo": 2021,
+      "description": "2% of TPWF's 2021 expenses went to development (fundraising).",
+      "project": null,
+      "places": [],
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "page": 11,
+      "quote": "2021 EXPENSES Development 2%",
+      "funds": "tpwf",
+      "fundsNote": "Share of TPWF's 2021 expenses for development"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "summary": "Cover of the Texas Parks and Wildlife Foundation 2021 Annual Report.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 2,
+      "summary": "Introduction to TPWF's mission since 1991 and the report's 'Steadfast' theme, with a Brewster County photo.",
+      "regions": [
+        "statewide",
+        "big_bend_country"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "places": [
+        "Brewster County"
+      ],
+      "projects": []
+    },
+    {
+      "page": 3,
+      "summary": "Letter from Executive Director Susan Houston and Chairman Michael S. Greene marking TPWF's 30th anniversary.",
+      "regions": [
+        "statewide",
+        "big_bend_country"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "places": [
+        "Franklin Mountains State Park"
+      ],
+      "projects": []
+    },
+    {
+      "page": 4,
+      "summary": "Engage: TPWF is raising $9 million and building facilities for the new Palo Pinto Mountains State Park, supported by the Amon G. Carter Foundation.",
+      "regions": [
+        "prairies_lakes"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "places": [
+        "Palo Pinto Mountains State Park",
+        "Fort Worth"
+      ],
+      "projects": [
+        "Palo Pinto Mountains State Park"
+      ]
+    },
+    {
+      "page": 5,
+      "summary": "Steward: TPWF completed the conservation of the 17,351-acre Powderhorn Ranch on Matagorda Bay, donating the final 1,360 acres to TPWD in 2021 for a future state park.",
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "land_habitat",
+        "state_parks",
+        "wildlife"
+      ],
+      "places": [
+        "Powderhorn Ranch",
+        "Matagorda Bay",
+        "Powderhorn Wildlife Management Area"
+      ],
+      "projects": [
+        "Powderhorn Ranch"
+      ]
+    },
+    {
+      "page": 6,
+      "summary": "Lead: Texas Game Wardens, aided by Gear Up for Game Wardens equipment, helped rescue over 12,000 cold-stunned sea turtles during the February 2021 freeze.",
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "game_wardens",
+        "wildlife"
+      ],
+      "places": [
+        "Padre Island National Seashore",
+        "Aransas Pass"
+      ],
+      "projects": [
+        "Gear Up for Game Wardens",
+        "Game Warden Training Center"
+      ]
+    },
+    {
+      "page": 7,
+      "summary": "Conserve: the Buffer Lands Incentive Program helped fund a conservation easement on the 295-acre Flat Tire Ranch next to Mason Mountain WMA.",
+      "regions": [
+        "hill_country"
+      ],
+      "programs": [
+        "land_habitat",
+        "wildlife"
+      ],
+      "places": [
+        "Flat Tire Ranch",
+        "Mason Mountain Wildlife Management Area",
+        "Edwards Plateau"
+      ],
+      "projects": [
+        "Buffer Lands Incentive Program"
+      ]
+    },
+    {
+      "page": 8,
+      "summary": "Preview of the 2023 Texas State Parks centennial, celebrating over 85 state parks.",
+      "regions": [
+        "statewide",
+        "pineywoods",
+        "hill_country",
+        "big_bend_country",
+        "prairies_lakes",
+        "panhandle_plains"
+      ],
+      "programs": [
+        "state_parks"
+      ],
+      "places": [
+        "Caddo Lake State Park",
+        "Garner State Park",
+        "Davis Mountains State Park",
+        "Eisenhower State Park",
+        "Devils River State Natural Area",
+        "Big Bend Ranch State Park",
+        "Bastrop State Park",
+        "Palo Duro Canyon State Park",
+        "Martin Dies, Jr. State Park"
+      ],
+      "projects": [
+        "Texas State Parks Centennial"
+      ]
+    },
+    {
+      "page": 9,
+      "summary": "Stewards of the Wild, TPWF's young professionals group, hosts mentored hunting trips such as at Powderhorn Ranch.",
+      "regions": [
+        "gulf_coast"
+      ],
+      "programs": [
+        "outdoor_education"
+      ],
+      "places": [
+        "Powderhorn Ranch"
+      ],
+      "projects": [
+        "Stewards of the Wild",
+        "Mentored Hunting and Fishing"
+      ]
+    },
+    {
+      "page": 10,
+      "summary": "Our Impact: a list of the state parks, wildlife management areas and programs TPWF supported across every region of Texas in 2021.",
+      "regions": [
+        "statewide",
+        "big_bend_country",
+        "gulf_coast",
+        "hill_country",
+        "panhandle_plains",
+        "pineywoods",
+        "prairies_lakes",
+        "south_texas_plains"
+      ],
+      "programs": [
+        "state_parks",
+        "land_habitat",
+        "wildlife",
+        "fisheries_water",
+        "game_wardens",
+        "outdoor_education"
+      ],
+      "places": [
+        "Abilene State Park",
+        "Atlanta State Park",
+        "Bastrop State Park",
+        "Bentsen-Rio Grande Valley State Park",
+        "Big Lake Bottom Wildlife Management Area",
+        "Black Gap Wildlife Management Area",
+        "Blanco State Park",
+        "Caddo Lake State Park",
+        "Colorado Bend State Park",
+        "Cooper Lake State Park",
+        "Copper Breaks State Park",
+        "Daingerfield State Park",
+        "Devils River State Natural Area",
+        "Devil's Sinkhole State Natural Area",
+        "Dinosaur Valley State Park",
+        "Texas Freshwater Fisheries Center",
+        "Eisenhower State Park",
+        "Fulton Fishing Pier",
+        "Garner State Park",
+        "Goliad State Park",
+        "Honey Creek State Natural Area",
+        "Hueco Tanks State Park",
+        "Inks Lake State Park",
+        "Justin Hurst Wildlife Management Area",
+        "Kickapoo Cavern State Park",
+        "Lake Corpus Christi State Park",
+        "Lockhart State Park",
+        "Martin Dies, Jr. State Park",
+        "Mason Mountain Wildlife Management Area",
+        "Meridian State Park",
+        "Mission Tejas State Park",
+        "Mother Neff State Park",
+        "Mustang Island State Park",
+        "Palo Duro Canyon State Park",
+        "Palo Pinto Mountains State Park",
+        "Pecos River",
+        "Powderhorn Ranch",
+        "Resaca de la Palma State Park",
+        "Roger R. Fawcett Wildlife Management Area",
+        "Sea Center Texas",
+        "Sea Rim State Park",
+        "Sheldon Lake State Park",
+        "South Llano River State Park",
+        "Robbie Davis Ranch",
+        "Wanda Young Ranch",
+        "Tyler State Park",
+        "Village Creek State Park"
+      ],
+      "projects": [
+        "Angler Education and Outreach",
+        "Buffer Lands Incentive Program",
+        "Conservation Internships and Scholarships",
+        "Fulton Fishing Pier Reconstruction",
+        "Game Warden Training Center",
+        "Gear Up for Game Wardens",
+        "Grassland Restoration Incentive Program",
+        "Great Texas Birding Classic",
+        "Lone Star Land Steward Awards",
+        "Mentored Hunting and Fishing",
+        "Neighborhood Fishin' Program",
+        "Oyster Reef Restoration",
+        "Pecos River Watershed Grassland Restoration",
+        "Pronghorn Restoration",
+        "Quail Conservation License Plate",
+        "Species Research and Conservation",
+        "Stewards of the Wild",
+        "Texas State Parks Centennial",
+        "Toyota ShareLunker Program",
+        "We Will Not Be Tamed"
+      ]
+    },
+    {
+      "page": 11,
+      "summary": "Unaudited condensed statements of financial position (2021 and 2020) and activities (2021), with a 2021 expense breakdown pie chart.",
+      "regions": [
+        "statewide"
+      ],
+      "programs": [
+        "operations"
+      ],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 12,
+      "summary": "Donor thank-you list of individuals and foundations who supported TPWF in 2021.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 13,
+      "summary": "Continued donor list of individuals, foundations, organizations and corporations.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 14,
+      "summary": "TPWF board of trustees, honorary and ex officio trustees, staff leadership and contributing photographers as of December 31, 2021.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 15,
+      "summary": "Back cover inviting estate-plan gifts, with TPWF contact information.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    }
+  ]
+}

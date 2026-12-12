@@ -1,0 +1,48 @@
+# Dependencies
+node_modules
+
+# Build outputs
+dist
+out
+.next
+*.tsbuildinfo
+next-env.d.ts
+
+# Coverage
+coverage
+*.lcov
+
+# Logs
+logs
+*.log
+
+# Environment
+.env
+.env.*
+!.env.example
+!.env.test
+
+# Caches
+.eslintcache
+.cache
+
+# Editor
+.idea
+.DS_Store
+
+# AI agent worktrees and memory
+.claude/worktrees/
+.claude/agent-memory/
+
+# TPWF's annual report PDFs: their documents, downloaded with `bun run reports:download`
+data/tpwf/pdf/
+
+# Written by the fine-tune teacher on each run (holds local paths)
+data/tpwf/finetune/mcp.json
+
+# Earlier fine-tune data, kept locally only
+data/tpwf/finetune/v1-*/
+
+# Python bytecode
+__pycache__/
+*.pyc

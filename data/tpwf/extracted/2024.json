@@ -1,0 +1,1096 @@
+{
+  "reportYear": 2024,
+  "statement": {
+    "title": "Condensed Statement of Activities and Changes in Net Assets; Condensed Statement of Financial Position",
+    "page": 11,
+    "unaudited": true,
+    "columns": [
+      {
+        "fiscalYear": 2024,
+        "lines": [
+          {
+            "kind": "contribution_item",
+            "label": "Individuals",
+            "amount": 3821476,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Foundations",
+            "amount": 3935693,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Corporations",
+            "amount": 3490145,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Government & Other Organizations",
+            "amount": 719724,
+            "program": null
+          },
+          {
+            "kind": "contribution_item",
+            "label": "Bequest",
+            "amount": 92007,
+            "program": null
+          },
+          {
+            "kind": "contributions_total",
+            "label": "Total Contributions",
+            "amount": 12059045,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Investment Income",
+            "amount": 6234290,
+            "program": null
+          },
+          {
+            "kind": "revenue_item",
+            "label": "Other Income",
+            "amount": 1059244,
+            "program": null
+          },
+          {
+            "kind": "revenue_total",
+            "label": "TOTAL REVENUES AND ADDITIONS TO NET ASSETS",
+            "amount": 19352579,
+            "program": null
+          },
+          {
+            "kind": "program_item",
+            "label": "Conserve",
+            "amount": 7741163,
+            "program": "land_habitat"
+          },
+          {
+            "kind": "program_item",
+            "label": "Engage",
+            "amount": 12380998,
+            "program": "outdoor_education"
+          },
+          {
+            "kind": "program_item",
+            "label": "Lead",
+            "amount": 1544889,
+            "program": "outdoor_education"
+          },
+          {
+            "kind": "program_item",
+            "label": "Steward",
+            "amount": 963948,
+            "program": "land_habitat"
+          },
+          {
+            "kind": "program_total",
+            "label": "Total Program",
+            "amount": 22630998,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Development",
+            "amount": 39709,
+            "program": null
+          },
+          {
+            "kind": "support_item",
+            "label": "Management and General",
+            "amount": 960957,
+            "program": null
+          },
+          {
+            "kind": "support_total",
+            "label": "Total Support Services",
+            "amount": 1000666,
+            "program": null
+          },
+          {
+            "kind": "expense_total",
+            "label": "TOTAL EXPENSES AND DEDUCTIONS TO NET ASSETS",
+            "amount": 23631664,
+            "program": null
+          },
+          {
+            "kind": "net_assets_beginning",
+            "label": "BEGINNING NET ASSETS",
+            "amount": 84587071,
+            "program": null
+          },
+          {
+            "kind": "net_change",
+            "label": "NET SURPLUS/(DEFICIT)",
+            "amount": -4279085,
+            "program": null
+          },
+          {
+            "kind": "net_assets_end",
+            "label": "ENDING NET ASSETS",
+            "amount": 80307986,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 73658426,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 1086096,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 6937353,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 7481462,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 1743789,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "TOTAL ASSETS",
+            "amount": 90907126,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 3117678,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (liability)",
+            "amount": 7481461,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "Total Liabilities",
+            "amount": 10599139,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Without Donor Restrictions",
+            "amount": 30587557,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "With Donor Restrictions",
+            "amount": 49720430,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "TOTAL NET ASSETS",
+            "amount": 80307987,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "TOTAL LIABILITIES AND NET ASSETS",
+            "amount": 90907126,
+            "program": null
+          }
+        ]
+      },
+      {
+        "fiscalYear": 2023,
+        "lines": [
+          {
+            "kind": "other",
+            "label": "Cash and Investments",
+            "amount": 77250477,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Receivables, net",
+            "amount": 818962,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Fixed Assets, net",
+            "amount": 7251795,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others",
+            "amount": 6533745,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Other Assets",
+            "amount": 176684,
+            "program": null
+          },
+          {
+            "kind": "assets_total",
+            "label": "TOTAL ASSETS",
+            "amount": 92031663,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Accounts Payable and Other Liabilities",
+            "amount": 910846,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Assets Held for Others (liability)",
+            "amount": 6533745,
+            "program": null
+          },
+          {
+            "kind": "liabilities_total",
+            "label": "Total Liabilities",
+            "amount": 7444591,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "Without Donor Restrictions",
+            "amount": 29293238,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "With Donor Restrictions",
+            "amount": 55293834,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "TOTAL NET ASSETS",
+            "amount": 84587072,
+            "program": null
+          },
+          {
+            "kind": "other",
+            "label": "TOTAL LIABILITIES AND NET ASSETS",
+            "amount": 92031663,
+            "program": null
+          }
+        ]
+      }
+    ]
+  },
+  "figures": [
+    {
+      "value": 275000000,
+      "unit": "USD",
+      "kind": "invested",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 1991,
+      "periodTo": 2024,
+      "description": "Since 1991, TPWF has invested more than $275 million to advance Texas' outdoor traditions and conserve lands, waters and wildlife.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": [
+        "land_habitat",
+        "wildlife",
+        "fisheries_water",
+        "state_parks",
+        "game_wardens",
+        "outdoor_education"
+      ],
+      "page": 2,
+      "quote": "Since 1991, Texas Parks and Wildlife Foundation has invested more than $275 million to advance Texas’ proud outdoor traditions and conserve and enhance our lands, waters, and wildlife.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF says it invested this since 1991"
+    },
+    {
+      "value": 30,
+      "unit": "parks",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2024,
+      "periodTo": 2024,
+      "description": "Tens of thousands of people flocked to over 30 Texas State Parks within the path of totality of the April 2024 total solar eclipse.",
+      "project": "2024 Solar Eclipse at Texas State Parks",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["state_parks"],
+      "page": 2,
+      "quote": "As the eclipse traversed 500 miles through Texas, we gathered in its shadow and reveled in its awe—an experience that connected and captivated the tens of thousands who flocked to over 30 Texas State Parks within the path of totality.",
+      "funds": "not_money",
+      "fundsNote": "Count of state parks"
+    },
+    {
+      "value": 500,
+      "unit": "miles",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2024,
+      "periodTo": 2024,
+      "description": "The April 2024 total solar eclipse traversed 500 miles through Texas.",
+      "project": "2024 Solar Eclipse at Texas State Parks",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["state_parks"],
+      "page": 2,
+      "quote": "As the eclipse traversed 500 miles through Texas, we gathered in its shadow and reveled in its awe—an experience that connected and captivated the tens of thousands who flocked to over 30 Texas State Parks within the path of totality.",
+      "funds": "not_money",
+      "fundsNote": "Distance in miles"
+    },
+    {
+      "value": 1000000000,
+      "unit": "fish",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": 2024,
+      "description": "In July 2024, 'Billie the Billionth', the billionth hatchery-produced saltwater fingerling, was stocked into Texas coastal waters at Christmas Bay, a milestone four decades in the making.",
+      "project": "Billie the Billionth",
+      "places": ["Christmas Bay"],
+      "regions": ["gulf_coast"],
+      "programs": ["fisheries_water"],
+      "page": 2,
+      "quote": "In July, spectators converged along the shores of Christmas Bay to welcome “Billie the Billionth”—the billionth hatchery-produced saltwater fingerling stocked into coastal waters, a milestone four decades in the making.",
+      "funds": "not_money",
+      "fundsNote": "Count of fish"
+    },
+    {
+      "value": 50,
+      "unit": "percent",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": 2021,
+      "periodTo": 2024,
+      "description": "Texas desert bighorn sheep in the Trans-Pecos have suffered a 50 percent population decline since 2021, mainly from M. ovi pneumonia.",
+      "project": "Texas Desert Bighorn Sheep Coalition",
+      "places": ["Trans-Pecos"],
+      "regions": ["big_bend_country"],
+      "programs": ["wildlife"],
+      "page": 3,
+      "quote": "The iconic native of the Trans-Pecos has suffered a staggering 50 percent decline in population since 2021, primarily from a pneumonia caused by the bacterium Mycoplasma ovipneumoniae (M. ovi), which has proven deadly for the species.",
+      "funds": "not_money",
+      "fundsNote": "Population decline percentage"
+    },
+    {
+      "value": 80,
+      "unit": "bighorn sheep",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2024,
+      "periodTo": 2024,
+      "description": "In December 2024, nearly 80 desert bighorn sheep were translocated from Elephant Mountain Wildlife Management Area to Franklin Mountains State Park, backed by TPWF's Texas Desert Bighorn Sheep Coalition.",
+      "project": "Texas Desert Bighorn Sheep Coalition",
+      "places": ["Elephant Mountain Wildlife Management Area", "Franklin Mountains State Park"],
+      "regions": ["big_bend_country"],
+      "programs": ["wildlife"],
+      "page": 3,
+      "quote": "In December, stakeholders convened at Elephant Mountain Wildlife Management Area to give desert bighorn sheep their best fighting chance by translocating nearly 80 bighorns to the foothills of Franklin Mountains State Park.",
+      "funds": "not_money",
+      "fundsNote": "Count of sheep"
+    },
+    {
+      "value": 4000,
+      "unit": "square miles",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": 2024,
+      "description": "Black bears fitted with tracking collars in a Borderlands Research Institute study partnered with TPWF have moved across 4,000 square miles and counting in West Texas.",
+      "project": "West Texas Black Bear Research and Outreach Program",
+      "places": ["Big Bend National Park"],
+      "regions": ["big_bend_country"],
+      "programs": ["wildlife"],
+      "page": 3,
+      "quote": "Researchers at BRI, with the help of private landowners, have begun to fit the bears with tracking collars to gather data on the bears’ movement and behavior, which has spanned 4,000 square miles and counting.",
+      "funds": "not_money",
+      "fundsNote": "Area in square miles"
+    },
+    {
+      "value": 200,
+      "unit": "sites",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": 2024,
+      "description": "Borderlands Research Institute, partnering with TPWF, conducted black bear field work on resource use, behavior and denning ecology at 200 sites in West Texas.",
+      "project": "West Texas Black Bear Research and Outreach Program",
+      "places": [],
+      "regions": ["big_bend_country"],
+      "programs": ["wildlife"],
+      "page": 3,
+      "quote": "BRI has also conducted field work examining fine-scale resource use, behavior patterns, and denning ecology at 200 sites.",
+      "funds": "not_money",
+      "fundsNote": "Count of research sites"
+    },
+    {
+      "value": 100000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "With remote cameras, Borderlands Research Institute routinely surveys over 100,000 acres for black bears in Big Bend National Park and the Davis Mountain Preserve.",
+      "project": "West Texas Black Bear Research and Outreach Program",
+      "places": ["Big Bend National Park", "Davis Mountain Preserve"],
+      "regions": ["big_bend_country"],
+      "programs": ["wildlife"],
+      "page": 3,
+      "quote": "And with the strategic installation of remote-access cameras, BRI routinely surveys over 100,000 acres throughout Big Bend National Park and the Davis Mountain Preserve.",
+      "funds": "not_money",
+      "fundsNote": "Acres surveyed"
+    },
+    {
+      "value": 24400,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": 2024,
+      "description": "To date, TPWF's Buffer Lands Incentive Program (BLIP) has supported the protection of more than 24,400 acres through conservation easements across several Texas ecoregions.",
+      "project": "Buffer Lands Incentive Program",
+      "places": [
+        "Trans-Pecos",
+        "Edwards Plateau",
+        "Rolling Plains",
+        "Gulf Coast Prairies and Marshes"
+      ],
+      "regions": ["big_bend_country", "hill_country", "panhandle_plains", "gulf_coast"],
+      "programs": ["land_habitat"],
+      "page": 5,
+      "quote": "To date, BLIP has supported the protection of more than 24,400 acres through conservation easements from the Trans-Pecos and Edwards Plateau to the Rolling Plains and Gulf Coast Prairies and Marshes ecoregions, with more than 5,400 acres of new conservation easements in Matagorda, Bandera, and Val Verde counties in 2024—a true win-win outcome for our wild things and Texans at large.",
+      "funds": "not_money",
+      "fundsNote": "Acres protected"
+    },
+    {
+      "value": 5400,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": 2024,
+      "periodTo": 2024,
+      "description": "In 2024, TPWF's Buffer Lands Incentive Program added more than 5,400 acres of new conservation easements in Matagorda, Bandera and Val Verde counties.",
+      "project": "Buffer Lands Incentive Program",
+      "places": ["Matagorda County", "Bandera County", "Val Verde County"],
+      "regions": ["gulf_coast", "hill_country", "big_bend_country"],
+      "programs": ["land_habitat"],
+      "page": 5,
+      "quote": "To date, BLIP has supported the protection of more than 24,400 acres through conservation easements from the Trans-Pecos and Edwards Plateau to the Rolling Plains and Gulf Coast Prairies and Marshes ecoregions, with more than 5,400 acres of new conservation easements in Matagorda, Bandera, and Val Verde counties in 2024—a true win-win outcome for our wild things and Texans at large.",
+      "funds": "not_money",
+      "fundsNote": "Acres of easements"
+    },
+    {
+      "value": 1500,
+      "unit": "territories",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": 2024,
+      "description": "TPWF's Grassland Restoration Incentive Program (GRIP) has supported the creation of over 1,500 northern bobwhite territories in the Oaks and Prairies ecoregion.",
+      "project": "Grassland Restoration Incentive Program",
+      "places": ["Oaks and Prairies ecoregion"],
+      "regions": ["prairies_lakes"],
+      "programs": ["land_habitat", "wildlife"],
+      "page": 5,
+      "quote": "Habitat improvement practices include prescribed grazing, brush management, and prescribed fire—these practices have already supported the creation of over 1,500 northern bobwhite and 3,500 eastern meadowlark territories through GRIP, with many more to come.",
+      "funds": "not_money",
+      "fundsNote": "Count of bird territories"
+    },
+    {
+      "value": 3500,
+      "unit": "territories",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": 2024,
+      "description": "TPWF's Grassland Restoration Incentive Program (GRIP) has supported the creation of 3,500 eastern meadowlark territories in the Oaks and Prairies ecoregion.",
+      "project": "Grassland Restoration Incentive Program",
+      "places": ["Oaks and Prairies ecoregion"],
+      "regions": ["prairies_lakes"],
+      "programs": ["land_habitat", "wildlife"],
+      "page": 5,
+      "quote": "Habitat improvement practices include prescribed grazing, brush management, and prescribed fire—these practices have already supported the creation of over 1,500 northern bobwhite and 3,500 eastern meadowlark territories through GRIP, with many more to come.",
+      "funds": "not_money",
+      "fundsNote": "Count of bird territories"
+    },
+    {
+      "value": 30000000,
+      "unit": "people",
+      "kind": "other",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "Texas is home to over 30 million people, putting pressure on open space and wildlife habitat.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["land_habitat"],
+      "page": 5,
+      "quote": "Texas is home to over 30 million people and is one of the fastest growing states in the U.S.",
+      "funds": "not_money",
+      "fundsNote": "Population count"
+    },
+    {
+      "value": 95,
+      "unit": "percent",
+      "kind": "other",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "95 percent of Texas land is privately owned, making private landowners vital conservation partners.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["land_habitat"],
+      "page": 5,
+      "quote": "And with 95 percent of Texas land being privately owned, our ability to ease this strain relies heavily on the help of private landowners, who are vital partners in this effort.",
+      "funds": "not_money",
+      "fundsNote": "Share of land privately owned"
+    },
+    {
+      "value": 1000000,
+      "unit": "USD",
+      "kind": "granted",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "H-E-B, presenting sponsor of the 100 Years of Texas State Parks Celebration, donated $1 million to help Texans discover and explore their state parks.",
+      "project": "Texas State Parks Centennial Projects",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["state_parks"],
+      "page": 6,
+      "quote": "As presenting sponsor of the 100 Years of Texas State Parks Celebration, our neighbors at H-E-B donated $1 million to help engage and encourage all Texans to discover and explore their parks.",
+      "funds": "tpwf",
+      "fundsNote": "H-E-B donation to the TPWF centennial campaign (donor gift)"
+    },
+    {
+      "value": 2000000,
+      "unit": "USD",
+      "kind": "raised",
+      "atLeast": true,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "For the Texas State Parks centennial, TPWF raised nearly $2 million to fund projects at all state parks, such as accessibility equipment, kayak launches and shade structures.",
+      "project": "Texas State Parks Centennial Projects",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["state_parks"],
+      "page": 6,
+      "quote": "Bolstered by the generous support of our Centennial Champions – Fondren Foundation, The John M. O’Quinn Foundation, The Elkins Foundation, The J.W. Couch Foundation, and The James A. “Buddy” Davidson Charitable Foundation – TPWF raised nearly $2 million to fund much-needed projects at all state parks and help our parks thrive for the next 100 years.",
+      "funds": "tpwf",
+      "fundsNote": "TPWF raised this from donors for state park projects"
+    },
+    {
+      "value": 6300000,
+      "unit": "USD",
+      "kind": "spent",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 2017,
+      "periodTo": 2024,
+      "description": "Through 2024, the S. Reed Morian Gear Up for Game Wardens program delivered over $6.3 million worth of specialty equipment to Texas Game Wardens.",
+      "project": "S. Reed Morian Gear Up for Game Wardens",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["game_wardens"],
+      "page": 7,
+      "quote": "Through 2024, the S. Reed Morian Gear Up for Game Wardens program delivered over $6.3 million worth of specialty equipment to Texas Game Wardens for use in critical search and rescue operations, disaster response, and much more.",
+      "funds": "tpwf",
+      "fundsNote": "Equipment delivered via TPWF's Gear Up program (value of equipment, TPWF program)"
+    },
+    {
+      "value": 8,
+      "unit": "chapters",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2024,
+      "periodTo": 2024,
+      "description": "In 2024, TPWF's Stewards of the Wild conservation leadership program reached hundreds of members across eight local chapters and a statewide chapter.",
+      "project": "Stewards of the Wild",
+      "places": [
+        "Austin",
+        "Bryan/College Station",
+        "Dallas",
+        "Fort Worth",
+        "Houston",
+        "San Antonio",
+        "Abilene",
+        "Midland"
+      ],
+      "regions": ["statewide"],
+      "programs": ["outdoor_education"],
+      "page": 7,
+      "quote": "In 2024, program membership reached hundreds of members across eight local chapters and a statewide chapter.",
+      "funds": "not_money",
+      "fundsNote": "Count of chapters"
+    },
+    {
+      "value": 5,
+      "unit": "subcommittees",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2024,
+      "periodTo": 2024,
+      "description": "Stewards of the Wild's new Statewide Conservation Committee, formed in 2024, has five subcommittees: legislative, game species, private lands, coastal and native habitats.",
+      "project": "Stewards of the Wild",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["outdoor_education"],
+      "page": 7,
+      "quote": "Led by two statewide co-chairs, the volunteer-driven committee is comprised of five subcommittees, each with its own focus: legislative, game species, private lands, coastal, and native habitats.",
+      "funds": "not_money",
+      "fundsNote": "Count of subcommittees"
+    },
+    {
+      "value": 550,
+      "unit": "game wardens",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": null,
+      "periodTo": null,
+      "description": "550 Texas Game Wardens serve the state.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["game_wardens"],
+      "page": 8,
+      "quote": "Our collective gains have been resolutely carved by the diligent work and determined spirit of our collective you—the wildlife scientists whose research guides us, the 550 Texas Game Wardens who proudly serve our state, the state park staff who steward our parks, and the many dedicated volunteers, private land stewards, wildlife lovers, conservation partners and generous donors who make our work possible.",
+      "funds": "not_money",
+      "fundsNote": "Count of game wardens"
+    },
+    {
+      "value": 2178,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2023,
+      "periodTo": 2023,
+      "description": "In 2023, the Burns family sold the 2,178-acre Colonel Burns Ranch in Brown County to TPWD at a bargain, protecting it as the Paul and Toni Fox Burns Wildlife Management Area.",
+      "project": "Paul and Toni Fox Burns Wildlife Management Area",
+      "places": [
+        "Brown County",
+        "Colonel Burns Ranch",
+        "Paul and Toni Fox Burns Wildlife Management Area"
+      ],
+      "regions": ["hill_country"],
+      "programs": ["land_habitat"],
+      "page": 8,
+      "quote": "In 2023, the Burns family sold the 2,178-acre ranch to TPWD at a bargain, ensuring the land will forever be protected as the Paul and Toni Fox Burns Wildlife Management Area.",
+      "funds": "not_money",
+      "fundsNote": "Acres of ranch"
+    },
+    {
+      "value": 1000000,
+      "unit": "USD",
+      "kind": "granted",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2024,
+      "periodTo": 2024,
+      "description": "In 2024, the Burns family gave a $1 million endowment fund, administered by TPWF, for perpetual stewardship of the Paul and Toni Fox Burns Wildlife Management Area in Brown County.",
+      "project": "Paul and Toni Fox Burns Wildlife Management Area",
+      "places": ["Brown County", "Paul and Toni Fox Burns Wildlife Management Area"],
+      "regions": ["hill_country"],
+      "programs": ["land_habitat"],
+      "page": 8,
+      "quote": "And in 2024, the Burns family surprised us all with their most generous gift yet—a $1 million endowment fund, to be administered by TPWF.",
+      "funds": "tpwf",
+      "fundsNote": "Burns family gift, endowment administered by TPWF"
+    },
+    {
+      "value": 275000000,
+      "unit": "USD",
+      "kind": "invested",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 1991,
+      "periodTo": 2024,
+      "description": "By the numbers: TPWF has invested $275M+ since 1991.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": [
+        "land_habitat",
+        "wildlife",
+        "fisheries_water",
+        "state_parks",
+        "game_wardens",
+        "outdoor_education"
+      ],
+      "page": 10,
+      "quote": "$275M+ invested since 1991",
+      "funds": "tpwf",
+      "fundsNote": "TPWF's own cumulative investment since 1991"
+    },
+    {
+      "value": 215000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 1991,
+      "periodTo": 2024,
+      "description": "By the numbers: TPWF's efforts have permanently protected 215,000+ acres in Texas.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["land_habitat"],
+      "page": 10,
+      "quote": "215,000+ acres permanently protected",
+      "funds": "not_money",
+      "fundsNote": "Acres protected"
+    },
+    {
+      "value": 50000000,
+      "unit": "USD",
+      "kind": "invested",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 1991,
+      "periodTo": 2024,
+      "description": "By the numbers: TPWF has invested $50M+ to expand and enhance Texas State Parks.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["state_parks"],
+      "page": 10,
+      "quote": "$50M+ invested to expand and enhance Texas State Parks",
+      "funds": "tpwf",
+      "fundsNote": "TPWF's investment in state parks"
+    },
+    {
+      "value": 15000000,
+      "unit": "USD",
+      "kind": "invested",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 1991,
+      "periodTo": 2024,
+      "description": "By the numbers: TPWF has invested $15M+ in hatcheries and cutting-edge research facilities.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["fisheries_water"],
+      "page": 10,
+      "quote": "$15M+ invested in hatcheries and cutting-edge research facilities",
+      "funds": "tpwf",
+      "fundsNote": "TPWF's investment in hatcheries and research facilities"
+    },
+    {
+      "value": 24400,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": 2024,
+      "description": "By the numbers: 24,400 acres conserved through Buffer Lands Incentive Program (BLIP) conservation easements.",
+      "project": "Buffer Lands Incentive Program",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["land_habitat"],
+      "page": 10,
+      "quote": "24,400 acres conserved through BLIP conservation easements",
+      "funds": "not_money",
+      "fundsNote": "Acres conserved"
+    },
+    {
+      "value": 110000,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": false,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": 2024,
+      "description": "By the numbers: TPWF has helped restore 110,000 acres of native habitat in Texas.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["land_habitat"],
+      "page": 10,
+      "quote": "110,000 acres of native habitat restored",
+      "funds": "not_money",
+      "fundsNote": "Acres restored"
+    },
+    {
+      "value": 6300000,
+      "unit": "USD",
+      "kind": "spent",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": 2017,
+      "periodTo": 2024,
+      "description": "By the numbers: $6.3M+ worth of life-saving equipment delivered to game wardens through the S. Reed Morian Gear Up for Game Wardens program.",
+      "project": "S. Reed Morian Gear Up for Game Wardens",
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["game_wardens"],
+      "page": 10,
+      "quote": "$6.3M+ worth of life-saving equipment delivered through S. Reed Morian Gear Up for Game Wardens program",
+      "funds": "tpwf",
+      "fundsNote": "Equipment value delivered through TPWF's Gear Up program"
+    },
+    {
+      "value": 7100,
+      "unit": "acres",
+      "kind": "count",
+      "atLeast": true,
+      "cumulative": true,
+      "periodFrom": null,
+      "periodTo": 2024,
+      "description": "By the numbers: 7,100+ acres of pristine barrier habitat on Matagorda Peninsula protected.",
+      "project": null,
+      "places": ["Matagorda Peninsula"],
+      "regions": ["gulf_coast"],
+      "programs": ["land_habitat"],
+      "page": 10,
+      "quote": "7,100+ acres of pristine barrier habitat on Matagorda Peninsula protected",
+      "funds": "not_money",
+      "fundsNote": "Acres protected"
+    },
+    {
+      "value": 96,
+      "unit": "percent",
+      "kind": "spent",
+      "atLeast": false,
+      "cumulative": false,
+      "periodFrom": 2024,
+      "periodTo": 2024,
+      "description": "In 2024, 96% of TPWF's expenses went to programs, 4% to management and general, and under 1% to development.",
+      "project": null,
+      "places": [],
+      "regions": ["statewide"],
+      "programs": ["operations"],
+      "page": 11,
+      "quote": "Program 96%",
+      "funds": "not_money",
+      "fundsNote": "Percentage share of TPWF expenses, not a dollar amount"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "summary": "Cover of the TPWF 2024 Annual Report.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 2,
+      "summary": "Letter from the chairman and executive director highlighting the 2024 solar eclipse at state parks, the billionth hatchery fingerling stocked at Christmas Bay, the bighorn sheep release, and $275 million+ invested since 1991.",
+      "regions": ["statewide", "gulf_coast", "big_bend_country"],
+      "programs": ["state_parks", "fisheries_water", "wildlife"],
+      "places": ["Christmas Bay", "Franklin Mountains State Park"],
+      "projects": ["2024 Solar Eclipse at Texas State Parks", "Billie the Billionth"]
+    },
+    {
+      "page": 3,
+      "summary": "Desert bighorn sheep recovery (nearly 80 translocated to Franklin Mountains State Park) and West Texas black bear research with Borderlands Research Institute.",
+      "regions": ["big_bend_country"],
+      "programs": ["wildlife"],
+      "places": [
+        "Trans-Pecos",
+        "Elephant Mountain Wildlife Management Area",
+        "Franklin Mountains State Park",
+        "Big Bend National Park",
+        "Davis Mountain Preserve"
+      ],
+      "projects": [
+        "Texas Desert Bighorn Sheep Coalition",
+        "West Texas Black Bear Research and Outreach Program"
+      ]
+    },
+    {
+      "page": 4,
+      "summary": "TPWF's new Pollinators & Prairies program with H-E-B and Phillips 66, including seed for landowners, school gardens, an app, and bumblebee detection-dog research.",
+      "regions": ["statewide"],
+      "programs": ["wildlife", "land_habitat", "outdoor_education"],
+      "places": [],
+      "projects": ["Pollinators & Prairies"]
+    },
+    {
+      "page": 5,
+      "summary": "Private-land conservation through the Buffer Lands Incentive Program (24,400+ acres of easements) and the Grassland Restoration Incentive Program for grassland birds.",
+      "regions": [
+        "gulf_coast",
+        "hill_country",
+        "big_bend_country",
+        "panhandle_plains",
+        "prairies_lakes"
+      ],
+      "programs": ["land_habitat", "wildlife"],
+      "places": [
+        "Matagorda County",
+        "Bandera County",
+        "Val Verde County",
+        "Trans-Pecos",
+        "Edwards Plateau",
+        "Rolling Plains",
+        "Oaks and Prairies ecoregion"
+      ],
+      "projects": ["Buffer Lands Incentive Program", "Grassland Restoration Incentive Program"]
+    },
+    {
+      "page": 6,
+      "summary": "Texas State Parks centennial: H-E-B's $1 million sponsorship and nearly $2 million raised by TPWF for accessibility and visitor projects at all state parks.",
+      "regions": ["statewide"],
+      "programs": ["state_parks"],
+      "places": [],
+      "projects": ["Texas State Parks Centennial Projects"]
+    },
+    {
+      "page": 7,
+      "summary": "Gear Up for Game Wardens renamed for S. Reed Morian ($6.3 million+ in equipment delivered) and Stewards of the Wild's chapters and new Statewide Conservation Committee.",
+      "regions": ["statewide"],
+      "programs": ["game_wardens", "outdoor_education"],
+      "places": [
+        "Austin",
+        "Bryan/College Station",
+        "Dallas",
+        "Fort Worth",
+        "Houston",
+        "San Antonio",
+        "Abilene",
+        "Midland"
+      ],
+      "projects": ["S. Reed Morian Gear Up for Game Wardens", "Stewards of the Wild"]
+    },
+    {
+      "page": 8,
+      "summary": "Thanks to supporters and the story of the Burns family's 2,178-acre ranch in Brown County, now a wildlife management area with a $1 million TPWF-administered endowment.",
+      "regions": ["hill_country"],
+      "programs": ["land_habitat", "game_wardens"],
+      "places": [
+        "Brown County",
+        "Colonel Burns Ranch",
+        "Paul and Toni Fox Burns Wildlife Management Area"
+      ],
+      "projects": ["Paul and Toni Fox Burns Wildlife Management Area"]
+    },
+    {
+      "page": 9,
+      "summary": "Ecoregion map and list of all parks, sites and programs TPWF supported in 2024.",
+      "regions": ["statewide"],
+      "programs": [
+        "state_parks",
+        "land_habitat",
+        "wildlife",
+        "fisheries_water",
+        "game_wardens",
+        "outdoor_education"
+      ],
+      "places": [
+        "Franklin Mountains State Park",
+        "Palo Duro Canyon State Park",
+        "Galveston Island State Park",
+        "Big Bend Ranch State Park",
+        "Caddo Lake State Park",
+        "Sea Center Texas",
+        "Palo Pinto Mountains State Park",
+        "Devils River State Natural Area"
+      ],
+      "projects": [
+        "Buffer Lands Incentive Program",
+        "Grassland Restoration Incentive Program",
+        "Pollinators & Prairies",
+        "S. Reed Morian Gear Up for Game Wardens",
+        "Stewards of the Wild",
+        "Texas Desert Bighorn Sheep Coalition",
+        "Texas State Parks Centennial Projects",
+        "Toyota ShareLunker Program",
+        "West Texas Black Bear Research and Outreach Program"
+      ]
+    },
+    {
+      "page": 10,
+      "summary": "By the Numbers: cumulative investments ($275M+ total, $50M+ state parks, $15M+ hatcheries) and acres protected and restored.",
+      "regions": ["statewide", "gulf_coast"],
+      "programs": ["land_habitat", "state_parks", "fisheries_water", "game_wardens"],
+      "places": ["Matagorda Peninsula"],
+      "projects": ["Buffer Lands Incentive Program", "S. Reed Morian Gear Up for Game Wardens"]
+    },
+    {
+      "page": 11,
+      "summary": "Unaudited condensed 2024 statement of activities and statement of financial position (2024 and 2023), with the expense breakdown.",
+      "regions": [],
+      "programs": ["operations"],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 12,
+      "summary": "Donor list of individuals and foundations who supported TPWF in 2024.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 13,
+      "summary": "Continued donor list of individuals, foundations, organizations and corporations, plus photo and writing credits.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 14,
+      "summary": "TPWF board of trustees, honorary and ex officio trustees, and staff leadership as of December 31, 2024.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    },
+    {
+      "page": 15,
+      "summary": "Back cover with TPWF contact information and an estate-planning appeal.",
+      "regions": [],
+      "programs": [],
+      "places": [],
+      "projects": []
+    }
+  ]
+}
