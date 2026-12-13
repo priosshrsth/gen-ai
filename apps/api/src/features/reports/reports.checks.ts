@@ -145,7 +145,7 @@ const KIND_WORDS: Partial<Record<Compared, string>> = {
 /**
  * One plain-English note per fiscal year that a later report printed differently, naming exactly
  * which totals differ, e.g. "2018: only ending net assets differ: $59,166,681 in the 2018 report,
- * $58,999,482 in the 2019 report. All other totals match."
+ * $58,999,482 in the 2019 report. The other compared totals match."
  */
 export function restatements(
   reports: ReportExtraction[],
@@ -180,6 +180,6 @@ export function restatements(
     fiscalYear,
     // Not "the later figure is used": the figures shown come from the report with the full
     // statement for the year (its cite), usually that year's own report.
-    note: `${fiscalYear} was restated: a later report printed different numbers for these totals: ${list.join("; ")}. All other totals match. The figures given for ${fiscalYear} are from the report its citation names; give both printed figures when quoting one of these.`,
+    note: `${fiscalYear} was restated: a later report printed different numbers for these totals: ${list.join("; ")}. The other totals compared (revenue, contributions, expenses, program spending, ending net assets, total assets, total liabilities, cash) match; other lines were not compared. The figures given for ${fiscalYear} are from the report its citation names; give both printed figures when quoting one of these.`,
   }));
 }

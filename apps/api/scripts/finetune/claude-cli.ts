@@ -25,7 +25,9 @@ export async function runClaude(
     proc.exited,
   ]);
   clearTimeout(timer);
-  if (code !== 0) throw new Error(`claude exited ${code}: ${(err || out).slice(0, 500)}`);
+  // The reason (e.g. the usage limit) may be on stdout while stderr holds only warnings.
+  if (code !== 0)
+    throw new Error(`claude exited ${code}: ${out.slice(0, 600)} ${err.slice(-600)}`.trim());
   return out;
 }
 

@@ -20,7 +20,13 @@ const JOBS = Number(args[args.indexOf("--jobs") + 1] ?? 4) || 4;
 const MAX_PAGE_CHARS = 40_000; // the pages an answer typically cites; keeps each review small
 const OUT = join(OUT_DIR, "pdf-review.jsonl");
 
-export type Review = { id: string; problems: { claim: string; why: string }[]; error?: string };
+export type Problem = { claim: string; why: string; severity?: "wrong" | "minor" };
+export type Review = { id: string; problems: Problem[]; error?: string; v?: number };
+
+// Reviews from an earlier version of the reviewer prompt are redone.
+const VERSION = 2;
+/** The problems that drop an answer: wrong statements, not wording nits. */
+export const blocking = (r: Review) => r.problems.filter((p) => p.severity !== "minor");
 
 const REVIEWER = `You check an answer about the Texas Parks and Wildlife Foundation (TPWF) against the
 pages of its annual reports that the answer cites. List every statement the cited pages do NOT
@@ -40,8 +46,18 @@ Don't list:
 - harmless wording or rounding ("$19.2 million" for $19,206,000);
 - statements without a citation that only introduce or summarize what is cited elsewhere.
 
+Mark each problem's severity: "wrong" when a reader would come away believing something false or
+unsupported (a wrong fact, number, year, attribution or quote, an invented cause or link); "minor"
+for wording that is close to the page and not misleading. Don't list what is merely phrased
+differently from the page.
+
+Restatement notes ("a later report printed different numbers…") come from comparing two reports'
+statements, not from the cited page saying "restated": judge only whether the figures given are on
+the cited pages.
+
 Reply with a JSON array, [] when everything is supported, else
-[{"claim": "<the statement>", "why": "<what the page actually says>"}], and nothing else.`;
+[{"claim": "<the statement>", "why": "<what the page actually says>", "severity": "wrong" | "minor"}],
+and nothing else.`;
 
 type Example = { id: string; question: string; answer: string };
 
@@ -86,7 +102,7 @@ async function review(e: Example): Promise<Review> {
       "--",
       `${REVIEWER}\n\nQuestion: ${e.question}\n\nAnswer:\n${e.answer}\n\nCited pages (text from the PDFs):\n${pages}`,
     ]);
-    return { id: e.id, problems: problemList(reply) };
+    return { id: e.id, problems: problemList(reply), v: VERSION };
   } catch (error) {
     return { id: e.id, problems: [], error: String(error).slice(0, 1200) };
   }
@@ -121,7 +137,10 @@ export async function loadReviews(): Promise<Map<string, Review>> {
 
 if (import.meta.main) {
   const done = await loadReviews();
-  const todo = (await examples()).filter((e) => !done.has(e.id) || done.get(e.id)?.error);
+  const todo = (await examples()).filter((e) => {
+    const r = done.get(e.id);
+    return !r || r.error || r.v !== VERSION;
+  });
   console.log(`${done.size} reviewed, ${todo.length} to go, ${JOBS} at a time`);
   let n = 0;
   let stopped = "";
@@ -129,7 +148,12 @@ if (import.meta.main) {
     for (let e = todo.shift(); e && !stopped; e = todo.shift()) {
       const r = await review(e);
       // Out of Claude usage: stop instead of failing every remaining answer; rerun later.
-      if (r.error && /usage limit|rate limit|limit reached|hit your limit/i.test(r.error)) {
+      if (
+        r.error &&
+        /usage limit|rate limit|limit reached|hit your limit|out of (?:usage|credits)|resets? (?:at|in)/i.test(
+          r.error,
+        )
+      ) {
         stopped = r.error.slice(0, 200);
         continue;
       }

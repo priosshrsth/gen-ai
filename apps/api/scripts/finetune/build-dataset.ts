@@ -18,7 +18,7 @@ import { reportTools } from "#src/features/reports/reports.tool";
 import { inputSchema } from "./mcp-server";
 import { OUT_DIR } from "./paths";
 import { pdfProblems } from "./pdf-check";
-import { loadReviews } from "./pdf-review";
+import { blocking, loadReviews } from "./pdf-review";
 import type { Trace, TraceMessage } from "./teach";
 
 const VAL_SHARE = 0.1;
@@ -80,10 +80,11 @@ if (import.meta.main) {
   const kept: { t: Trace; messages: TraceMessage[] }[] = [];
   for (const t of latest) {
     const review = reviews.get(t.id);
-    const v: Verdict = review?.problems.length
+    const wrong = review ? blocking(review) : [];
+    const v: Verdict = wrong.length
       ? {
           ok: false,
-          reason: `PDF review: ${review.problems.map((p) => `"${p.claim}": ${p.why}`).join(" | ")}`,
+          reason: `PDF review: ${wrong.map((p) => `"${p.claim}": ${p.why}`).join(" | ")}`,
         }
       : await judge(t);
     if (!v.ok) {
