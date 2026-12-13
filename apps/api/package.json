@@ -25,6 +25,7 @@
     "quiz:report": "bun scripts/quiz-report.ts",
     "quiz:feedback": "bun scripts/quiz-feedback.ts",
     "reports:download": "bun scripts/reports/download.ts",
+    "reports:docling": "uv run --project scripts/reports/docling docling ../../data/tpwf/pdf/*.pdf --to md --no-ocr --device cpu --image-export-mode placeholder --output ../../data/tpwf/docling",
     "reports:extract": "bun scripts/reports/extract.ts",
     "reports:validate": "bun scripts/reports/validate.ts",
     "reports:ingest": "bun scripts/reports/ingest.ts",

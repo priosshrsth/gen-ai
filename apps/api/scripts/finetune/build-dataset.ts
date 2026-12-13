@@ -78,15 +78,21 @@ if (import.meta.main) {
   const val: string[] = [];
   const rejected: string[] = [];
   const kept: { t: Trace; messages: TraceMessage[] }[] = [];
+  // Every answer that passes the automatic checks, before the PDF review: what finetune:pdf-review
+  // reads, so an answer an earlier review dropped is looked at again by a newer one.
+  const checked: string[] = [];
   for (const t of latest) {
+    const auto = await judge(t);
+    if (auto.ok) checked.push(JSON.stringify({ id: t.id, messages: auto.messages }));
     const review = reviews.get(t.id);
     const wrong = review ? blocking(review) : [];
-    const v: Verdict = wrong.length
-      ? {
-          ok: false,
-          reason: `PDF review: ${wrong.map((p) => `"${p.claim}": ${p.why}`).join(" | ")}`,
-        }
-      : await judge(t);
+    const v: Verdict =
+      auto.ok && wrong.length
+        ? {
+            ok: false,
+            reason: `PDF review: ${wrong.map((p) => `"${p.claim}": ${p.why}`).join(" | ")}`,
+          }
+        : auto;
     if (!v.ok) {
       rejected.push(JSON.stringify({ id: t.id, question: t.question, reason: v.reason }));
       continue;
@@ -107,6 +113,7 @@ if (import.meta.main) {
   await Bun.write(join(OUT_DIR, "train.jsonl"), lines(train));
   await Bun.write(join(OUT_DIR, "val.jsonl"), lines(val));
   await Bun.write(join(OUT_DIR, "rejected.jsonl"), lines(rejected));
+  await Bun.write(join(OUT_DIR, "checked.jsonl"), lines(checked));
   await Bun.write(
     join(OUT_DIR, "review.md"),
     `# Spot-check before training\n\nCheck each answer against the PDFs.\n\n${review.join("\n")}`,

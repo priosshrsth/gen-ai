@@ -46,3 +46,7 @@ data/tpwf/finetune/v1-*/
 # Python bytecode
 __pycache__/
 *.pyc
+
+# Docling output (derived from the PDFs) and its virtualenv
+data/tpwf/docling/
+apps/api/scripts/reports/docling/.venv/

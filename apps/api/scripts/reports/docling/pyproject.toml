@@ -1,0 +1,9 @@
+[project]
+name = "tpwf-docling"
+version = "0.1.0"
+description = "Converts annual report PDFs to Markdown with tables (bun run reports:docling)"
+requires-python = ">=3.12"
+dependencies = ["docling>=2.158"]
+
+[tool.uv]
+package = false

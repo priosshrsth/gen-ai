@@ -3,10 +3,13 @@
 // numbers; this covers the words ("bought with The Nature Conservancy", "paid for a boat ramp").
 //
 //   bun run finetune:pdf-review [--jobs 4]
+//   bun run finetune:pdf-review --via opencode:deepseek/deepseek-v4-pro   (any `opencode models` id)
+//   bun run finetune:pdf-review --only id1,id2 --out /tmp/x.jsonl          (try a reviewer on a few)
 //
 // Writes data/tpwf/finetune/pdf-review.jsonl ({id, problems}), resumable: answers already
 // reviewed are skipped. finetune:dataset then drops every answer with a problem.
-import { appendFile } from "node:fs/promises";
+import { appendFile, mkdtemp, rm } from "node:fs/promises";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 
 import { extractCites } from "#src/features/reports/local-check.evidence";
@@ -17,14 +20,18 @@ import { OUT_DIR } from "./paths";
 
 const args = process.argv.slice(2);
 const JOBS = Number(args[args.indexOf("--jobs") + 1] ?? 4) || 4;
+const opt = (name: string) => (args.includes(name) ? args[args.indexOf(name) + 1] : undefined);
+// "claude" (Sonnet through `claude -p`) or "opencode:<provider/model>" (through `opencode run`).
+const VIA = opt("--via") ?? "claude";
+const ONLY = opt("--only")?.split(",");
 const MAX_PAGE_CHARS = 40_000; // the pages an answer typically cites; keeps each review small
-const OUT = join(OUT_DIR, "pdf-review.jsonl");
+const OUT = opt("--out") ?? join(OUT_DIR, "pdf-review.jsonl");
 
 export type Problem = { claim: string; why: string; severity?: "wrong" | "minor" };
-export type Review = { id: string; problems: Problem[]; error?: string; v?: number };
+export type Review = { id: string; problems: Problem[]; error?: string; v?: number; by?: string };
 
 // Reviews from an earlier version of the reviewer prompt are redone.
-const VERSION = 2;
+const VERSION = 3;
 /** The problems that drop an answer: wrong statements, not wording nits. */
 export const blocking = (r: Review) => r.problems.filter((p) => p.severity !== "minor");
 
@@ -47,7 +54,8 @@ Don't list:
 - statements without a citation that only introduce or summarize what is cited elsewhere.
 
 Mark each problem's severity: "wrong" when a reader would come away believing something false or
-unsupported (a wrong fact, number, year, attribution or quote, an invented cause or link); "minor"
+unsupported (a wrong fact, number, year, attribution or quote, an invented cause or link, or a
+judgment the pages don't make, such as "investments had a good year" or "a strong result"); "minor"
 for wording that is close to the page and not misleading. Don't list what is merely phrased
 differently from the page.
 
@@ -90,19 +98,53 @@ export function problemList(reply: string): Review["problems"] {
   throw new Error(`no JSON array in: ${reply.slice(0, 200)}`);
 }
 
+/**
+ * One reply from `opencode run`: the read-only "plan" agent, in an empty folder, so the model
+ * can't change files. The prompt goes in as a file: it can be long.
+ */
+async function runOpencode(model: string, prompt: string, timeoutMs = 300_000): Promise<string> {
+  const dir = await mkdtemp(join(tmpdir(), "pdf-review-"));
+  try {
+    await Bun.write(join(dir, "task.md"), prompt);
+    const proc = Bun.spawn(
+      [
+        "opencode",
+        "run",
+        "--archived",
+        "--agent",
+        "plan",
+        "-m",
+        model,
+        "-f",
+        "task.md",
+        "Do the task in the attached task.md. Reply with the JSON array only.",
+      ],
+      { cwd: dir, stdin: "ignore", stdout: "pipe", stderr: "pipe" },
+    );
+    const timer = setTimeout(() => proc.kill(), timeoutMs);
+    const [out, err, code] = await Promise.all([
+      new Response(proc.stdout).text(),
+      new Response(proc.stderr).text(),
+      proc.exited,
+    ]);
+    clearTimeout(timer);
+    if (code !== 0)
+      throw new Error(`opencode exited ${code}: ${out.slice(0, 600)} ${err.slice(-600)}`.trim());
+    return out;
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+}
+
 async function review(e: Example): Promise<Review> {
   const pages = await pagesText(e.answer);
   if (!pages) return { id: e.id, problems: [] }; // no citations: only caveats or "not covered"
   try {
-    const reply = await runClaude([
-      "--model",
-      "sonnet",
-      "--tools",
-      "",
-      "--",
-      `${REVIEWER}\n\nQuestion: ${e.question}\n\nAnswer:\n${e.answer}\n\nCited pages (text from the PDFs):\n${pages}`,
-    ]);
-    return { id: e.id, problems: problemList(reply), v: VERSION };
+    const prompt = `${REVIEWER}\n\nQuestion: ${e.question}\n\nAnswer:\n${e.answer}\n\nCited pages (text from the PDFs):\n${pages}`;
+    const reply = VIA.startsWith("opencode:")
+      ? await runOpencode(VIA.slice("opencode:".length), prompt)
+      : await runClaude(["--model", "sonnet", "--tools", "", "--", prompt]);
+    return { id: e.id, problems: problemList(reply), v: VERSION, by: VIA };
   } catch (error) {
     return { id: e.id, problems: [], error: String(error).slice(0, 1200) };
   }
@@ -110,7 +152,8 @@ async function review(e: Example): Promise<Review> {
 
 async function examples(): Promise<Example[]> {
   const out: Example[] = [];
-  for (const file of ["train.jsonl", "val.jsonl"]) {
+  // Written by finetune:dataset: every answer that passed the automatic checks.
+  for (const file of ["checked.jsonl"]) {
     for (const line of (await Bun.file(join(OUT_DIR, file)).text()).split("\n")) {
       if (!line) continue;
       const { messages, id } = JSON.parse(line) as {
@@ -138,6 +181,7 @@ export async function loadReviews(): Promise<Map<string, Review>> {
 if (import.meta.main) {
   const done = await loadReviews();
   const todo = (await examples()).filter((e) => {
+    if (ONLY && !ONLY.includes(e.id)) return false;
     const r = done.get(e.id);
     return !r || r.error || r.v !== VERSION;
   });
